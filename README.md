@@ -49,17 +49,13 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 | Total Templates | 23 |
 | Grid Sizes Covered | 2 |
 | Featured Layouts | 6 |
-| Last Updated | Thursday, December 10, 2026 at 9:06:14 AM UTC |
+| Last Updated | Thursday, December 10, 2026 at 9:24:05 AM UTC |
 
 ## Featured Binder Pages
 
 > Most-used and most-favorited Pokémon binder page ideas from the BinderPage community.
 
 ### No. 1: binder page SLICE OF HOME v1 🏡
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="360" /></a>
 
@@ -68,10 +64,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 6, 2026
 - **Source:** [Original Post](https://www.threads.com/@ghxultcg/post/DYc97MsEvXB)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -87,11 +81,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
+
 ### No. 2: Binder page inspo themed "astronomy". 🌠
-
-`4×3` `11 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="360" /></a>
 
@@ -100,10 +92,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 3, 2026
 - **Source:** [Original Post](https://x.com/0xLevi/status/2096637048341811385/photo/1)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
-
 <details>
-<summary><strong>Cards in this Layout (11)</strong></summary>
+<summary><strong>Cards Table (11)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -121,11 +111,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
+
 ### No. 3: Page d'inspiration binder, Pokémon sur une branche
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="360" /></a>
 
@@ -134,10 +122,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 2, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2070812411875975440)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -153,11 +139,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
+
 ### No. 4: Winter is Coming Pokemon Binder Page
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
 
@@ -166,10 +150,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&s=46)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -185,11 +167,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
+
 ### No. 5: Daily Pokémon Bites binder page
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
 
@@ -198,10 +178,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://www.facebook.com/share/p/1ENFKieFmG/)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -217,11 +195,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
+
 ### No. 6: Twin Sparks binder page
-
-`4×3` `12 cards` `Featured`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
 
@@ -230,10 +206,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://x.com/CardGameNomad/status/2038364508897292489)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
-
 <details>
-<summary><strong>Cards in this Layout (12)</strong></summary>
+<summary><strong>Cards Table (12)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -252,6 +226,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
+
 
 ## All Binder Page Templates
 
@@ -263,10 +239,6 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ### No. 1: Winter is Coming Pokemon Binder Page
 
-`3×3` `9 cards`
-
-#### Preview
-
 <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
 
 - **Grid:** 3×3
@@ -274,10 +246,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&s=46)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -293,11 +263,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
+
 ### No. 2: Daily Pokémon Bites binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
 
@@ -306,10 +274,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://www.facebook.com/share/p/1ENFKieFmG/)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -325,11 +291,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
+
 ### No. 3: Lazy fall themed binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/b1ad1966-194d-49bb-a4ce-7f448c35c7da.png" alt="Lazy fall themed binder page" width="360" /></a>
 
@@ -338,10 +302,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://www.reddit.com/r/PokemonBinderDesign/comments/1yeukpm/lazy_fall_themed_page/?share_id=UsSrN4cw5_ZULL_fz6t8U&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -357,11 +319,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da)**
+
 ### No. 4: sleepy Pokemon 😴binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/802f5161-cf06-4659-9085-36c7751d6384.png" alt="sleepy Pokemon 😴binder page" width="360" /></a>
 
@@ -370,10 +330,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 8, 2026
 - **Source:** [Original Post](https://x.com/StevenxTCG/status/2069200149281210832)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -389,11 +347,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384)**
+
 ### No. 5: Page de binder sur le thème: Pokémon gourmands 🍰
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0346b8e6-9898-4dd4-8b74-fdc46f76fc62.png" alt="Page de binder sur le thème: Pokémon gourmands 🍰" width="360" /></a>
 
@@ -402,10 +358,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 8, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2123168839126901226?a=SspAKuLErwkg8Cjiq-o&s=20)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -421,11 +375,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62)**
+
 ### No. 6: Pokemon binder page inspo 💫     hidden pond edition
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d0811905-fa99-4762-b327-a1984d65beda.png" alt="Pokemon binder page inspo 💫     hidden pond edition" width="360" /></a>
 
@@ -434,10 +386,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 8, 2026
 - **Source:** [Original Post](https://x.com/justmeg/status/2068363544660152474?a=ejVv3iZ-y4VMjeNNh3A&s=46)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -453,11 +403,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda)**
+
 ### No. 7: Nature Theme Pokemon binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d.png" alt="Nature Theme Pokemon binder page" width="360" /></a>
 
@@ -466,10 +414,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 8, 2026
 - **Source:** [Original Post](https://www.threads.com/@reiichi2342/post/Dgqa3R1IJIX/media?xmt=AQG0nn_6v1SQLR61h9JD4l4OzDc5eN2Dr6hZZQzfldro34N9LZvqugiHkkIJb4EMPHi16-o)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -485,11 +431,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d)**
+
 ### No. 8: pink binder page pokemon
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1bd457c1-ea82-403e-ace9-9eaf2122f792.png" alt="pink binder page pokemon" width="360" /></a>
 
@@ -498,10 +442,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 8, 2026
 - **Source:** [Original Post](https://x.com/PokeTriggz/status/2130052098234708351?a=j0LRlpm3sQh3Y7TzcA0&s=20)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -517,11 +459,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792)**
+
 ### No. 9: Dee Reynolds Pokemon binder page
-
-`3×3` `8 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1397e126-73d1-4200-b313-e9aa7a4e5199.png" alt="Dee Reynolds Pokemon binder page" width="360" /></a>
 
@@ -529,10 +469,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Cards:** 8
 - **Published:** December 7, 2026
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199)**
-
 <details>
-<summary><strong>Cards in this Layout (8)</strong></summary>
+<summary><strong>Cards Table (8)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -547,11 +485,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199)**
+
 ### No. 10: Legacy of the Burned Tower binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/ee4f7355-db00-45e0-b64e-364b402210b0.png" alt="Legacy of the Burned Tower binder page" width="360" /></a>
 
@@ -560,10 +496,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 6, 2026
 - **Source:** [Original Post](https://x.com/nolatcg/status/2129334185840296022)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -579,11 +513,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0)**
+
 ### No. 11: A Pokémon binder page for a day indoors.
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c2345339-9ce4-449d-84d2-9f4434893a98.png" alt="A Pokémon binder page for a day indoors." width="360" /></a>
 
@@ -592,10 +524,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 6, 2026
 - **Source:** [Original Post](https://www.facebook.com/share/p/1E6hmjhvoy/)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -611,11 +541,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98)**
+
 ### No. 12: binder page SLICE OF HOME v1 🏡
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="360" /></a>
 
@@ -624,10 +552,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 6, 2026
 - **Source:** [Original Post](https://www.threads.com/@ghxultcg/post/DYc97MsEvXB)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -643,11 +569,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
+
 ### No. 13: Page de binder sur le thème: Travaux 🚧
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c121a9bf-6db4-4720-8e1a-d0669d4faea3.png" alt="Page de binder sur le thème: Travaux 🚧" width="360" /></a>
 
@@ -656,10 +580,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 5, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2074129424316838061)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -675,11 +597,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3)**
+
 ### No. 14: Green 🌱Binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc.png" alt="Green 🌱Binder page" width="360" /></a>
 
@@ -688,10 +608,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 4, 2026
 - **Source:** [Original Post](https://x.com/PokeTriggz/status/2128488608302850105)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -707,11 +625,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc)**
+
 ### No. 15: Dailey Binder Page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35.png" alt="Dailey Binder Page" width="360" /></a>
 
@@ -720,10 +636,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 4, 2026
 - **Source:** [Original Post](https://x.com/SFSilentShot/status/2128802847961870775)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -739,11 +653,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35)**
+
 ### No. 16: Page de binder sur le thème: Dunes & déserts 🏜️
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/aa2f3f84-78a1-41f2-860b-840ad88a86f7.png" alt="Page de binder sur le thème: Dunes &amp; déserts 🏜️" width="360" /></a>
 
@@ -752,10 +664,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 4, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2127079864515862922)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -771,11 +681,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7)**
+
 ### No. 17: Page de binder sur le thème: Coucher de soleil 🌅
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/491ca4fe-f48c-4415-b8a1-47203736f888.png" alt="Page de binder sur le thème: Coucher de soleil 🌅" width="360" /></a>
 
@@ -784,10 +692,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 4, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2126397437749162117)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -803,11 +709,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888)**
+
 ### No. 18: tgcp binder page
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/64c73d17-ba98-4eee-9521-5e4897078195.png" alt="tgcp binder page" width="360" /></a>
 
@@ -816,10 +720,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 3, 2026
 - **Source:** [Original Post](https://x.com/oshrachi/status/2127803232298643866)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -835,11 +737,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195)**
+
 ### No. 19: Pokemon binder page inspo 💫   cozy Sunday theme
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f.png" alt="Pokemon binder page inspo 💫   cozy Sunday theme" width="360" /></a>
 
@@ -848,10 +748,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 3, 2026
 - **Source:** [Original Post](https://x.com/justmeg/status/2059976712616661481)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -867,11 +765,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f)**
+
 ### No. 20: Page d'inspiration binder, Pokémon sur une branche
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="360" /></a>
 
@@ -880,10 +776,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 2, 2026
 - **Source:** [Original Post](https://x.com/Sakihako_/status/2070812411875975440)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -899,11 +793,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
+
 ### No. 21: Pokemon binder page inspo 💫   forest theme
-
-`3×3` `9 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/9ece9037-3a12-4b83-b6b9-ef56d695d603.png" alt="Pokemon binder page inspo 💫   forest theme" width="360" /></a>
 
@@ -912,10 +804,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 1, 2026
 - **Source:** [Original Post](https://x.com/justmeg/status/2061872128916386139)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603)**
-
 <details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
+<summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -931,16 +821,14 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603)**
+
 
 <a id="grid-4x3"></a>
 
 ### 4×3 Binder Pages (2)
 
 ### No. 1: Twin Sparks binder page
-
-`4×3` `12 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
 
@@ -949,10 +837,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 9, 2026
 - **Source:** [Original Post](https://x.com/CardGameNomad/status/2038364508897292489)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
-
 <details>
-<summary><strong>Cards in this Layout (12)</strong></summary>
+<summary><strong>Cards Table (12)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -971,11 +857,9 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 </details>
 
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
+
 ### No. 2: Binder page inspo themed "astronomy". 🌠
-
-`4×3` `11 cards`
-
-#### Preview
 
 <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="360" /></a>
 
@@ -984,10 +868,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 - **Published:** December 3, 2026
 - **Source:** [Original Post](https://x.com/0xLevi/status/2096637048341811385/photo/1)
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
-
 <details>
-<summary><strong>Cards in this Layout (11)</strong></summary>
+<summary><strong>Cards Table (11)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
@@ -1004,6 +886,8 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 | ルナトーン | VSTARユニバース | 184 | Illustration Rare |
 
 </details>
+
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
 
 
 ## How to Contribute
