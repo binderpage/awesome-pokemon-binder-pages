@@ -1,0 +1,41 @@
+name: Update README
+
+on:
+  schedule:
+    # 每天 UTC 04:00 自动从 BinderPage 公开接口同步最新模板
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync templates and regenerate README
+        run: node scripts/generate-readme.mjs
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet README.md data/templates.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git add README.md data/templates.json
+          git commit -m "docs: auto-update README [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1

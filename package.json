@@ -1,0 +1,14 @@
+{
+  "name": "awesome-pokemon-binder-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-use templates from BinderPage.",
+  "scripts": {
+    "sync": "node scripts/generate-readme.mjs",
+    "generate": "node scripts/generate-readme.mjs --from-file data/templates.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
