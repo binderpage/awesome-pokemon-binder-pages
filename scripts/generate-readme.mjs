@@ -113,32 +113,6 @@ function renderTemplateBlock(tpl, index, { featured = false } = {}) {
     lines.push('');
   }
 
-  if (cards.length > 0) {
-    lines.push('<details>');
-    lines.push(
-      `<summary><strong>Cards in this Layout (${cards.length})</strong></summary>`
-    );
-    lines.push('');
-    lines.push('| Slot | Card | Set | # | Rarity |');
-    lines.push('| :--- | :--- | :--- | :--- | :--- |');
-    for (const card of cards) {
-      const slot =
-        card.w > 1 || card.h > 1
-          ? `R${card.y + 1}C${card.x + 1} (${card.w}×${card.h})`
-          : `R${card.y + 1}C${card.x + 1}`;
-      const name = escapeMd(card.name || 'Custom image');
-      const setName = escapeMd(card.setName || '—');
-      const num = escapeMd(card.number || '—');
-      const rarity = escapeMd(card.rarity || '—');
-      lines.push(`| ${slot} | ${name} | ${setName} | ${num} | ${rarity} |`);
-    }
-    lines.push('');
-    lines.push('</details>');
-    lines.push('');
-  }
-
-  lines.push('#### Details');
-  lines.push('');
   const metaParts = [
     `**Grid:** ${grid}`,
     `**Cards:** ${cardCount}`,
@@ -147,10 +121,33 @@ function renderTemplateBlock(tpl, index, { featured = false } = {}) {
   if (tpl.sourceUrl) {
     metaParts.push(`**Source:** [Original Post](${tpl.sourceUrl})`);
   }
-  lines.push(`- ${metaParts.join(' · ')}`);
+  for (const part of metaParts) {
+    lines.push(`- ${part}`);
+  }
   lines.push('');
   lines.push(`**[Open & Use This Template on BinderPage →](${pageUrl})**`);
   lines.push('');
+
+  if (cards.length > 0) {
+    lines.push('<details>');
+    lines.push(
+      `<summary><strong>Cards in this Layout (${cards.length})</strong></summary>`
+    );
+    lines.push('');
+    lines.push('| Card | Set | # | Rarity |');
+    lines.push('| :--- | :--- | :--- | :--- |');
+    for (const card of cards) {
+      const name = escapeMd(card.name || 'Custom image');
+      const setName = escapeMd(card.setName || '—');
+      const num = escapeMd(card.number || '—');
+      const rarity = escapeMd(card.rarity || '—');
+      lines.push(`| ${name} | ${setName} | ${num} | ${rarity} |`);
+    }
+    lines.push('');
+    lines.push('</details>');
+    lines.push('');
+  }
+
   return lines.join('\n');
 }
 
