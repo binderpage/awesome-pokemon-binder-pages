@@ -49,7 +49,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 | Total Templates | 23 |
 | Grid Sizes Covered | 2 |
 | Featured Layouts | 6 |
-| Last Updated | Thursday, December 10, 2026 at 8:58:38 AM UTC |
+| Last Updated | Thursday, December 10, 2026 at 9:06:14 AM UTC |
 
 ## Featured Binder Pages
 
