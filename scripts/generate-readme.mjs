@@ -93,20 +93,11 @@ function renderTemplateBlock(tpl, index, { featured = false } = {}) {
     typeof tpl.cardCount === 'number' ? tpl.cardCount : cards.length;
   const pageUrl = tpl.url || `${SITE_URL}/binder-template/${tpl.id}`;
 
-  const tags = [`\`${grid}\``, `\`${cardCount} cards\``];
-  if (featured) {
-    tags.push('`Featured`');
-  }
-
   const lines = [];
   lines.push(`### No. ${index}: ${title}`);
   lines.push('');
-  lines.push(tags.join(' '));
-  lines.push('');
 
   if (tpl.cover) {
-    lines.push('#### Preview');
-    lines.push('');
     lines.push(
       `<a href="${escapeHtmlAttr(pageUrl)}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtmlAttr(tpl.cover)}" alt="${escapeHtmlAttr(title)}" width="360" /></a>`
     );
@@ -125,13 +116,11 @@ function renderTemplateBlock(tpl, index, { featured = false } = {}) {
     lines.push(`- ${part}`);
   }
   lines.push('');
-  lines.push(`**[Open & Use This Template on BinderPage →](${pageUrl})**`);
-  lines.push('');
 
   if (cards.length > 0) {
     lines.push('<details>');
     lines.push(
-      `<summary><strong>Cards in this Layout (${cards.length})</strong></summary>`
+      `<summary><strong>Cards Table (${cards.length})</strong></summary>`
     );
     lines.push('');
     lines.push('| Card | Set | # | Rarity |');
@@ -147,6 +136,9 @@ function renderTemplateBlock(tpl, index, { featured = false } = {}) {
     lines.push('</details>');
     lines.push('');
   }
+
+  lines.push(`**[Open & Use This Template on BinderPage →](${pageUrl})**`);
+  lines.push('');
 
   return lines.join('\n');
 }
