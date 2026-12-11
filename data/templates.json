@@ -1,8 +1,395 @@
 {
-  "generatedAt": "2026-12-10T09:24:05.490Z",
-  "total": 23,
+  "generatedAt": "2026-12-11T20:38:50.271Z",
+  "total": 26,
   "galleryUrl": "https://binderpage.com/binder-templates",
   "templates": [
+    {
+      "id": "63c6e280-6dcd-48ea-a5a2-2e354de94062",
+      "title": "Sidekicks & Scenes Binder Page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062",
+      "cover": "https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/63c6e280-6dcd-48ea-a5a2-2e354de94062.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-11T13:49:49.733Z",
+      "updatedAt": "2026-12-11T13:49:49.733Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Serperior V",
+          "setName": "Silver Tempest Trainer Gallery",
+          "number": "TG13",
+          "rarity": "Holo Rare V",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Arceus V",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH204",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Flareon VMAX",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH180",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Kricketune V",
+          "setName": "Silver Tempest Trainer Gallery",
+          "number": "TG12",
+          "rarity": "Holo Rare V",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hop's Wooloo",
+          "setName": "Journey Together",
+          "number": "170",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ditto",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG22",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pinsir",
+          "setName": "Twilight Masquerade",
+          "number": "168",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Alolan Dugtrio",
+          "setName": "Surging Sparks",
+          "number": "208",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Electivire",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG08",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "171796af-a58e-44f6-a68c-2b1b7b1a3fdf",
+      "title": "Blooms & Buddies binder page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf",
+      "cover": "https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/171796af-a58e-44f6-a68c-2b1b7b1a3fdf.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-11T13:46:49.505Z",
+      "updatedAt": "2026-12-11T13:46:49.505Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Beedrill V",
+          "setName": "Astral Radiance",
+          "number": "161",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pikachu",
+          "setName": "SVP Black Star Promos",
+          "number": "088",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "setName": "Journey Together",
+          "number": "184",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sprigatito",
+          "setName": "Paldea Evolved",
+          "number": "196",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Venusaur ex",
+          "setName": "151",
+          "number": "198",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Servine",
+          "setName": "Black Bolt",
+          "number": "088",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Maushold",
+          "setName": "Paldea Evolved",
+          "number": "226",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ivysaur",
+          "setName": "151",
+          "number": "167",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Roserade",
+          "setName": "Lost Origin Trainer Gallery",
+          "number": "TG02",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "00d6cbf5-e9b8-4ace-83cf-d6d189b13464",
+      "title": "XY Legendary binder page",
+      "grid": "4x3",
+      "cols": 4,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464",
+      "cover": "https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/00d6cbf5-e9b8-4ace-83cf-d6d189b13464.png",
+      "coverWidth": 1200,
+      "coverHeight": 1210,
+      "sourceUrl": "https://x.com/PZPTCG/status/2008894012795838487",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-10T11:07:51.902Z",
+      "updatedAt": "2026-12-11T09:30:31.434Z",
+      "cardCount": 12,
+      "cards": [
+        {
+          "name": "Latios",
+          "setName": "XY Black Star Promos",
+          "number": "XY79",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latias",
+          "setName": "XY Black Star Promos",
+          "number": "XY78",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Reshiram",
+          "setName": "XY Black Star Promos",
+          "number": "XY74",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Black Kyurem",
+          "setName": "XY Black Star Promos",
+          "number": "XY80",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zekrom",
+          "setName": "XY Black Star Promos",
+          "number": "XY76",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Regigigas",
+          "setName": "XY Black Star Promos",
+          "number": "XY82",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Arceus",
+          "setName": "XY Black Star Promos",
+          "number": "XY83",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "White Kyurem",
+          "setName": "XY Black Star Promos",
+          "number": "XY81",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Palkia",
+          "setName": "XY Black Star Promos",
+          "number": "XY75",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dialga",
+          "setName": "XY Black Star Promos",
+          "number": "XY77",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pikachu EX",
+          "setName": "XY Black Star Promos",
+          "number": "XY84",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hoopa EX",
+          "setName": "XY Black Star Promos",
+          "number": "XY85",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
     {
       "id": "84526e38-58f2-463c-b82f-d8a751f17118",
       "title": "Winter is Coming Pokemon Binder Page",
@@ -17,7 +404,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T13:24:38.982Z",
-      "updatedAt": "2026-12-09T13:24:38.982Z",
+      "updatedAt": "2026-12-11T09:30:34.074Z",
       "cardCount": 9,
       "cards": [
         {
@@ -135,7 +522,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T11:04:41.314Z",
-      "updatedAt": "2026-12-09T11:04:41.314Z",
+      "updatedAt": "2026-12-11T09:30:36.617Z",
       "cardCount": 9,
       "cards": [
         {
@@ -253,7 +640,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T06:16:17.601Z",
-      "updatedAt": "2026-12-09T06:16:17.601Z",
+      "updatedAt": "2026-12-11T09:30:38.056Z",
       "cardCount": 12,
       "cards": [
         {
@@ -404,7 +791,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T01:50:42.195Z",
-      "updatedAt": "2026-12-09T01:50:42.195Z",
+      "updatedAt": "2026-12-11T09:30:39.743Z",
       "cardCount": 9,
       "cards": [
         {
@@ -522,7 +909,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T14:04:31.452Z",
-      "updatedAt": "2026-12-08T14:04:31.452Z",
+      "updatedAt": "2026-12-11T09:30:59.557Z",
       "cardCount": 9,
       "cards": [
         {
@@ -640,7 +1027,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T11:29:52.372Z",
-      "updatedAt": "2026-12-08T11:29:52.372Z",
+      "updatedAt": "2026-12-11T09:31:02.408Z",
       "cardCount": 9,
       "cards": [
         {
@@ -758,7 +1145,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T08:41:13.459Z",
-      "updatedAt": "2026-12-08T08:41:13.459Z",
+      "updatedAt": "2026-12-11T09:31:04.935Z",
       "cardCount": 9,
       "cards": [
         {
@@ -876,7 +1263,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:55:42.511Z",
-      "updatedAt": "2026-12-08T06:55:42.511Z",
+      "updatedAt": "2026-12-11T09:31:07.794Z",
       "cardCount": 9,
       "cards": [
         {
@@ -994,7 +1381,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:38:52.303Z",
-      "updatedAt": "2026-12-08T06:38:52.303Z",
+      "updatedAt": "2026-12-11T09:31:09.918Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1112,7 +1499,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-07T14:16:17.396Z",
-      "updatedAt": "2026-12-07T14:17:39.529Z",
+      "updatedAt": "2026-12-11T09:31:12.035Z",
       "cardCount": 8,
       "cards": [
         {
@@ -1219,7 +1606,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T07:11:59.726Z",
-      "updatedAt": "2026-12-06T07:11:59.726Z",
+      "updatedAt": "2026-12-11T09:31:15.816Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1337,7 +1724,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T06:31:01.709Z",
-      "updatedAt": "2026-12-06T06:31:01.709Z",
+      "updatedAt": "2026-12-11T09:31:25.256Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1455,7 +1842,7 @@
       "useCount": 1,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T02:42:12.870Z",
-      "updatedAt": "2026-12-06T02:42:12.870Z",
+      "updatedAt": "2026-12-11T09:31:28.388Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1573,7 +1960,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-05T08:31:45.718Z",
-      "updatedAt": "2026-12-05T08:33:20.063Z",
+      "updatedAt": "2026-12-11T09:30:17.637Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1691,7 +2078,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T13:00:31.072Z",
-      "updatedAt": "2026-12-04T13:00:31.072Z",
+      "updatedAt": "2026-12-11T09:31:30.391Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1809,7 +2196,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T11:20:11.544Z",
-      "updatedAt": "2026-12-04T11:20:11.544Z",
+      "updatedAt": "2026-12-11T09:31:33.829Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1927,7 +2314,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T10:59:50.339Z",
-      "updatedAt": "2026-12-04T10:59:50.339Z",
+      "updatedAt": "2026-12-11T09:31:21.698Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2045,7 +2432,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T08:35:16.848Z",
-      "updatedAt": "2026-12-04T08:35:16.848Z",
+      "updatedAt": "2026-12-11T09:31:18.826Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2163,7 +2550,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-03T15:05:49.334Z",
-      "updatedAt": "2026-12-03T15:05:49.334Z",
+      "updatedAt": "2026-12-11T09:30:54.494Z",
       "cardCount": 9,
       "cards": [
         {

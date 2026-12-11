@@ -20,7 +20,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ## Browse by Grid Size
 
-[`3×3 (21)`](#grid-3x3) · [`4×3 (2)`](#grid-4x3)
+[`3×3 (23)`](#grid-3x3) · [`4×3 (3)`](#grid-4x3)
 
 ## Table of Contents
 
@@ -46,10 +46,10 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 | Metric | Count |
 | :--- | :--- |
-| Total Templates | 23 |
+| Total Templates | 26 |
 | Grid Sizes Covered | 2 |
 | Featured Layouts | 6 |
-| Last Updated | Thursday, December 10, 2026 at 9:24:05 AM UTC |
+| Last Updated | Friday, December 11, 2026 at 8:38:50 PM UTC |
 
 ## Featured Binder Pages
 
@@ -141,92 +141,92 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
 
-### No. 4: Winter is Coming Pokemon Binder Page
+### No. 4: Sidekicks & Scenes Binder Page
 
-<a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
+<a href="https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/63c6e280-6dcd-48ea-a5a2-2e354de94062.webp" alt="Sidekicks &amp; Scenes Binder Page" width="360" /></a>
 
 - **Grid:** 3×3
 - **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&s=46)
+- **Published:** December 11, 2026
+- **Source:** [Original Post](https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/)
 
 <details>
 <summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
-| Méga-Momartik-ex | Héros Transcendants | 275 | Special Illustration Rare |
-| Cobaltium | Foudre Noire | 144 | Illustration Rare |
-| Blizzi | Méga-Évolution | 140 | Illustration Rare |
-| Frissonille | Forces Temporelles | 168 | Illustration Rare |
-| Dimoret | Héros Transcendants | 228 | Illustration Rare |
-| Stalgamin | Héros Transcendants | 227 | Illustration Rare |
-| Sorbouboul | Flamme Blanche | 113 | Illustration Rare |
-| Polarhume | Foudre Noire | 109 | Illustration Rare |
-| Dragmara | Équilibre Parfait | 092 | Illustration Rare |
+| Serperior V | Silver Tempest Trainer Gallery | TG13 | Holo Rare V |
+| Arceus V | SWSH Black Star Promos | SWSH204 | Promo |
+| Flareon VMAX | SWSH Black Star Promos | SWSH180 | Promo |
+| Kricketune V | Silver Tempest Trainer Gallery | TG12 | Holo Rare V |
+| Hop's Wooloo | Journey Together | 170 | Illustration Rare |
+| Ditto | Crown Zenith Galarian Gallery | GG22 | Rare |
+| Pinsir | Twilight Masquerade | 168 | Illustration Rare |
+| Alolan Dugtrio | Surging Sparks | 208 | Illustration Rare |
+| Electivire | Crown Zenith Galarian Gallery | GG08 | Rare |
 
 </details>
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062)**
 
-### No. 5: Daily Pokémon Bites binder page
+### No. 5: Blooms & Buddies binder page
 
-<a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
+<a href="https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/171796af-a58e-44f6-a68c-2b1b7b1a3fdf.webp" alt="Blooms &amp; Buddies binder page" width="360" /></a>
 
 - **Grid:** 3×3
 - **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://www.facebook.com/share/p/1ENFKieFmG/)
+- **Published:** December 11, 2026
+- **Source:** [Original Post](https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos)
 
 <details>
 <summary><strong>Cards Table (9)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
-| Vanillish | Paradox Rift | 190 | Illustration Rare |
-| Crocalor | Paldea Evolved | 202 | Illustration Rare |
-| Eiscue | Paldea Evolved | 205 | Illustration Rare |
-| Snorlax | Lost Origin Trainer Gallery | TG10 | Rare |
-| Morpeko | Paradox Rift | 206 | Illustration Rare |
-| Mightyena | Astral Radiance Trainer Gallery | TG09 | Rare |
-| Oranguru | Brilliant Stars Trainer Gallery | TG12 | Rare |
-| Arven's Greedent | Destined Rivals | 205 | Illustration Rare |
-| Alcremie | Brilliant Stars Trainer Gallery | TG08 | Rare |
+| Beedrill V | Astral Radiance | 161 | Ultra Rare |
+| Pikachu | SVP Black Star Promos | 088 | Promo |
+| Lillie's Clefairy ex | Journey Together | 184 | Special Illustration Rare |
+| Sprigatito | Paldea Evolved | 196 | Illustration Rare |
+| Venusaur ex | 151 | 198 | Special Illustration Rare |
+| Servine | Black Bolt | 088 | Illustration Rare |
+| Maushold | Paldea Evolved | 226 | Illustration Rare |
+| Ivysaur | 151 | 167 | Illustration Rare |
+| Roserade | Lost Origin Trainer Gallery | TG02 | Rare |
 
 </details>
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf)**
 
-### No. 6: Twin Sparks binder page
+### No. 6: XY Legendary binder page
 
-<a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
+<a href="https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/00d6cbf5-e9b8-4ace-83cf-d6d189b13464.png" alt="XY Legendary binder page" width="360" /></a>
 
 - **Grid:** 4×3
 - **Cards:** 12
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/CardGameNomad/status/2038364508897292489)
+- **Published:** December 10, 2026
+- **Source:** [Original Post](https://x.com/PZPTCG/status/2008894012795838487)
 
 <details>
 <summary><strong>Cards Table (12)</strong></summary>
 
 | Card | Set | # | Rarity |
 | :--- | :--- | :--- | :--- |
-| Plusle | EX trainer Kit 2 (Plusle) | 6 | — |
-| Minun | Hidden Legends | 67 | Common |
-| Plusle | Hidden Legends | 69 | Common |
-| Minun | EX trainer Kit 2 (Minun) | 6 | — |
-| Plusle | Legendary Treasures | 47 | Uncommon |
-| Plusle | Paradox Rift | 193 | Illustration Rare |
-| Minun | Paradox Rift | 194 | Illustration Rare |
-| Minun | Legendary Treasures | 48 | Uncommon |
-| Plusle | Deoxys | 44 | Uncommon |
-| Plusle | POP Series 3 | 5 | Rare |
-| Minun | POP Series 3 | 4 | Rare |
-| Minun | Deoxys | 41 | Uncommon |
+| Latios | XY Black Star Promos | XY79 | Promo |
+| Latias | XY Black Star Promos | XY78 | Promo |
+| Reshiram | XY Black Star Promos | XY74 | Promo |
+| Black Kyurem | XY Black Star Promos | XY80 | Promo |
+| Zekrom | XY Black Star Promos | XY76 | Promo |
+| Regigigas | XY Black Star Promos | XY82 | Promo |
+| Arceus | XY Black Star Promos | XY83 | Promo |
+| White Kyurem | XY Black Star Promos | XY81 | Promo |
+| Palkia | XY Black Star Promos | XY75 | Promo |
+| Dialga | XY Black Star Promos | XY77 | Promo |
+| Pikachu EX | XY Black Star Promos | XY84 | Promo |
+| Hoopa EX | XY Black Star Promos | XY85 | Promo |
 
 </details>
 
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464)**
 
 
 ## All Binder Page Templates
@@ -235,9 +235,65 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-3x3"></a>
 
-### 3×3 Binder Pages (21)
+### 3×3 Binder Pages (23)
 
-### No. 1: Winter is Coming Pokemon Binder Page
+### No. 1: Sidekicks & Scenes Binder Page
+
+<a href="https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/63c6e280-6dcd-48ea-a5a2-2e354de94062.webp" alt="Sidekicks &amp; Scenes Binder Page" width="360" /></a>
+
+- **Grid:** 3×3
+- **Cards:** 9
+- **Published:** December 11, 2026
+- **Source:** [Original Post](https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/)
+
+<details>
+<summary><strong>Cards Table (9)</strong></summary>
+
+| Card | Set | # | Rarity |
+| :--- | :--- | :--- | :--- |
+| Serperior V | Silver Tempest Trainer Gallery | TG13 | Holo Rare V |
+| Arceus V | SWSH Black Star Promos | SWSH204 | Promo |
+| Flareon VMAX | SWSH Black Star Promos | SWSH180 | Promo |
+| Kricketune V | Silver Tempest Trainer Gallery | TG12 | Holo Rare V |
+| Hop's Wooloo | Journey Together | 170 | Illustration Rare |
+| Ditto | Crown Zenith Galarian Gallery | GG22 | Rare |
+| Pinsir | Twilight Masquerade | 168 | Illustration Rare |
+| Alolan Dugtrio | Surging Sparks | 208 | Illustration Rare |
+| Electivire | Crown Zenith Galarian Gallery | GG08 | Rare |
+
+</details>
+
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062)**
+
+### No. 2: Blooms & Buddies binder page
+
+<a href="https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/171796af-a58e-44f6-a68c-2b1b7b1a3fdf.webp" alt="Blooms &amp; Buddies binder page" width="360" /></a>
+
+- **Grid:** 3×3
+- **Cards:** 9
+- **Published:** December 11, 2026
+- **Source:** [Original Post](https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos)
+
+<details>
+<summary><strong>Cards Table (9)</strong></summary>
+
+| Card | Set | # | Rarity |
+| :--- | :--- | :--- | :--- |
+| Beedrill V | Astral Radiance | 161 | Ultra Rare |
+| Pikachu | SVP Black Star Promos | 088 | Promo |
+| Lillie's Clefairy ex | Journey Together | 184 | Special Illustration Rare |
+| Sprigatito | Paldea Evolved | 196 | Illustration Rare |
+| Venusaur ex | 151 | 198 | Special Illustration Rare |
+| Servine | Black Bolt | 088 | Illustration Rare |
+| Maushold | Paldea Evolved | 226 | Illustration Rare |
+| Ivysaur | 151 | 167 | Illustration Rare |
+| Roserade | Lost Origin Trainer Gallery | TG02 | Rare |
+
+</details>
+
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf)**
+
+### No. 3: Winter is Coming Pokemon Binder Page
 
 <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
 
@@ -265,7 +321,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
 
-### No. 2: Daily Pokémon Bites binder page
+### No. 4: Daily Pokémon Bites binder page
 
 <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
 
@@ -293,7 +349,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
 
-### No. 3: Lazy fall themed binder page
+### No. 5: Lazy fall themed binder page
 
 <a href="https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/b1ad1966-194d-49bb-a4ce-7f448c35c7da.png" alt="Lazy fall themed binder page" width="360" /></a>
 
@@ -321,7 +377,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da)**
 
-### No. 4: sleepy Pokemon 😴binder page
+### No. 6: sleepy Pokemon 😴binder page
 
 <a href="https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/802f5161-cf06-4659-9085-36c7751d6384.png" alt="sleepy Pokemon 😴binder page" width="360" /></a>
 
@@ -349,7 +405,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384)**
 
-### No. 5: Page de binder sur le thème: Pokémon gourmands 🍰
+### No. 7: Page de binder sur le thème: Pokémon gourmands 🍰
 
 <a href="https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0346b8e6-9898-4dd4-8b74-fdc46f76fc62.png" alt="Page de binder sur le thème: Pokémon gourmands 🍰" width="360" /></a>
 
@@ -377,7 +433,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62)**
 
-### No. 6: Pokemon binder page inspo 💫     hidden pond edition
+### No. 8: Pokemon binder page inspo 💫     hidden pond edition
 
 <a href="https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d0811905-fa99-4762-b327-a1984d65beda.png" alt="Pokemon binder page inspo 💫     hidden pond edition" width="360" /></a>
 
@@ -405,7 +461,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda)**
 
-### No. 7: Nature Theme Pokemon binder page
+### No. 9: Nature Theme Pokemon binder page
 
 <a href="https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d.png" alt="Nature Theme Pokemon binder page" width="360" /></a>
 
@@ -433,7 +489,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d)**
 
-### No. 8: pink binder page pokemon
+### No. 10: pink binder page pokemon
 
 <a href="https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1bd457c1-ea82-403e-ace9-9eaf2122f792.png" alt="pink binder page pokemon" width="360" /></a>
 
@@ -461,7 +517,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792)**
 
-### No. 9: Dee Reynolds Pokemon binder page
+### No. 11: Dee Reynolds Pokemon binder page
 
 <a href="https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1397e126-73d1-4200-b313-e9aa7a4e5199.png" alt="Dee Reynolds Pokemon binder page" width="360" /></a>
 
@@ -487,7 +543,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199)**
 
-### No. 10: Legacy of the Burned Tower binder page
+### No. 12: Legacy of the Burned Tower binder page
 
 <a href="https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/ee4f7355-db00-45e0-b64e-364b402210b0.png" alt="Legacy of the Burned Tower binder page" width="360" /></a>
 
@@ -515,7 +571,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0)**
 
-### No. 11: A Pokémon binder page for a day indoors.
+### No. 13: A Pokémon binder page for a day indoors.
 
 <a href="https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c2345339-9ce4-449d-84d2-9f4434893a98.png" alt="A Pokémon binder page for a day indoors." width="360" /></a>
 
@@ -543,7 +599,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98)**
 
-### No. 12: binder page SLICE OF HOME v1 🏡
+### No. 14: binder page SLICE OF HOME v1 🏡
 
 <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="360" /></a>
 
@@ -571,7 +627,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
 
-### No. 13: Page de binder sur le thème: Travaux 🚧
+### No. 15: Page de binder sur le thème: Travaux 🚧
 
 <a href="https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c121a9bf-6db4-4720-8e1a-d0669d4faea3.png" alt="Page de binder sur le thème: Travaux 🚧" width="360" /></a>
 
@@ -599,7 +655,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3)**
 
-### No. 14: Green 🌱Binder page
+### No. 16: Green 🌱Binder page
 
 <a href="https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc.png" alt="Green 🌱Binder page" width="360" /></a>
 
@@ -627,7 +683,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc)**
 
-### No. 15: Dailey Binder Page
+### No. 17: Dailey Binder Page
 
 <a href="https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35.png" alt="Dailey Binder Page" width="360" /></a>
 
@@ -655,7 +711,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35)**
 
-### No. 16: Page de binder sur le thème: Dunes & déserts 🏜️
+### No. 18: Page de binder sur le thème: Dunes & déserts 🏜️
 
 <a href="https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/aa2f3f84-78a1-41f2-860b-840ad88a86f7.png" alt="Page de binder sur le thème: Dunes &amp; déserts 🏜️" width="360" /></a>
 
@@ -683,7 +739,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7)**
 
-### No. 17: Page de binder sur le thème: Coucher de soleil 🌅
+### No. 19: Page de binder sur le thème: Coucher de soleil 🌅
 
 <a href="https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/491ca4fe-f48c-4415-b8a1-47203736f888.png" alt="Page de binder sur le thème: Coucher de soleil 🌅" width="360" /></a>
 
@@ -711,7 +767,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888)**
 
-### No. 18: tgcp binder page
+### No. 20: tgcp binder page
 
 <a href="https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/64c73d17-ba98-4eee-9521-5e4897078195.png" alt="tgcp binder page" width="360" /></a>
 
@@ -739,7 +795,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195)**
 
-### No. 19: Pokemon binder page inspo 💫   cozy Sunday theme
+### No. 21: Pokemon binder page inspo 💫   cozy Sunday theme
 
 <a href="https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f.png" alt="Pokemon binder page inspo 💫   cozy Sunday theme" width="360" /></a>
 
@@ -767,7 +823,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f)**
 
-### No. 20: Page d'inspiration binder, Pokémon sur une branche
+### No. 22: Page d'inspiration binder, Pokémon sur une branche
 
 <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="360" /></a>
 
@@ -795,7 +851,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
 
-### No. 21: Pokemon binder page inspo 💫   forest theme
+### No. 23: Pokemon binder page inspo 💫   forest theme
 
 <a href="https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/9ece9037-3a12-4b83-b6b9-ef56d695d603.png" alt="Pokemon binder page inspo 💫   forest theme" width="360" /></a>
 
@@ -826,9 +882,40 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-4x3"></a>
 
-### 4×3 Binder Pages (2)
+### 4×3 Binder Pages (3)
 
-### No. 1: Twin Sparks binder page
+### No. 1: XY Legendary binder page
+
+<a href="https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/00d6cbf5-e9b8-4ace-83cf-d6d189b13464.png" alt="XY Legendary binder page" width="360" /></a>
+
+- **Grid:** 4×3
+- **Cards:** 12
+- **Published:** December 10, 2026
+- **Source:** [Original Post](https://x.com/PZPTCG/status/2008894012795838487)
+
+<details>
+<summary><strong>Cards Table (12)</strong></summary>
+
+| Card | Set | # | Rarity |
+| :--- | :--- | :--- | :--- |
+| Latios | XY Black Star Promos | XY79 | Promo |
+| Latias | XY Black Star Promos | XY78 | Promo |
+| Reshiram | XY Black Star Promos | XY74 | Promo |
+| Black Kyurem | XY Black Star Promos | XY80 | Promo |
+| Zekrom | XY Black Star Promos | XY76 | Promo |
+| Regigigas | XY Black Star Promos | XY82 | Promo |
+| Arceus | XY Black Star Promos | XY83 | Promo |
+| White Kyurem | XY Black Star Promos | XY81 | Promo |
+| Palkia | XY Black Star Promos | XY75 | Promo |
+| Dialga | XY Black Star Promos | XY77 | Promo |
+| Pikachu EX | XY Black Star Promos | XY84 | Promo |
+| Hoopa EX | XY Black Star Promos | XY85 | Promo |
+
+</details>
+
+**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464)**
+
+### No. 2: Twin Sparks binder page
 
 <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
 
@@ -859,7 +946,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 **[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
 
-### No. 2: Binder page inspo themed "astronomy". 🌠
+### No. 3: Binder page inspo themed "astronomy". 🌠
 
 <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="360" /></a>
 
