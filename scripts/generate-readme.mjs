@@ -50,16 +50,13 @@ function escapeHtmlAttr(text) {
     .replace(/>/g, '&gt;');
 }
 
-function formatDate(iso) {
-  if (!iso) return '—';
-  const date = new Date(iso);
-  if (Number.isNaN(date.getTime())) return '—';
-  return date.toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    timeZone: 'UTC',
-  });
+/** 剥离历史上游可能附带的 /cdn-cgi/image/... 包装，直接保留底层 R2 公开直链。 */
+function normalizeCoverUrl(url) {
+  if (!url) return null;
+  return String(url).replace(
+    /^(?:https?:\/\/[^/]+)?\/cdn-cgi\/image\/[^/]+\//,
+    ''
+  );
 }
 
 function formatTimestamp(iso) {
@@ -77,70 +74,47 @@ function formatTimestamp(iso) {
   });
 }
 
-function gridLabel(tpl) {
-  return `${tpl.cols}×${tpl.rows}`;
-}
-
 function gridAnchor(grid) {
   return `grid-${String(grid).toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 }
 
-function renderTemplateBlock(tpl, index, { featured = false } = {}) {
+const GRID_COLUMNS = 3;
+
+function renderTemplateCell(tpl) {
   const title = escapeMd(tpl.title || 'Untitled Binder Page');
-  const grid = gridLabel(tpl);
-  const cards = Array.isArray(tpl.cards) ? tpl.cards : [];
-  const cardCount =
-    typeof tpl.cardCount === 'number' ? tpl.cardCount : cards.length;
   const pageUrl = tpl.url || `${SITE_URL}/binder-template/${tpl.id}`;
+  const coverUrl = normalizeCoverUrl(tpl.cover);
 
-  const lines = [];
-  lines.push(`### No. ${index}: ${title}`);
-  lines.push('');
-
-  if (tpl.cover) {
-    lines.push(
-      `<a href="${escapeHtmlAttr(pageUrl)}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtmlAttr(tpl.cover)}" alt="${escapeHtmlAttr(title)}" width="360" /></a>`
-    );
-    lines.push('');
-  }
-
-  const metaParts = [
-    `**Grid:** ${grid}`,
-    `**Cards:** ${cardCount}`,
-    `**Published:** ${formatDate(tpl.publishedAt || tpl.updatedAt)}`,
-  ];
+  const linkParts = [`<a href="${escapeHtmlAttr(pageUrl)}">Card List</a>`];
   if (tpl.sourceUrl) {
-    metaParts.push(`**Source:** [Original Post](${tpl.sourceUrl})`);
+    linkParts.push(`<a href="${escapeHtmlAttr(tpl.sourceUrl)}">Source</a>`);
   }
-  for (const part of metaParts) {
-    lines.push(`- ${part}`);
-  }
-  lines.push('');
 
-  if (cards.length > 0) {
-    lines.push('<details>');
+  const lines = ['    <td width="33%" align="center" valign="top">'];
+  if (coverUrl) {
+    lines.push(`      <a href="${escapeHtmlAttr(pageUrl)}">`);
     lines.push(
-      `<summary><strong>Cards Table (${cards.length})</strong></summary>`
+      `        <img src="${escapeHtmlAttr(coverUrl)}" alt="${escapeHtmlAttr(title)}" width="100%" />`
     );
-    lines.push('');
-    lines.push('| Card | Set | # | Rarity |');
-    lines.push('| :--- | :--- | :--- | :--- |');
-    for (const card of cards) {
-      const name = escapeMd(card.name || 'Custom image');
-      const setName = escapeMd(card.setName || '—');
-      const num = escapeMd(card.number || '—');
-      const rarity = escapeMd(card.rarity || '—');
-      lines.push(`| ${name} | ${setName} | ${num} | ${rarity} |`);
-    }
-    lines.push('');
-    lines.push('</details>');
-    lines.push('');
+    lines.push('      </a>');
+    lines.push('      <br />');
   }
-
-  lines.push(`**[Open & Use This Template on BinderPage →](${pageUrl})**`);
-  lines.push('');
-
+  lines.push(`      ${linkParts.join(' · ')}`);
+  lines.push('    </td>');
   return lines.join('\n');
+}
+
+function renderTemplateGrid(templates) {
+  const rows = [];
+  for (let i = 0; i < templates.length; i += GRID_COLUMNS) {
+    const slice = templates.slice(i, i + GRID_COLUMNS);
+    const cells = slice.map((tpl) => renderTemplateCell(tpl));
+    while (cells.length < GRID_COLUMNS) {
+      cells.push('    <td width="33%"></td>');
+    }
+    rows.push(`  <tr>\n${cells.join('\n')}\n  </tr>`);
+  }
+  return `<table>\n${rows.join('\n')}\n</table>\n`;
 }
 
 function buildReadme(payload) {
@@ -231,14 +205,12 @@ ${gridLinks}`);
 | Last Updated | ${formatTimestamp(generatedAt)} |`);
 
   if (featured.length > 0) {
-    const featuredBlocks = featured
-      .map((tpl, i) => renderTemplateBlock(tpl, i + 1, { featured: true }))
-      .join('\n');
+    const featuredGrid = renderTemplateGrid(featured);
     sections.push(`## Featured Binder Pages
 
 > Most-used and most-favorited Pokémon binder page ideas from the BinderPage community.
 
-${featuredBlocks}`);
+${featuredGrid}`);
   } else {
     sections.push(`## Featured Binder Pages
 
@@ -248,10 +220,8 @@ ${featuredBlocks}`);
   if (templates.length > 0) {
     const groupBlocks = sortedGrids.map(([grid, list]) => {
       const display = grid.replace('x', '×');
-      const items = list
-        .map((tpl, i) => renderTemplateBlock(tpl, i + 1))
-        .join('\n');
-      return `<a id="${gridAnchor(grid)}"></a>\n\n### ${display} Binder Pages (${list.length})\n\n${items}`;
+      const itemsGrid = renderTemplateGrid(list);
+      return `<a id="${gridAnchor(grid)}"></a>\n\n### ${display} Binder Pages (${list.length})\n\n${itemsGrid}`;
     });
     sections.push(`## All Binder Page Templates
 
@@ -293,6 +263,12 @@ async function loadPayload({ api, fromFile }) {
     throw new Error(`Failed to fetch ${api}: HTTP ${response.status}`);
   }
   const payload = await response.json();
+  if (Array.isArray(payload.templates)) {
+    payload.templates = payload.templates.map((tpl) => ({
+      ...tpl,
+      cover: normalizeCoverUrl(tpl.cover),
+    }));
+  }
   await fs.mkdir(path.dirname(DATA_PATH), { recursive: true });
   await fs.writeFile(DATA_PATH, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
   return payload;

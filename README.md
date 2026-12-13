@@ -55,202 +55,54 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 > Most-used and most-favorited Pokémon binder page ideas from the BinderPage community.
 
-### No. 1: binder page SLICE OF HOME v1 🏡
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 6, 2026
-- **Source:** [Original Post](https://www.threads.com/@ghxultcg/post/DYc97MsEvXB)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Joltik | White Flare | 116 | Illustration Rare |
-| Mimikyu | SVP Black Star Promos | 075 | Promo |
-| Yamper | Phantasmal Flames | 099 | Illustration Rare |
-| Eevee | SVP Black Star Promos | 173 | Promo |
-| Plusle | Paradox Rift | 193 | Illustration Rare |
-| Minun | Paradox Rift | 194 | Illustration Rare |
-| Raichu | Paldea Evolved | 211 | Illustration Rare |
-| Litten | Temporal Forces | 167 | Illustration Rare |
-| Herdier | White Flare | 155 | Illustration Rare |
-
-</details>
-
-### No. 2: Binder page inspo themed "astronomy". 🌠
-
-`4×3` `11 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="360" /></a>
-
-- **Grid:** 4×3
-- **Cards:** 11
-- **Published:** December 3, 2026
-- **Source:** [Original Post](https://x.com/0xLevi/status/2096637048341811385/photo/1)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
-
-<details>
-<summary><strong>Cards in this Layout (11)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Minior | Paradox Rift | 201 | Illustration Rare |
-| Deoxys VMAX | Crown Zenith Galarian Gallery | GG45 | Ultra Rare |
-| Deoxys VSTAR | Crown Zenith Galarian Gallery | GG46 | Ultra Rare |
-| Mega Clefable ex | Perfect Order | 119 | Special Illustration Rare |
-| 已粘贴 2026-12-02 下午9.50.12 | Custom | — | — |
-| Jirachi | XY Black Star Promos | XY67a | Promo |
-| Clefairy | Perfect Order | 094 | Illustration Rare |
-| Helioptile | Mega Evolution | 143 | Illustration Rare |
-| Claydol | Chaos Rising | 092 | Illustration Rare |
-| ソルロック | VSTARユニバース | 189 | Illustration Rare |
-| ルナトーン | VSTARユニバース | 184 | Illustration Rare |
-
-</details>
-
-### No. 3: Page d'inspiration binder, Pokémon sur une branche
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 2, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2070812411875975440)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Serpente-Eau-ex | Forces Temporelles | 205 | Special Illustration Rare |
-| Zorua | Shrouded Fable | 075 | Illustration Rare |
-| Fortusimia | Fable Nébuleuse | 072 | Illustration Rare |
-| Miaouss | Flammes Fantasmagoriques | 106 | Illustration Rare |
-| Némélios | Évolutions à Paldea | 200 | Illustration Rare |
-| Léopardus | Flamme Blanche | 137 | Illustration Rare |
-| Vibraninf | Étincelles Déferlantes | 206 | Illustration Rare |
-| Marisson | Chaos Ascendant | 087 | Illustration Rare |
-| Terracruel | Faille Paradoxe | 185 | Illustration Rare |
-
-</details>
-
-### No. 4: Winter is Coming Pokemon Binder Page
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&s=46)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Méga-Momartik-ex | Héros Transcendants | 275 | Special Illustration Rare |
-| Cobaltium | Foudre Noire | 144 | Illustration Rare |
-| Blizzi | Méga-Évolution | 140 | Illustration Rare |
-| Frissonille | Forces Temporelles | 168 | Illustration Rare |
-| Dimoret | Héros Transcendants | 228 | Illustration Rare |
-| Stalgamin | Héros Transcendants | 227 | Illustration Rare |
-| Sorbouboul | Flamme Blanche | 113 | Illustration Rare |
-| Polarhume | Foudre Noire | 109 | Illustration Rare |
-| Dragmara | Équilibre Parfait | 092 | Illustration Rare |
-
-</details>
-
-### No. 5: Daily Pokémon Bites binder page
-
-`3×3` `9 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://www.facebook.com/share/p/1ENFKieFmG/)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Vanillish | Paradox Rift | 190 | Illustration Rare |
-| Crocalor | Paldea Evolved | 202 | Illustration Rare |
-| Eiscue | Paldea Evolved | 205 | Illustration Rare |
-| Snorlax | Lost Origin Trainer Gallery | TG10 | Rare |
-| Morpeko | Paradox Rift | 206 | Illustration Rare |
-| Mightyena | Astral Radiance Trainer Gallery | TG09 | Rare |
-| Oranguru | Brilliant Stars Trainer Gallery | TG12 | Rare |
-| Arven's Greedent | Destined Rivals | 205 | Illustration Rare |
-| Alcremie | Brilliant Stars Trainer Gallery | TG08 | Rare |
-
-</details>
-
-### No. 6: Twin Sparks binder page
-
-`4×3` `12 cards` `Featured`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
-
-- **Grid:** 4×3
-- **Cards:** 12
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/CardGameNomad/status/2038364508897292489)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
-
-<details>
-<summary><strong>Cards in this Layout (12)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Plusle | EX trainer Kit 2 (Plusle) | 6 | — |
-| Minun | Hidden Legends | 67 | Common |
-| Plusle | Hidden Legends | 69 | Common |
-| Minun | EX trainer Kit 2 (Minun) | 6 | — |
-| Plusle | Legendary Treasures | 47 | Uncommon |
-| Plusle | Paradox Rift | 193 | Illustration Rare |
-| Minun | Paradox Rift | 194 | Illustration Rare |
-| Minun | Legendary Treasures | 48 | Uncommon |
-| Plusle | Deoxys | 44 | Uncommon |
-| Plusle | POP Series 3 | 5 | Rare |
-| Minun | POP Series 3 | 4 | Rare |
-| Minun | Deoxys | 41 | Uncommon |
-
-</details>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">
+        <img src="https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">Card List</a> · <a href="https://www.threads.com/@ghxultcg/post/DYc97MsEvXB">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">
+        <img src="https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">
+        <img src="https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">Card List</a> · <a href="https://x.com/Sakihako_/status/2070812411875975440">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118">
+        <img src="https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118">Card List</a> · <a href="https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&amp;s=46">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383">
+        <img src="https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383">Card List</a> · <a href="https://www.facebook.com/share/p/1ENFKieFmG/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c">
+        <img src="https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c">Card List</a> · <a href="https://x.com/CardGameNomad/status/2038364508897292489">Source</a>
+    </td>
+  </tr>
+</table>
 
 
 ## All Binder Page Templates
@@ -261,749 +113,194 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ### 3×3 Binder Pages (21)
 
-### No. 1: Winter is Coming Pokemon Binder Page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&s=46)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Méga-Momartik-ex | Héros Transcendants | 275 | Special Illustration Rare |
-| Cobaltium | Foudre Noire | 144 | Illustration Rare |
-| Blizzi | Méga-Évolution | 140 | Illustration Rare |
-| Frissonille | Forces Temporelles | 168 | Illustration Rare |
-| Dimoret | Héros Transcendants | 228 | Illustration Rare |
-| Stalgamin | Héros Transcendants | 227 | Illustration Rare |
-| Sorbouboul | Flamme Blanche | 113 | Illustration Rare |
-| Polarhume | Foudre Noire | 109 | Illustration Rare |
-| Dragmara | Équilibre Parfait | 092 | Illustration Rare |
-
-</details>
-
-### No. 2: Daily Pokémon Bites binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://www.facebook.com/share/p/1ENFKieFmG/)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Vanillish | Paradox Rift | 190 | Illustration Rare |
-| Crocalor | Paldea Evolved | 202 | Illustration Rare |
-| Eiscue | Paldea Evolved | 205 | Illustration Rare |
-| Snorlax | Lost Origin Trainer Gallery | TG10 | Rare |
-| Morpeko | Paradox Rift | 206 | Illustration Rare |
-| Mightyena | Astral Radiance Trainer Gallery | TG09 | Rare |
-| Oranguru | Brilliant Stars Trainer Gallery | TG12 | Rare |
-| Arven's Greedent | Destined Rivals | 205 | Illustration Rare |
-| Alcremie | Brilliant Stars Trainer Gallery | TG08 | Rare |
-
-</details>
-
-### No. 3: Lazy fall themed binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/b1ad1966-194d-49bb-a4ce-7f448c35c7da.png" alt="Lazy fall themed binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://www.reddit.com/r/PokemonBinderDesign/comments/1yeukpm/lazy_fall_themed_page/?share_id=UsSrN4cw5_ZULL_fz6t8U&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Pawmot | Scarlet & Violet | 209 | Illustration Rare |
-| Lechonk | Obsidian Flames | 209 | Illustration Rare |
-| Flapple | Surging Sparks | 210 | Illustration Rare |
-| Scorbunny | Ascended Heroes | 225 | Illustration Rare |
-| Hydrapple ex | Stellar Crown | 167 | Special Illustration Rare |
-| Appletun | Surging Sparks | 211 | Illustration Rare |
-| Tyranitar V | Battle Styles | 155 | Ultra Rare |
-| Applin | Twilight Masquerade | 185 | Illustration Rare |
-| Greedent V | Fusion Strike | 257 | Ultra Rare |
-
-</details>
-
-### No. 4: sleepy Pokemon 😴binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/802f5161-cf06-4659-9085-36c7751d6384.png" alt="sleepy Pokemon 😴binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 8, 2026
-- **Source:** [Original Post](https://x.com/StevenxTCG/status/2069200149281210832)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Vileplume GX | Cosmic Eclipse | 211 | Ultra Rare |
-| Tyranitar V | Battle Styles | 155 | Ultra Rare |
-| Espeon VMAX | Fusion Strike | 270 | Secret Rare |
-| Bulbasaur | 151 | 166 | Illustration Rare |
-| Pikachu | Lost Origin Trainer Gallery | TG05 | Rare |
-| Eevee | SVP Black Star Promos | 173 | Promo |
-| Lechonk | Obsidian Flames | 209 | Illustration Rare |
-| Raichu | Paldea Evolved | 211 | Illustration Rare |
-| Snorlax | SVP Black Star Promos | 051 | Promo |
-
-</details>
-
-### No. 5: Page de binder sur le thème: Pokémon gourmands 🍰
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0346b8e6-9898-4dd4-8b74-fdc46f76fc62.png" alt="Page de binder sur le thème: Pokémon gourmands 🍰" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 8, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2123168839126901226?a=SspAKuLErwkg8Cjiq-o&s=20)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Pâtachiot | Écarlate et Violet | 213 | Illustration Rare |
-| Briochien-ex | Couronne Stellaire | 169 | Special Illustration Rare |
-| Morpeko | Faille Paradoxe | 206 | Illustration Rare |
-| Miltank | Crown Zenith Galarian Gallery | GG24 | Rare |
-| Snorlax | Lost Origin Trainer Gallery | TG10 | Rare |
-| Alcremie | Brilliant Stars Trainer Gallery | TG08 | Rare |
-| Dratatin | Étincelles Déferlantes | 211 | Illustration Rare |
-| Rongrigou V | Poing de Fusion | 257 | Ultra Rare |
-| Pomdramour | Mascarade Crépusculaire | 170 | Illustration Rare |
-
-</details>
-
-### No. 6: Pokemon binder page inspo 💫     hidden pond edition
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d0811905-fa99-4762-b327-a1984d65beda.png" alt="Pokemon binder page inspo 💫     hidden pond edition" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 8, 2026
-- **Source:** [Original Post](https://x.com/justmeg/status/2068363544660152474?a=ejVv3iZ-y4VMjeNNh3A&s=46)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Sliggoo | Chaos Rising | 095 | Illustration Rare |
-| Leavanny | White Flare | 089 | Illustration Rare |
-| Snorlax | SVP Black Star Promos | 051 | Promo |
-| Froakie | Chaos Rising | 088 | Illustration Rare |
-| Frogadier | Chaos Rising | 089 | Illustration Rare |
-| Ducklett | White Flare | 109 | Illustration Rare |
-| Feebas | Surging Sparks | 198 | Illustration Rare |
-| Omanyte | 151 | 180 | Illustration Rare |
-| Basculin | White Flare | 108 | Illustration Rare |
-
-</details>
-
-### No. 7: Nature Theme Pokemon binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d.png" alt="Nature Theme Pokemon binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 8, 2026
-- **Source:** [Original Post](https://www.threads.com/@reiichi2342/post/Dgqa3R1IJIX/media?xmt=AQG0nn_6v1SQLR61h9JD4l4OzDc5eN2Dr6hZZQzfldro34N9LZvqugiHkkIJb4EMPHi16-o)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Petilil | Black Bolt | 091 | Illustration Rare |
-| Pawmi | Paldean Fates | 226 | Illustration Rare |
-| Fomantis | Pitch Black | 085 | Illustration Rare |
-| Erika's Tangela | Ascended Heroes | 218 | Illustration Rare |
-| Shaymin | Destined Rivals | 185 | Illustration Rare |
-| Gardenia's Vigor | Crown Zenith Galarian Gallery | GG61 | Ultra Rare |
-| Servine | Black Bolt | 088 | Illustration Rare |
-| Sliggoo | Chaos Rising | 095 | Illustration Rare |
-| Azurill | Delta Reign | 115 | Illustration Rare |
-
-</details>
-
-### No. 8: pink binder page pokemon
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1bd457c1-ea82-403e-ace9-9eaf2122f792.png" alt="pink binder page pokemon" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 8, 2026
-- **Source:** [Original Post](https://x.com/PokeTriggz/status/2130052098234708351?a=j0LRlpm3sQh3Y7TzcA0&s=20)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Tinkatink | Paldea Evolved | 216 | Illustration Rare |
-| Flamigo | Paldea Evolved | 227 | Illustration Rare |
-| Slurpuff | Ascended Heroes | 236 | Illustration Rare |
-| Sylveon ex | 30th Celebration | 153 | Special Illustration Rare |
-| Enamorus V | Lost Origin Trainer Gallery | TG18 | Ultra Rare |
-| Mega Diancie ex | Ascended Heroes | 282 | Special Illustration Rare |
-| Milcery | Stellar Crown | 152 | Illustration Rare |
-| Blissey V | Chilling Reign | 183 | Ultra Rare |
-| Wigglytuff | Phantasmal Flames | 105 | Illustration Rare |
-
-</details>
-
-### No. 9: Dee Reynolds Pokemon binder page
-
-`3×3` `8 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1397e126-73d1-4200-b313-e9aa7a4e5199.png" alt="Dee Reynolds Pokemon binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 8
-- **Published:** December 7, 2026
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199)**
-
-<details>
-<summary><strong>Cards in this Layout (8)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| IMG_7578 | Custom | — | — |
-| Smoochum | Aquapolis | 61 | Uncommon |
-| Mr. Mime | Hidden Fates | 43 | Rare |
-| Oricorio | Guardians Rising | 46 | Rare |
-| Spinda | Silver Tempest | 141 | Common |
-| Venipede | Boundaries Crossed | 72 | Common |
-| Espathra | Stellar Crown | 069 | Common |
-| IMG_7578 | Custom | — | — |
-
-</details>
-
-### No. 10: Legacy of the Burned Tower binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/ee4f7355-db00-45e0-b64e-364b402210b0.png" alt="Legacy of the Burned Tower binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 6, 2026
-- **Source:** [Original Post](https://x.com/nolatcg/status/2129334185840296022)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Entei V | Crown Zenith Galarian Gallery | GG36 | Ultra Rare |
-| Suicune V | Crown Zenith Galarian Gallery | GG38 | Ultra Rare |
-| Raikou V | Crown Zenith Galarian Gallery | GG41 | Ultra Rare |
-| Flareon V | SWSH Black Star Promos | SWSH179 | Promo |
-| Vaporeon V | SWSH Black Star Promos | SWSH181 | Promo |
-| Jolteon V | SWSH Black Star Promos | SWSH183 | Promo |
-| Flareon VMAX | SWSH Black Star Promos | SWSH180 | Promo |
-| Vaporeon VMAX | SWSH Black Star Promos | SWSH182 | Promo |
-| Jolteon VMAX | SWSH Black Star Promos | SWSH184 | Promo |
-
-</details>
-
-### No. 11: A Pokémon binder page for a day indoors.
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c2345339-9ce4-449d-84d2-9f4434893a98.png" alt="A Pokémon binder page for a day indoors." width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 6, 2026
-- **Source:** [Original Post](https://www.facebook.com/share/p/1E6hmjhvoy/)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Stufful | Mega Evolution | 154 | Illustration Rare |
-| Minccino | Temporal Forces | 182 | Illustration Rare |
-| Cinccino | Temporal Forces | 183 | Illustration Rare |
-| Saguaro | Paldea Evolved | 270 | Special Illustration Rare |
-| Nacli | Paldea Evolved | 220 | Illustration Rare |
-| Jasmine's Gaze | Surging Sparks | 245 | Special Illustration Rare |
-| Yamper | Phantasmal Flames | 099 | Illustration Rare |
-| Bianca's Devotion | Temporal Forces | 209 | Special Illustration Rare |
-| Espurr | Perfect Order | 095 | Illustration Rare |
-
-</details>
-
-### No. 12: binder page SLICE OF HOME v1 🏡
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 6, 2026
-- **Source:** [Original Post](https://www.threads.com/@ghxultcg/post/DYc97MsEvXB)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Joltik | White Flare | 116 | Illustration Rare |
-| Mimikyu | SVP Black Star Promos | 075 | Promo |
-| Yamper | Phantasmal Flames | 099 | Illustration Rare |
-| Eevee | SVP Black Star Promos | 173 | Promo |
-| Plusle | Paradox Rift | 193 | Illustration Rare |
-| Minun | Paradox Rift | 194 | Illustration Rare |
-| Raichu | Paldea Evolved | 211 | Illustration Rare |
-| Litten | Temporal Forces | 167 | Illustration Rare |
-| Herdier | White Flare | 155 | Illustration Rare |
-
-</details>
-
-### No. 13: Page de binder sur le thème: Travaux 🚧
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c121a9bf-6db4-4720-8e1a-d0669d4faea3.png" alt="Page de binder sur le thème: Travaux 🚧" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 5, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2074129424316838061)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Métang | Chaos Ascendant | 094 | Illustration Rare |
-| Charpenti | Foudre Noire | 125 | Illustration Rare |
-| Steelix | Faille Paradoxe | 208 | Illustration Rare |
-| Charpenti | Mascarade Crépusculaire | 183 | Illustration Rare |
-| Ouvrifier | Foudre Noire | 126 | Illustration Rare |
-| Bétochef | Foudre Noire | 127 | Illustration Rare |
-| Machopeur | 151 | 177 | Illustration Rare |
-| Mackogneur V | Astres Radieux | 172 | Ultra Rare |
-| Métalosse | Forces Temporelles | 178 | Illustration Rare |
-
-</details>
-
-### No. 14: Green 🌱Binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc.png" alt="Green 🌱Binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 4, 2026
-- **Source:** [Original Post](https://x.com/PokeTriggz/status/2128488608302850105)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Slakoth | Surging Sparks | 212 | Illustration Rare |
-| Applin | Twilight Masquerade | 185 | Illustration Rare |
-| Leavanny | White Flare | 089 | Illustration Rare |
-| Solosis | Black Bolt | 118 | Illustration Rare |
-| Iron Leaves ex | Temporal Forces | 203 | Special Illustration Rare |
-| Teal Mask Ogerpon ex | Twilight Masquerade | 211 | Special Illustration Rare |
-| Nymble | Phantasmal Flames | 096 | Illustration Rare |
-| Wo-Chien ex | Paldea Evolved | 257 | Special Illustration Rare |
-| Pansage | Black Bolt | 089 | Illustration Rare |
-
-</details>
-
-### No. 15: Dailey Binder Page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35.png" alt="Dailey Binder Page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 4, 2026
-- **Source:** [Original Post](https://x.com/SFSilentShot/status/2128802847961870775)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Buzzwole GX | Crimson Invasion | 115 | Secret Rare |
-| Skyla | Shining Fates | 72 | Ultra Rare |
-| Level Ball | Battle Styles | 181 | Secret Rare |
-| Rapid Strike Urshifu VMAX | Battle Styles | 169 | Secret Rare |
-| Boss's Orders | Lost Origin Trainer Gallery | TG24 | Ultra Rare |
-| Counter Catcher | Crimson Invasion | 120 | Secret Rare |
-| Pikachu VMAX | Lost Origin Trainer Gallery | TG29 | Secret Rare |
-| Raihan | Crown Zenith Galarian Gallery | GG65 | Ultra Rare |
-| Cape of Toughness | Vivid Voltage | 200 | Secret Rare |
-
-</details>
-
-### No. 16: Page de binder sur le thème: Dunes & déserts 🏜️
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/aa2f3f84-78a1-41f2-860b-840ad88a86f7.png" alt="Page de binder sur le thème: Dunes &amp; déserts 🏜️" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 4, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2127079864515862922)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Mascaïman | Écarlate et Violet | 216 | Illustration Rare |
-| Mascaïman | Foudre Noire | 135 | Illustration Rare |
-| Escroco | Foudre Noire | 136 | Illustration Rare |
-| Crabaraque | Rivalités Destinées | 186 | Illustration Rare |
-| Crabaraque | Foudre Noire | 130 | Illustration Rare |
-| Crocorible | Foudre Noire | 137 | Illustration Rare |
-| Craparoi | Écarlate et Violet | 217 | Illustration Rare |
-| Embrylex | Flammes Obsidiennes | 203 | Illustration Rare |
-| Fermite-ex | Étincelles Déferlantes | 236 | Special Illustration Rare |
-
-</details>
-
-### No. 17: Page de binder sur le thème: Coucher de soleil 🌅
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/491ca4fe-f48c-4415-b8a1-47203736f888.png" alt="Page de binder sur le thème: Coucher de soleil 🌅" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 4, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2126397437749162117)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Latios | Étincelles Déferlantes | 203 | Illustration Rare |
-| Latias-ex | Étincelles Déferlantes | 239 | Special Illustration Rare |
-| Créfollet | Étincelles Déferlantes | 204 | Illustration Rare |
-| Zamazenta | Rivalités Destinées | 201 | Illustration Rare |
-| Vaututrice | Flamme Blanche | 145 | Illustration Rare |
-| Terrakium | Flamme Blanche | 135 | Illustration Rare |
-| Tauros de Paldea | Évolutions à Paldea | 218 | Illustration Rare |
-| Pyronille | Foudre Noire | 099 | Illustration Rare |
-| Vostourno | Flamme Blanche | 144 | Illustration Rare |
-
-</details>
-
-### No. 18: tgcp binder page
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/64c73d17-ba98-4eee-9521-5e4897078195.png" alt="tgcp binder page" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 3, 2026
-- **Source:** [Original Post](https://x.com/oshrachi/status/2127803232298643866)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Lugia ex | Fantastical Parade | 232 | Two Shiny |
-| Mega Gardevoir ex | Fantastical Parade | 203 | Three Star |
-| Mega Diancie ex | Ascended Heroes | 282 | Special Illustration Rare |
-| Sylveon | Everyday Wonders | 073 | Art Rare |
-| Iris | Mega Shine | 081 | Super Rare |
-| Jigglypuff | Everyday Wonders | 075 | Art Rare |
-| Sylveon | Eevee Grove | 076 | One Star |
-| Eevee | Deluxe Pack: Mega | 408 | Art Rare |
-| Vivillon | Fantastical Parade | 158 | One Star |
-
-</details>
-
-### No. 19: Pokemon binder page inspo 💫   cozy Sunday theme
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f.png" alt="Pokemon binder page inspo 💫   cozy Sunday theme" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 3, 2026
-- **Source:** [Original Post](https://x.com/justmeg/status/2059976712616661481)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Bulbasaur | Stellar Crown | 143 | Illustration Rare |
-| Stufful | Mega Evolution | 154 | Illustration Rare |
-| Lechonk | Obsidian Flames | 209 | Illustration Rare |
-| Lillipup | White Flare | 154 | Illustration Rare |
-| Eevee | SVP Black Star Promos | 173 | Promo |
-| Yamper | Phantasmal Flames | 099 | Illustration Rare |
-| Espurr | Perfect Order | 095 | Illustration Rare |
-| Litten | Temporal Forces | 167 | Illustration Rare |
-| Eevee | Twilight Masquerade | 188 | Illustration Rare |
-
-</details>
-
-### No. 20: Page d'inspiration binder, Pokémon sur une branche
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 2, 2026
-- **Source:** [Original Post](https://x.com/Sakihako_/status/2070812411875975440)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Serpente-Eau-ex | Forces Temporelles | 205 | Special Illustration Rare |
-| Zorua | Shrouded Fable | 075 | Illustration Rare |
-| Fortusimia | Fable Nébuleuse | 072 | Illustration Rare |
-| Miaouss | Flammes Fantasmagoriques | 106 | Illustration Rare |
-| Némélios | Évolutions à Paldea | 200 | Illustration Rare |
-| Léopardus | Flamme Blanche | 137 | Illustration Rare |
-| Vibraninf | Étincelles Déferlantes | 206 | Illustration Rare |
-| Marisson | Chaos Ascendant | 087 | Illustration Rare |
-| Terracruel | Faille Paradoxe | 185 | Illustration Rare |
-
-</details>
-
-### No. 21: Pokemon binder page inspo 💫   forest theme
-
-`3×3` `9 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/9ece9037-3a12-4b83-b6b9-ef56d695d603.png" alt="Pokemon binder page inspo 💫   forest theme" width="360" /></a>
-
-- **Grid:** 3×3
-- **Cards:** 9
-- **Published:** December 1, 2026
-- **Source:** [Original Post](https://x.com/justmeg/status/2061872128916386139)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603)**
-
-<details>
-<summary><strong>Cards in this Layout (9)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Vivillon | Surging Sparks | 193 | Illustration Rare |
-| Chespin | Chaos Rising | 087 | Illustration Rare |
-| Vibrava | Surging Sparks | 206 | Illustration Rare |
-| Meowscarada ex | Paldea Evolved | 256 | Special Illustration Rare |
-| Wo-Chien ex | Paldea Evolved | 257 | Special Illustration Rare |
-| Pansage | Black Bolt | 089 | Illustration Rare |
-| Ferroseed | White Flare | 148 | Illustration Rare |
-| Tapu Bulu | Shrouded Fable | 065 | Illustration Rare |
-| Venipede | Black Bolt | 132 | Illustration Rare |
-
-</details>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118">
+        <img src="https://r2.binderpage.com/template-covers/84526e38-58f2-463c-b82f-d8a751f17118.png" alt="Winter is Coming Pokemon Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/84526e38-58f2-463c-b82f-d8a751f17118">Card List</a> · <a href="https://x.com/jccpokemonfr/status/2130604115466056153/photo/1?a=RSzvoX5va-cQ29mPmk0&amp;s=46">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383">
+        <img src="https://r2.binderpage.com/template-covers/a80c484e-56e0-4a86-9f1d-ede97c581383.png" alt="Daily Pokémon Bites binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/a80c484e-56e0-4a86-9f1d-ede97c581383">Card List</a> · <a href="https://www.facebook.com/share/p/1ENFKieFmG/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da">
+        <img src="https://r2.binderpage.com/template-covers/b1ad1966-194d-49bb-a4ce-7f448c35c7da.png" alt="Lazy fall themed binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/b1ad1966-194d-49bb-a4ce-7f448c35c7da">Card List</a> · <a href="https://www.reddit.com/r/PokemonBinderDesign/comments/1yeukpm/lazy_fall_themed_page/?share_id=UsSrN4cw5_ZULL_fz6t8U&amp;utm_content=1&amp;utm_medium=ios_app&amp;utm_name=ioscss&amp;utm_source=share&amp;utm_term=1">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384">
+        <img src="https://r2.binderpage.com/template-covers/802f5161-cf06-4659-9085-36c7751d6384.png" alt="sleepy Pokemon 😴binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/802f5161-cf06-4659-9085-36c7751d6384">Card List</a> · <a href="https://x.com/StevenxTCG/status/2069200149281210832">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62">
+        <img src="https://r2.binderpage.com/template-covers/0346b8e6-9898-4dd4-8b74-fdc46f76fc62.png" alt="Page de binder sur le thème: Pokémon gourmands 🍰" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/0346b8e6-9898-4dd4-8b74-fdc46f76fc62">Card List</a> · <a href="https://x.com/Sakihako_/status/2123168839126901226?a=SspAKuLErwkg8Cjiq-o&amp;s=20">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda">
+        <img src="https://r2.binderpage.com/template-covers/d0811905-fa99-4762-b327-a1984d65beda.png" alt="Pokemon binder page inspo 💫     hidden pond edition" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/d0811905-fa99-4762-b327-a1984d65beda">Card List</a> · <a href="https://x.com/justmeg/status/2068363544660152474?a=ejVv3iZ-y4VMjeNNh3A&amp;s=46">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d">
+        <img src="https://r2.binderpage.com/template-covers/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d.png" alt="Nature Theme Pokemon binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/de3bd7fb-c6bb-431c-92dc-6aae5d49be0d">Card List</a> · <a href="https://www.threads.com/@reiichi2342/post/Dgqa3R1IJIX/media?xmt=AQG0nn_6v1SQLR61h9JD4l4OzDc5eN2Dr6hZZQzfldro34N9LZvqugiHkkIJb4EMPHi16-o">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792">
+        <img src="https://r2.binderpage.com/template-covers/1bd457c1-ea82-403e-ace9-9eaf2122f792.png" alt="pink binder page pokemon" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1bd457c1-ea82-403e-ace9-9eaf2122f792">Card List</a> · <a href="https://x.com/PokeTriggz/status/2130052098234708351?a=j0LRlpm3sQh3Y7TzcA0&amp;s=20">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199">
+        <img src="https://r2.binderpage.com/template-covers/1397e126-73d1-4200-b313-e9aa7a4e5199.png" alt="Dee Reynolds Pokemon binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1397e126-73d1-4200-b313-e9aa7a4e5199">Card List</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0">
+        <img src="https://r2.binderpage.com/template-covers/ee4f7355-db00-45e0-b64e-364b402210b0.png" alt="Legacy of the Burned Tower binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/ee4f7355-db00-45e0-b64e-364b402210b0">Card List</a> · <a href="https://x.com/nolatcg/status/2129334185840296022">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98">
+        <img src="https://r2.binderpage.com/template-covers/c2345339-9ce4-449d-84d2-9f4434893a98.png" alt="A Pokémon binder page for a day indoors." width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/c2345339-9ce4-449d-84d2-9f4434893a98">Card List</a> · <a href="https://www.facebook.com/share/p/1E6hmjhvoy/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">
+        <img src="https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">Card List</a> · <a href="https://www.threads.com/@ghxultcg/post/DYc97MsEvXB">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3">
+        <img src="https://r2.binderpage.com/template-covers/c121a9bf-6db4-4720-8e1a-d0669d4faea3.png" alt="Page de binder sur le thème: Travaux 🚧" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/c121a9bf-6db4-4720-8e1a-d0669d4faea3">Card List</a> · <a href="https://x.com/Sakihako_/status/2074129424316838061">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc">
+        <img src="https://r2.binderpage.com/template-covers/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc.png" alt="Green 🌱Binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc">Card List</a> · <a href="https://x.com/PokeTriggz/status/2128488608302850105">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35">
+        <img src="https://r2.binderpage.com/template-covers/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35.png" alt="Dailey Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35">Card List</a> · <a href="https://x.com/SFSilentShot/status/2128802847961870775">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7">
+        <img src="https://r2.binderpage.com/template-covers/aa2f3f84-78a1-41f2-860b-840ad88a86f7.png" alt="Page de binder sur le thème: Dunes &amp; déserts 🏜️" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/aa2f3f84-78a1-41f2-860b-840ad88a86f7">Card List</a> · <a href="https://x.com/Sakihako_/status/2127079864515862922">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888">
+        <img src="https://r2.binderpage.com/template-covers/491ca4fe-f48c-4415-b8a1-47203736f888.png" alt="Page de binder sur le thème: Coucher de soleil 🌅" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/491ca4fe-f48c-4415-b8a1-47203736f888">Card List</a> · <a href="https://x.com/Sakihako_/status/2126397437749162117">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195">
+        <img src="https://r2.binderpage.com/template-covers/64c73d17-ba98-4eee-9521-5e4897078195.png" alt="tgcp binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/64c73d17-ba98-4eee-9521-5e4897078195">Card List</a> · <a href="https://x.com/oshrachi/status/2127803232298643866">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f">
+        <img src="https://r2.binderpage.com/template-covers/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f.png" alt="Pokemon binder page inspo 💫   cozy Sunday theme" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/c3a3e12b-552b-42c6-9689-a5e9d23c9f2f">Card List</a> · <a href="https://x.com/justmeg/status/2059976712616661481">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">
+        <img src="https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">Card List</a> · <a href="https://x.com/Sakihako_/status/2070812411875975440">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603">
+        <img src="https://r2.binderpage.com/template-covers/9ece9037-3a12-4b83-b6b9-ef56d695d603.png" alt="Pokemon binder page inspo 💫   forest theme" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/9ece9037-3a12-4b83-b6b9-ef56d695d603">Card List</a> · <a href="https://x.com/justmeg/status/2061872128916386139">Source</a>
+    </td>
+  </tr>
+</table>
 
 
 <a id="grid-4x3"></a>
 
 ### 4×3 Binder Pages (2)
 
-### No. 1: Twin Sparks binder page
-
-`4×3` `12 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="360" /></a>
-
-- **Grid:** 4×3
-- **Cards:** 12
-- **Published:** December 9, 2026
-- **Source:** [Original Post](https://x.com/CardGameNomad/status/2038364508897292489)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c)**
-
-<details>
-<summary><strong>Cards in this Layout (12)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Plusle | EX trainer Kit 2 (Plusle) | 6 | — |
-| Minun | Hidden Legends | 67 | Common |
-| Plusle | Hidden Legends | 69 | Common |
-| Minun | EX trainer Kit 2 (Minun) | 6 | — |
-| Plusle | Legendary Treasures | 47 | Uncommon |
-| Plusle | Paradox Rift | 193 | Illustration Rare |
-| Minun | Paradox Rift | 194 | Illustration Rare |
-| Minun | Legendary Treasures | 48 | Uncommon |
-| Plusle | Deoxys | 44 | Uncommon |
-| Plusle | POP Series 3 | 5 | Rare |
-| Minun | POP Series 3 | 4 | Rare |
-| Minun | Deoxys | 41 | Uncommon |
-
-</details>
-
-### No. 2: Binder page inspo themed "astronomy". 🌠
-
-`4×3` `11 cards`
-
-#### Preview
-
-<a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125" target="_blank" rel="noopener noreferrer"><img src="https://binderpage.com/cdn-cgi/image/width=640,quality=75,format=auto/https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="360" /></a>
-
-- **Grid:** 4×3
-- **Cards:** 11
-- **Published:** December 3, 2026
-- **Source:** [Original Post](https://x.com/0xLevi/status/2096637048341811385/photo/1)
-
-**[Open & Use This Template on BinderPage →](https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125)**
-
-<details>
-<summary><strong>Cards in this Layout (11)</strong></summary>
-
-| Card | Set | # | Rarity |
-| :--- | :--- | :--- | :--- |
-| Minior | Paradox Rift | 201 | Illustration Rare |
-| Deoxys VMAX | Crown Zenith Galarian Gallery | GG45 | Ultra Rare |
-| Deoxys VSTAR | Crown Zenith Galarian Gallery | GG46 | Ultra Rare |
-| Mega Clefable ex | Perfect Order | 119 | Special Illustration Rare |
-| 已粘贴 2026-12-02 下午9.50.12 | Custom | — | — |
-| Jirachi | XY Black Star Promos | XY67a | Promo |
-| Clefairy | Perfect Order | 094 | Illustration Rare |
-| Helioptile | Mega Evolution | 143 | Illustration Rare |
-| Claydol | Chaos Rising | 092 | Illustration Rare |
-| ソルロック | VSTARユニバース | 189 | Illustration Rare |
-| ルナトーン | VSTARユニバース | 184 | Illustration Rare |
-
-</details>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c">
+        <img src="https://r2.binderpage.com/template-covers/1211e866-e5bd-410d-a0db-5ea1bf99fa0c.png" alt="Twin Sparks binder page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1211e866-e5bd-410d-a0db-5ea1bf99fa0c">Card List</a> · <a href="https://x.com/CardGameNomad/status/2038364508897292489">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">
+        <img src="https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 
 ## How to Contribute
