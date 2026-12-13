@@ -1,8 +1,1611 @@
 {
-  "generatedAt": "2026-12-10T09:06:14.104Z",
-  "total": 23,
+  "generatedAt": "2026-12-13T18:57:25.437Z",
+  "total": 35,
   "galleryUrl": "https://binderpage.com/binder-templates",
   "templates": [
+    {
+      "id": "b1ab2a55-c304-45ff-87fc-bb3c02e25b22",
+      "title": "20261213",
+      "grid": "4x3",
+      "cols": 4,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/b1ab2a55-c304-45ff-87fc-bb3c02e25b22",
+      "cover": "https://r2.binderpage.com/template-covers/b1ab2a55-c304-45ff-87fc-bb3c02e25b22.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1210,
+      "sourceUrl": "https://x.com/DODO77549656/status/2132068075642229018",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-13T13:09:23.222Z",
+      "updatedAt": "2026-12-13T13:09:23.222Z",
+      "cardCount": 12,
+      "cards": [
+        {
+          "name": "Penny",
+          "setName": "Paldean Fates",
+          "number": "239",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon",
+          "setName": "XY Black Star Promos",
+          "number": "XY96",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon",
+          "setName": "Dark Explorers",
+          "number": "61",
+          "rarity": "Uncommon",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon GX",
+          "setName": "Sun & Moon",
+          "number": "80",
+          "rarity": "Ultra Rare",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zorua",
+          "setName": "Shrouded Fable",
+          "number": "075",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zorua",
+          "setName": "White Flare",
+          "number": "142",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon V",
+          "setName": "Evolving Skies",
+          "number": "189",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon VMAX",
+          "setName": "Brilliant Stars Trainer Gallery",
+          "number": "TG23",
+          "rarity": "Ultra Rare",
+          "x": 3,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "N's Zorua",
+          "setName": "Ascended Heroes",
+          "number": "136",
+          "rarity": "Common",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "N's Zorua",
+          "setName": "SVP Black Star Promos",
+          "number": "189",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "N's Zoroark ex",
+          "setName": "Ascended Heroes",
+          "number": "286",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "N's Zoroark ex",
+          "setName": "Journey Together",
+          "number": "175",
+          "rarity": "Ultra Rare",
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d04dfe27-be49-4c1e-9ae0-d969f097bea7",
+      "title": "20261213",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/d04dfe27-be49-4c1e-9ae0-d969f097bea7",
+      "cover": "https://r2.binderpage.com/template-covers/d04dfe27-be49-4c1e-9ae0-d969f097bea7.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-13T07:49:06.675Z",
+      "updatedAt": "2026-12-13T07:49:06.675Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Iron Jugulis",
+          "setName": "Paradox Rift",
+          "number": "216",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Team Rocket's Mewtwo ex",
+          "setName": "Destined Rivals",
+          "number": "231",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Team Rocket's Moltres ex",
+          "setName": "Destined Rivals",
+          "number": "229",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Team Rocket's Meowth",
+          "setName": "Destined Rivals",
+          "number": "203",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Giovanni's Charisma",
+          "setName": "151",
+          "number": "204",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Persian",
+          "setName": "Shrouded Fable",
+          "number": "078",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Genesect ex",
+          "setName": "Black Bolt",
+          "number": "169",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Beheeyem",
+          "setName": "Black Bolt",
+          "number": "121",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Gothorita",
+          "setName": "Paldea Evolved",
+          "number": "213",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "bd04726f-3062-4b66-a397-7fb5aea92477",
+      "title": "20261212",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/bd04726f-3062-4b66-a397-7fb5aea92477",
+      "cover": "https://r2.binderpage.com/template-covers/bd04726f-3062-4b66-a397-7fb5aea92477.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-13T07:41:04.210Z",
+      "updatedAt": "2026-12-13T07:41:04.210Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Gardevoir",
+          "setName": "Horror Fan Art (Unofficial)",
+          "number": "029",
+          "rarity": "Fan Art",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Fezandipiti",
+          "setName": "Shrouded Fable",
+          "number": "073",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Deoxys",
+          "setName": "Horror Fan Art (Unofficial)",
+          "number": "053",
+          "rarity": "Fan Art",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Scizor",
+          "setName": "Obsidian Flames",
+          "number": "205",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "setName": "Prismatic Evolutions",
+          "number": "168",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Iron Thorns",
+          "setName": "SVP Black Star Promos",
+          "number": "098",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Thievul",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG17",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Flutter Mane",
+          "setName": "SVP Black Star Promos",
+          "number": "097",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Paldean Tauros",
+          "setName": "Paldea Evolved",
+          "number": "218",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "3564f525-85e4-4994-88c2-7d3509d2041c",
+      "title": "Twenty cards, twenty-five years of English Blastoise.",
+      "grid": "4x5",
+      "cols": 4,
+      "rows": 5,
+      "url": "https://binderpage.com/binder-template/3564f525-85e4-4994-88c2-7d3509d2041c",
+      "cover": "https://r2.binderpage.com/template-covers/3564f525-85e4-4994-88c2-7d3509d2041c.webp",
+      "coverWidth": 1200,
+      "coverHeight": 2000,
+      "sourceUrl": "https://x.com/PristineGemV/status/2128942416124133750",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T12:09:23.090Z",
+      "updatedAt": "2026-12-12T12:09:23.090Z",
+      "cardCount": 20,
+      "cards": [
+        {
+          "name": "Blastoise",
+          "setName": "Base Set",
+          "number": "2",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dark Blastoise",
+          "setName": "Team Rocket",
+          "number": "3",
+          "rarity": "Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Expedition Base Set",
+          "number": "37",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Expedition Base Set",
+          "number": "36",
+          "rarity": "Rare",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise ex",
+          "setName": "FireRed & LeafGreen",
+          "number": "104",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "POP Series 3",
+          "number": "1",
+          "rarity": "Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise δ",
+          "setName": "Crystal Guardians",
+          "number": "2",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Secret Wonders",
+          "number": "2",
+          "rarity": "Rare Holo",
+          "x": 3,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Platinum",
+          "number": "2",
+          "rarity": "Holo Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Unleashed",
+          "number": "13",
+          "rarity": "Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Boundaries Crossed",
+          "number": "31",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Plasma Storm",
+          "number": "137",
+          "rarity": "Secret Rare",
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise EX",
+          "setName": "XY",
+          "number": "29",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise EX",
+          "setName": "XY",
+          "number": "142",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise",
+          "setName": "Team Up",
+          "number": "25",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise GX",
+          "setName": "Unbroken Bonds",
+          "number": "35",
+          "rarity": "Ultra Rare",
+          "x": 3,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise & Piplup GX",
+          "setName": "Cosmic Eclipse",
+          "number": "38",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 4,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Radiant Blastoise",
+          "setName": "Pokémon GO",
+          "number": "018",
+          "rarity": "Radiant Rare",
+          "x": 1,
+          "y": 4,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise ex",
+          "setName": "151",
+          "number": "200",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 4,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise ex",
+          "setName": "Stellar Crown",
+          "number": "030",
+          "rarity": "Double Rare",
+          "x": 3,
+          "y": 4,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "a2c26569-539a-4a1c-bfa6-c6bdfb88238e",
+      "title": "A water themed Pokémon TCG Pocket binder page 🌊",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/a2c26569-539a-4a1c-bfa6-c6bdfb88238e",
+      "cover": "https://r2.binderpage.com/template-covers/a2c26569-539a-4a1c-bfa6-c6bdfb88238e.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02LkqhnRoybxGyzx59X3ho9uBTk8cjvBMMU3gp4YTUcFdYBw4swecjBBFRkBbKXuXsl&id=61584066421438",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T12:05:25.386Z",
+      "updatedAt": "2026-12-12T12:05:25.386Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Blastoise",
+          "setName": "Dual Fusion",
+          "number": "139",
+          "rarity": "Art Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wailord ex",
+          "setName": "Ruler of the Skies",
+          "number": "197",
+          "rarity": "Special Art Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vaporeon",
+          "setName": "Mythical Island",
+          "number": "072",
+          "rarity": "One Star",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Alolan Ninetales ex",
+          "setName": "Fantastical Parade",
+          "number": "196",
+          "rarity": "Two Star",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sobble",
+          "setName": "Pulsing Aura",
+          "number": "203",
+          "rarity": "Immersive Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Frogadier",
+          "setName": "Dual Fusion",
+          "number": "141",
+          "rarity": "Art Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Kyogre",
+          "setName": "Ruler of the Skies",
+          "number": "162",
+          "rarity": "Art Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Kingdra ex",
+          "setName": "Wisdom of Sea and Sky",
+          "number": "203",
+          "rarity": "Two Star",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vaporeon ex",
+          "setName": "Pulsing Aura",
+          "number": "196",
+          "rarity": "Special Art Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "0ecd77e4-8d42-4b35-99da-db915aaa4428",
+      "title": "no name2",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/0ecd77e4-8d42-4b35-99da-db915aaa4428",
+      "cover": "https://r2.binderpage.com/template-covers/0ecd77e4-8d42-4b35-99da-db915aaa4428.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": null,
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T04:20:08.652Z",
+      "updatedAt": "2026-12-12T04:20:08.652Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Keldeo",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG07",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Solrock",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG15",
+          "rarity": "Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Iron Moth",
+          "setName": "Paradox Rift",
+          "number": "187",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lunatone",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG11",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Gloom",
+          "setName": "Obsidian Flames",
+          "number": "198",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Scream Tail",
+          "setName": "SVP Black Star Promos",
+          "number": "065",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ledian",
+          "setName": "Stellar Crown",
+          "number": "144",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Toedscruel",
+          "setName": "Paradox Rift",
+          "number": "185",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Iron Treads ex",
+          "setName": "Scarlet & Violet",
+          "number": "248",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "18f2aea2-b268-42cd-9f89-c6f2d0b00182",
+      "title": "noname3",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/18f2aea2-b268-42cd-9f89-c6f2d0b00182",
+      "cover": "https://r2.binderpage.com/template-covers/18f2aea2-b268-42cd-9f89-c6f2d0b00182.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": null,
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T04:19:52.671Z",
+      "updatedAt": "2026-12-12T04:19:52.671Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Giratina",
+          "setName": "Space-Time Smackdown",
+          "number": "167",
+          "rarity": "One Star",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "N's Reshiram",
+          "setName": "Journey Together",
+          "number": "167",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Deoxys VSTAR",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG46",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Shadow Rider Calyrex VMAX",
+          "setName": "Astral Radiance Trainer Gallery",
+          "number": "TG18",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Munkidori",
+          "setName": "Shrouded Fable",
+          "number": "072",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tinkatuff",
+          "setName": "Paldea Evolved",
+          "number": "217",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Shadow Rider Calyrex V",
+          "setName": "Astral Radiance Trainer Gallery",
+          "number": "TG17",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zeraora VSTAR",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG43",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Walking Wake ex",
+          "setName": "Temporal Forces",
+          "number": "205",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "726928b4-29c5-412e-8d43-209ddf76e31d",
+      "title": "no name",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/726928b4-29c5-412e-8d43-209ddf76e31d",
+      "cover": "https://r2.binderpage.com/template-covers/726928b4-29c5-412e-8d43-209ddf76e31d.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T04:16:47.237Z",
+      "updatedAt": "2026-12-12T04:16:47.237Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Castform Sunny Form",
+          "setName": "Surging Sparks",
+          "number": "195",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dragonite V",
+          "setName": "Evolving Skies",
+          "number": "192",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Deoxys",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG12",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Aerodactyl V",
+          "setName": "Lost Origin",
+          "number": "180",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zapdos ex",
+          "setName": "151",
+          "number": "202",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Altaria ex",
+          "setName": "Paradox Rift",
+          "number": "253",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pidgeot",
+          "setName": "Genetic Apex",
+          "number": "245",
+          "rarity": "One Star",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latias",
+          "setName": "XY Black Star Promos",
+          "number": "XY78",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Origin Forme Dialga V",
+          "setName": "Astral Radiance",
+          "number": "177",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "4a25da94-47d9-43a1-8d63-fb226d891a6b",
+      "title": "",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/4a25da94-47d9-43a1-8d63-fb226d891a6b",
+      "cover": "https://r2.binderpage.com/template-covers/4a25da94-47d9-43a1-8d63-fb226d891a6b.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-12T02:03:18.807Z",
+      "updatedAt": "2026-12-12T02:03:18.807Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Roaring Moon ex",
+          "setName": "Paradox Rift",
+          "number": "251",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Koraidon",
+          "setName": "SVP Black Star Promos",
+          "number": "014",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Meditite",
+          "setName": "Stellar Crown",
+          "number": "153",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Gouging Fire ex",
+          "setName": "Temporal Forces",
+          "number": "204",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Arbok",
+          "setName": "Temporal Forces",
+          "number": "176",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Koraidon ex",
+          "setName": "Scarlet & Violet",
+          "number": "247",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wo-Chien ex",
+          "setName": "Paldea Evolved",
+          "number": "257",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Unown",
+          "setName": "Triumphant Light",
+          "number": "078",
+          "rarity": "One Star",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tapu Bulu",
+          "setName": "Shrouded Fable",
+          "number": "065",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "63c6e280-6dcd-48ea-a5a2-2e354de94062",
+      "title": "Sidekicks & Scenes Binder Page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/63c6e280-6dcd-48ea-a5a2-2e354de94062",
+      "cover": "https://r2.binderpage.com/template-covers/63c6e280-6dcd-48ea-a5a2-2e354de94062.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-11T13:49:49.733Z",
+      "updatedAt": "2026-12-11T13:49:49.733Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Serperior V",
+          "setName": "Silver Tempest Trainer Gallery",
+          "number": "TG13",
+          "rarity": "Holo Rare V",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Arceus V",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH204",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Flareon VMAX",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH180",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Kricketune V",
+          "setName": "Silver Tempest Trainer Gallery",
+          "number": "TG12",
+          "rarity": "Holo Rare V",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hop's Wooloo",
+          "setName": "Journey Together",
+          "number": "170",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ditto",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG22",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pinsir",
+          "setName": "Twilight Masquerade",
+          "number": "168",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Alolan Dugtrio",
+          "setName": "Surging Sparks",
+          "number": "208",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Electivire",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG08",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "171796af-a58e-44f6-a68c-2b1b7b1a3fdf",
+      "title": "Blooms & Buddies binder page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/171796af-a58e-44f6-a68c-2b1b7b1a3fdf",
+      "cover": "https://r2.binderpage.com/template-covers/171796af-a58e-44f6-a68c-2b1b7b1a3fdf.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.reddit.com/r/PokemonTCG/comments/1lho4nx/some_themed_binder_page_designs_for_anyone_whos",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-11T13:46:49.505Z",
+      "updatedAt": "2026-12-11T13:46:49.505Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Beedrill V",
+          "setName": "Astral Radiance",
+          "number": "161",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pikachu",
+          "setName": "SVP Black Star Promos",
+          "number": "088",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "setName": "Journey Together",
+          "number": "184",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sprigatito",
+          "setName": "Paldea Evolved",
+          "number": "196",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Venusaur ex",
+          "setName": "151",
+          "number": "198",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Servine",
+          "setName": "Black Bolt",
+          "number": "088",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Maushold",
+          "setName": "Paldea Evolved",
+          "number": "226",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ivysaur",
+          "setName": "151",
+          "number": "167",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Roserade",
+          "setName": "Lost Origin Trainer Gallery",
+          "number": "TG02",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "00d6cbf5-e9b8-4ace-83cf-d6d189b13464",
+      "title": "XY Legendary binder page",
+      "grid": "4x3",
+      "cols": 4,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/00d6cbf5-e9b8-4ace-83cf-d6d189b13464",
+      "cover": "https://r2.binderpage.com/template-covers/00d6cbf5-e9b8-4ace-83cf-d6d189b13464.png",
+      "coverWidth": 1200,
+      "coverHeight": 1210,
+      "sourceUrl": "https://x.com/PZPTCG/status/2008894012795838487",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-10T11:07:51.902Z",
+      "updatedAt": "2026-12-11T09:30:31.434Z",
+      "cardCount": 12,
+      "cards": [
+        {
+          "name": "Latios",
+          "setName": "XY Black Star Promos",
+          "number": "XY79",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latias",
+          "setName": "XY Black Star Promos",
+          "number": "XY78",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Reshiram",
+          "setName": "XY Black Star Promos",
+          "number": "XY74",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Black Kyurem",
+          "setName": "XY Black Star Promos",
+          "number": "XY80",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Zekrom",
+          "setName": "XY Black Star Promos",
+          "number": "XY76",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Regigigas",
+          "setName": "XY Black Star Promos",
+          "number": "XY82",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Arceus",
+          "setName": "XY Black Star Promos",
+          "number": "XY83",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "White Kyurem",
+          "setName": "XY Black Star Promos",
+          "number": "XY81",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Palkia",
+          "setName": "XY Black Star Promos",
+          "number": "XY75",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dialga",
+          "setName": "XY Black Star Promos",
+          "number": "XY77",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Pikachu EX",
+          "setName": "XY Black Star Promos",
+          "number": "XY84",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hoopa EX",
+          "setName": "XY Black Star Promos",
+          "number": "XY85",
+          "rarity": "Promo",
+          "x": 3,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
     {
       "id": "84526e38-58f2-463c-b82f-d8a751f17118",
       "title": "Winter is Coming Pokemon Binder Page",
@@ -17,7 +1620,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T13:24:38.982Z",
-      "updatedAt": "2026-12-09T13:24:38.982Z",
+      "updatedAt": "2026-12-11T09:30:34.074Z",
       "cardCount": 9,
       "cards": [
         {
@@ -135,7 +1738,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T11:04:41.314Z",
-      "updatedAt": "2026-12-09T11:04:41.314Z",
+      "updatedAt": "2026-12-11T09:30:36.617Z",
       "cardCount": 9,
       "cards": [
         {
@@ -253,7 +1856,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T06:16:17.601Z",
-      "updatedAt": "2026-12-09T06:16:17.601Z",
+      "updatedAt": "2026-12-11T09:30:38.056Z",
       "cardCount": 12,
       "cards": [
         {
@@ -404,7 +2007,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T01:50:42.195Z",
-      "updatedAt": "2026-12-09T01:50:42.195Z",
+      "updatedAt": "2026-12-11T09:30:39.743Z",
       "cardCount": 9,
       "cards": [
         {
@@ -522,7 +2125,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T14:04:31.452Z",
-      "updatedAt": "2026-12-08T14:04:31.452Z",
+      "updatedAt": "2026-12-11T09:30:59.557Z",
       "cardCount": 9,
       "cards": [
         {
@@ -640,7 +2243,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T11:29:52.372Z",
-      "updatedAt": "2026-12-08T11:29:52.372Z",
+      "updatedAt": "2026-12-11T09:31:02.408Z",
       "cardCount": 9,
       "cards": [
         {
@@ -758,7 +2361,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T08:41:13.459Z",
-      "updatedAt": "2026-12-08T08:41:13.459Z",
+      "updatedAt": "2026-12-11T09:31:04.935Z",
       "cardCount": 9,
       "cards": [
         {
@@ -876,7 +2479,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:55:42.511Z",
-      "updatedAt": "2026-12-08T06:55:42.511Z",
+      "updatedAt": "2026-12-11T09:31:07.794Z",
       "cardCount": 9,
       "cards": [
         {
@@ -994,7 +2597,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:38:52.303Z",
-      "updatedAt": "2026-12-08T06:38:52.303Z",
+      "updatedAt": "2026-12-11T09:31:09.918Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1112,7 +2715,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-07T14:16:17.396Z",
-      "updatedAt": "2026-12-07T14:17:39.529Z",
+      "updatedAt": "2026-12-11T09:31:12.035Z",
       "cardCount": 8,
       "cards": [
         {
@@ -1219,7 +2822,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T07:11:59.726Z",
-      "updatedAt": "2026-12-06T07:11:59.726Z",
+      "updatedAt": "2026-12-11T09:31:15.816Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1337,7 +2940,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T06:31:01.709Z",
-      "updatedAt": "2026-12-06T06:31:01.709Z",
+      "updatedAt": "2026-12-11T09:31:25.256Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1455,7 +3058,7 @@
       "useCount": 1,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T02:42:12.870Z",
-      "updatedAt": "2026-12-06T02:42:12.870Z",
+      "updatedAt": "2026-12-11T09:31:28.388Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1573,7 +3176,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-05T08:31:45.718Z",
-      "updatedAt": "2026-12-05T08:33:20.063Z",
+      "updatedAt": "2026-12-11T09:30:17.637Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1691,7 +3294,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T13:00:31.072Z",
-      "updatedAt": "2026-12-04T13:00:31.072Z",
+      "updatedAt": "2026-12-11T09:31:30.391Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1809,7 +3412,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T11:20:11.544Z",
-      "updatedAt": "2026-12-04T11:20:11.544Z",
+      "updatedAt": "2026-12-11T09:31:33.829Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1927,7 +3530,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T10:59:50.339Z",
-      "updatedAt": "2026-12-04T10:59:50.339Z",
+      "updatedAt": "2026-12-11T09:31:21.698Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2045,7 +3648,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T08:35:16.848Z",
-      "updatedAt": "2026-12-04T08:35:16.848Z",
+      "updatedAt": "2026-12-11T09:31:18.826Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2163,7 +3766,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-03T15:05:49.334Z",
-      "updatedAt": "2026-12-03T15:05:49.334Z",
+      "updatedAt": "2026-12-11T09:30:54.494Z",
       "cardCount": 9,
       "cards": [
         {
