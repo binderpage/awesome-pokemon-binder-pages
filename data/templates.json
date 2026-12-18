@@ -1,8 +1,104 @@
 {
-  "generatedAt": "2026-12-17T10:52:15.270Z",
-  "total": 66,
+  "generatedAt": "2026-12-18T10:27:02.694Z",
+  "total": 67,
   "galleryUrl": "https://binderpage.com/binder-templates",
   "templates": [
+    {
+      "id": "3ece259c-40b1-4b70-ad80-c6a280d0f868",
+      "title": "michi method binder page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/3ece259c-40b1-4b70-ad80-c6a280d0f868",
+      "cover": "https://r2.binderpage.com/template-covers/3ece259c-40b1-4b70-ad80-c6a280d0f868.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1614,
+      "sourceUrl": "https://www.pinterest.com/pin/740771838757606853/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-18T09:15:23.531Z",
+      "updatedAt": "2026-12-18T09:15:23.531Z",
+      "cardCount": 7,
+      "cards": [
+        {
+          "name": "Lillie's Determination",
+          "setName": "Mega Evolution",
+          "number": "169",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "已粘贴 2026-12-18 下午5.13.40",
+          "setName": "Custom",
+          "number": "—",
+          "rarity": null,
+          "x": 1,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "setName": "Journey Together",
+          "number": "184",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "setName": "Ascended Heroes",
+          "number": "280",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Clefairy",
+          "setName": "Perfect Order",
+          "number": "094",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "已粘贴 2026-12-18 下午5.14.19",
+          "setName": "Custom",
+          "number": "—",
+          "rarity": null,
+          "x": 0,
+          "y": 2,
+          "w": 2,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "setName": "Journey Together",
+          "number": "173",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
     {
       "id": "54f2acf1-57b6-4c7a-aa11-bc95caaf0288",
       "title": "2026121618",
