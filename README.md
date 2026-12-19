@@ -20,7 +20,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ## Browse by Grid Size
 
-[`3×3 (61)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`4×5 (1)`](#grid-4x5)
+[`3×3 (67)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`4×5 (1)`](#grid-4x5)
 
 ## Table of Contents
 
@@ -46,10 +46,10 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 | Metric | Count |
 | :--- | :--- |
-| Total Templates | 67 |
+| Total Templates | 73 |
 | Grid Sizes Covered | 3 |
 | Featured Layouts | 6 |
-| Last Updated | Friday, December 18, 2026 at 10:27:02 AM UTC |
+| Last Updated | Saturday, December 19, 2026 at 9:56:22 AM UTC |
 
 ## Featured Binder Pages
 
@@ -81,25 +81,25 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/3ece259c-40b1-4b70-ad80-c6a280d0f868">
-        <img src="https://r2.binderpage.com/template-covers/3ece259c-40b1-4b70-ad80-c6a280d0f868.webp" alt="michi method binder page" width="100%" />
+      <a href="https://binderpage.com/binder-template/afdb0894-2c27-4280-ba52-b550539b1f8d">
+        <img src="https://r2.binderpage.com/template-covers/afdb0894-2c27-4280-ba52-b550539b1f8d.webp" alt="michi 3x3" width="100%" />
       </a>
       <br />
-      <a href="https://binderpage.com/binder-template/3ece259c-40b1-4b70-ad80-c6a280d0f868">Card List</a> · <a href="https://www.pinterest.com/pin/740771838757606853/">Source</a>
+      <a href="https://binderpage.com/binder-template/afdb0894-2c27-4280-ba52-b550539b1f8d">Card List</a> · <a href="https://x.com/Collect/status/2132490799871086967/photo/1">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/54f2acf1-57b6-4c7a-aa11-bc95caaf0288">
-        <img src="https://r2.binderpage.com/template-covers/54f2acf1-57b6-4c7a-aa11-bc95caaf0288.webp" alt="2026121618" width="100%" />
+      <a href="https://binderpage.com/binder-template/ede32c30-0c68-44f5-ac77-324b07380e98">
+        <img src="https://r2.binderpage.com/template-covers/ede32c30-0c68-44f5-ac77-324b07380e98.webp" alt="3x3" width="100%" />
       </a>
       <br />
-      <a href="https://binderpage.com/binder-template/54f2acf1-57b6-4c7a-aa11-bc95caaf0288">Card List</a> · <a href="https://www.pinterest.com/pin/747456869449007761/">Source</a>
+      <a href="https://binderpage.com/binder-template/ede32c30-0c68-44f5-ac77-324b07380e98">Card List</a> · <a href="https://binder.art/binder/b1-eeveelution-masterpiece">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/d86239d6-d4e9-4f3c-ae3e-5c60ffcd7d49">
-        <img src="https://r2.binderpage.com/template-covers/d86239d6-d4e9-4f3c-ae3e-5c60ffcd7d49.webp" alt="202612171" width="100%" />
+      <a href="https://binderpage.com/binder-template/82cc669e-b1e2-4332-a8ef-da13ddfc7eab">
+        <img src="https://r2.binderpage.com/template-covers/82cc669e-b1e2-4332-a8ef-da13ddfc7eab.webp" alt="3x3-1" width="100%" />
       </a>
       <br />
-      <a href="https://binderpage.com/binder-template/d86239d6-d4e9-4f3c-ae3e-5c60ffcd7d49">Card List</a> · <a href="https://www.pinterest.com/pin/1045046288653519328/">Source</a>
+      <a href="https://binderpage.com/binder-template/82cc669e-b1e2-4332-a8ef-da13ddfc7eab">Card List</a> · <a href="https://x.com/sadxpisces/status/2134174267281748406/photo/1">Source</a>
     </td>
   </tr>
 </table>
@@ -111,9 +111,55 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-3x3"></a>
 
-### 3×3 Binder Pages (61)
+### 3×3 Binder Pages (67)
 
 <table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/afdb0894-2c27-4280-ba52-b550539b1f8d">
+        <img src="https://r2.binderpage.com/template-covers/afdb0894-2c27-4280-ba52-b550539b1f8d.webp" alt="michi 3x3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/afdb0894-2c27-4280-ba52-b550539b1f8d">Card List</a> · <a href="https://x.com/Collect/status/2132490799871086967/photo/1">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/ede32c30-0c68-44f5-ac77-324b07380e98">
+        <img src="https://r2.binderpage.com/template-covers/ede32c30-0c68-44f5-ac77-324b07380e98.webp" alt="3x3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/ede32c30-0c68-44f5-ac77-324b07380e98">Card List</a> · <a href="https://binder.art/binder/b1-eeveelution-masterpiece">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/82cc669e-b1e2-4332-a8ef-da13ddfc7eab">
+        <img src="https://r2.binderpage.com/template-covers/82cc669e-b1e2-4332-a8ef-da13ddfc7eab.webp" alt="3x3-1" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/82cc669e-b1e2-4332-a8ef-da13ddfc7eab">Card List</a> · <a href="https://x.com/sadxpisces/status/2134174267281748406/photo/1">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/f3227a6d-87d5-4946-9a10-6fa0fc08ff0a">
+        <img src="https://r2.binderpage.com/template-covers/f3227a6d-87d5-4946-9a10-6fa0fc08ff0a.webp" alt="michi binder 2" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/f3227a6d-87d5-4946-9a10-6fa0fc08ff0a">Card List</a> · <a href="https://www.pinterest.com/pin/1047438825866016685/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/e2fbf6b0-53d7-4830-a0ff-ed4cc0187b1d">
+        <img src="https://r2.binderpage.com/template-covers/e2fbf6b0-53d7-4830-a0ff-ed4cc0187b1d.webp" alt="michi3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/e2fbf6b0-53d7-4830-a0ff-ed4cc0187b1d">Card List</a> · <a href="https://www.pinterest.com/pin/1047438825866016681/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/23c111af-a276-4a2f-89aa-f3a5c67a8734">
+        <img src="https://r2.binderpage.com/template-covers/23c111af-a276-4a2f-89aa-f3a5c67a8734.webp" alt="michi binder" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/23c111af-a276-4a2f-89aa-f3a5c67a8734">Card List</a> · <a href="https://www.pinterest.com/pin/740771838757605619/">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/3ece259c-40b1-4b70-ad80-c6a280d0f868">
