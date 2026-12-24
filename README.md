@@ -49,7 +49,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 | Total Templates | 101 |
 | Grid Sizes Covered | 3 |
 | Featured Layouts | 6 |
-| Last Updated | Wednesday, December 23, 2026 at 11:19:47 AM UTC |
+| Last Updated | Thursday, December 24, 2026 at 11:18:41 AM UTC |
 
 ## Featured Binder Pages
 
@@ -65,12 +65,21 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/64646d68-78fc-4685-a9aa-7fe273ed060b">
+        <img src="https://r2.binderpage.com/template-covers/64646d68-78fc-4685-a9aa-7fe273ed060b.webp" alt="3x3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/64646d68-78fc-4685-a9aa-7fe273ed060b">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1g2nw3r/another_round_of_binder_page_designs_please_share/#lightbox">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">
         <img src="https://r2.binderpage.com/template-covers/7e906312-2073-4dbf-a3d5-66537e8975bc.webp" alt="1" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1i9dnfz/its_been_a_while_heres_some_more_binder_page/#lightbox">Source</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">
         <img src="https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="binder page SLICE OF HOME v1 🏡" width="100%" />
@@ -78,8 +87,6 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <br />
       <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">Card List</a> · <a href="https://www.threads.com/@ghxultcg/post/DYc97MsEvXB">Source</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">
         <img src="https://r2.binderpage.com/template-covers/0cf03b6a-49da-4bc4-b897-c0461abfcbf0.png" alt="Page d'inspiration binder, Pokémon sur une branche" width="100%" />
@@ -93,13 +100,6 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/5a5f0089-71ec-4ece-944f-544fbad01efe">Card List</a> · <a href="https://www.pinterest.com/pin/669417932157977521/">Source</a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/2436334a-9171-47d8-b301-938a4ece8d4e">
-        <img src="https://r2.binderpage.com/template-covers/2436334a-9171-47d8-b301-938a4ece8d4e.webp" alt="23" width="100%" />
-      </a>
-      <br />
-      <a href="https://binderpage.com/binder-template/2436334a-9171-47d8-b301-938a4ece8d4e">Card List</a> · <a href="https://x.com/TheGradingGuy/status/2135493466784235882/photo/1">Source</a>
     </td>
   </tr>
 </table>
