@@ -20,7 +20,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ## Browse by Grid Size
 
-[`3×3 (95)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`4×5 (1)`](#grid-4x5)
+[`3×3 (116)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`3×4 (2)`](#grid-3x4) · [`4×5 (1)`](#grid-4x5)
 
 ## Table of Contents
 
@@ -46,10 +46,10 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 | Metric | Count |
 | :--- | :--- |
-| Total Templates | 101 |
-| Grid Sizes Covered | 3 |
+| Total Templates | 124 |
+| Grid Sizes Covered | 4 |
 | Featured Layouts | 6 |
-| Last Updated | Thursday, December 24, 2026 at 11:18:41 AM UTC |
+| Last Updated | Friday, December 25, 2026 at 11:25:34 AM UTC |
 
 ## Featured Binder Pages
 
@@ -95,11 +95,11 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">Card List</a> · <a href="https://x.com/Sakihako_/status/2070812411875975440">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/5a5f0089-71ec-4ece-944f-544fbad01efe">
-        <img src="https://r2.binderpage.com/template-covers/5a5f0089-71ec-4ece-944f-544fbad01efe.webp" alt="3x3" width="100%" />
+      <a href="https://binderpage.com/binder-template/57338543-f337-4207-96f0-f5aa32b207d3">
+        <img src="https://r2.binderpage.com/template-covers/57338543-f337-4207-96f0-f5aa32b207d3.webp" alt="2" width="100%" />
       </a>
       <br />
-      <a href="https://binderpage.com/binder-template/5a5f0089-71ec-4ece-944f-544fbad01efe">Card List</a> · <a href="https://www.pinterest.com/pin/669417932157977521/">Source</a>
+      <a href="https://binderpage.com/binder-template/57338543-f337-4207-96f0-f5aa32b207d3">Card List</a> · <a href="https://www.pinterest.com/pin/1139692249611377911/">Source</a>
     </td>
   </tr>
 </table>
@@ -111,9 +111,170 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-3x3"></a>
 
-### 3×3 Binder Pages (95)
+### 3×3 Binder Pages (116)
 
 <table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/57338543-f337-4207-96f0-f5aa32b207d3">
+        <img src="https://r2.binderpage.com/template-covers/57338543-f337-4207-96f0-f5aa32b207d3.webp" alt="2" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/57338543-f337-4207-96f0-f5aa32b207d3">Card List</a> · <a href="https://www.pinterest.com/pin/1139692249611377911/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/f1a27449-5ba4-4d3e-ad3f-d22c32eed6be">
+        <img src="https://r2.binderpage.com/template-covers/f1a27449-5ba4-4d3e-ad3f-d22c32eed6be.webp" alt="1" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/f1a27449-5ba4-4d3e-ad3f-d22c32eed6be">Card List</a> · <a href="https://www.pinterest.com/pin/1139692249611397461/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/58a23efe-ee89-4681-9a22-daa2e756a62d">
+        <img src="https://r2.binderpage.com/template-covers/58a23efe-ee89-4681-9a22-daa2e756a62d.webp" alt="5" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/58a23efe-ee89-4681-9a22-daa2e756a62d">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827341601345/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/eea877c5-3ea4-4eb8-9b2a-f05231ae7660">
+        <img src="https://r2.binderpage.com/template-covers/eea877c5-3ea4-4eb8-9b2a-f05231ae7660.webp" alt="4" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/eea877c5-3ea4-4eb8-9b2a-f05231ae7660">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827342319147/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/87929327-06a3-4f15-bad4-c6462ba4f4a7">
+        <img src="https://r2.binderpage.com/template-covers/87929327-06a3-4f15-bad4-c6462ba4f4a7.webp" alt="8" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/87929327-06a3-4f15-bad4-c6462ba4f4a7">Card List</a> · <a href="https://www.pinterest.com/pin/1117174251335470610/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/09f53770-f0d0-4095-a5cd-9cae8077465b">
+        <img src="https://r2.binderpage.com/template-covers/09f53770-f0d0-4095-a5cd-9cae8077465b.webp" alt="9" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/09f53770-f0d0-4095-a5cd-9cae8077465b">Card List</a> · <a href="https://www.pinterest.com/pin/671951206947512282/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/29fdfdeb-84ba-4d62-b642-2d428abaa554">
+        <img src="https://r2.binderpage.com/template-covers/29fdfdeb-84ba-4d62-b642-2d428abaa554.webp" alt="6" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/29fdfdeb-84ba-4d62-b642-2d428abaa554">Card List</a> · <a href="https://www.pinterest.com/pin/838302918191123990/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/294f955c-9de1-4ce3-957b-4d8fce17fe8c">
+        <img src="https://r2.binderpage.com/template-covers/294f955c-9de1-4ce3-957b-4d8fce17fe8c.webp" alt="7" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/294f955c-9de1-4ce3-957b-4d8fce17fe8c">Card List</a> · <a href="https://www.pinterest.com/pin/901282944189988892/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/d9257a44-b3e1-430c-97d7-7e71c890fafd">
+        <img src="https://r2.binderpage.com/template-covers/d9257a44-b3e1-430c-97d7-7e71c890fafd.webp" alt="3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/d9257a44-b3e1-430c-97d7-7e71c890fafd">Card List</a> · <a href="https://www.pinterest.com/pin/768215648979482039/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/946f5154-40a3-4379-998f-b2582c8f26c1">
+        <img src="https://r2.binderpage.com/template-covers/946f5154-40a3-4379-998f-b2582c8f26c1.webp" alt="4" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/946f5154-40a3-4379-998f-b2582c8f26c1">Card List</a> · <a href="https://www.pinterest.com/pin/416371928074245166/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/10cfed62-4748-4587-8073-7e99dcd7860e">
+        <img src="https://r2.binderpage.com/template-covers/10cfed62-4748-4587-8073-7e99dcd7860e.webp" alt="5" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/10cfed62-4748-4587-8073-7e99dcd7860e">Card List</a> · <a href="https://www.pinterest.com/pin/1152006779742831913/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/2f97d337-2dfc-4eaf-a98c-12420373389b">
+        <img src="https://r2.binderpage.com/template-covers/2f97d337-2dfc-4eaf-a98c-12420373389b.webp" alt="6" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/2f97d337-2dfc-4eaf-a98c-12420373389b">Card List</a> · <a href="https://www.pinterest.com/pin/840625086750254484/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/7ed6c6ed-939f-4a32-8196-898ac9e856b5">
+        <img src="https://r2.binderpage.com/template-covers/7ed6c6ed-939f-4a32-8196-898ac9e856b5.webp" alt="8" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/7ed6c6ed-939f-4a32-8196-898ac9e856b5">Card List</a> · <a href="https://www.pinterest.com/pin/670825307039126233/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/f42b74fa-770b-4483-a9b0-6d9ae196fa24">
+        <img src="https://r2.binderpage.com/template-covers/f42b74fa-770b-4483-a9b0-6d9ae196fa24.webp" alt="7" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/f42b74fa-770b-4483-a9b0-6d9ae196fa24">Card List</a> · <a href="https://www.pinterest.com/pin/1074460423630585072/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/bb7ef496-af20-4592-b0ad-b62689f831f8">
+        <img src="https://r2.binderpage.com/template-covers/bb7ef496-af20-4592-b0ad-b62689f831f8.webp" alt="9" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/bb7ef496-af20-4592-b0ad-b62689f831f8">Card List</a> · <a href="https://www.pinterest.com/pin/666392076154781788/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/85f7fccb-b89b-4b85-9a38-d6bf2caaa496">
+        <img src="https://r2.binderpage.com/template-covers/85f7fccb-b89b-4b85-9a38-d6bf2caaa496.webp" alt="10" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/85f7fccb-b89b-4b85-9a38-d6bf2caaa496">Card List</a> · <a href="https://www.pinterest.com/pin/666392076154781766/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/1673f4a9-1bcf-43bc-b56c-4a3ba92da7da">
+        <img src="https://r2.binderpage.com/template-covers/1673f4a9-1bcf-43bc-b56c-4a3ba92da7da.webp" alt="11" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/1673f4a9-1bcf-43bc-b56c-4a3ba92da7da">Card List</a> · <a href="https://www.pinterest.com/pin/83949980553931618/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/b53c1252-e79a-48df-85d5-269b7a1f6941">
+        <img src="https://r2.binderpage.com/template-covers/b53c1252-e79a-48df-85d5-269b7a1f6941.webp" alt="12" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/b53c1252-e79a-48df-85d5-269b7a1f6941">Card List</a> · <a href="https://www.pinterest.com/pin/850758185895809438/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/5a247896-3c75-448b-9432-8d74451b74e9">
+        <img src="https://r2.binderpage.com/template-covers/5a247896-3c75-448b-9432-8d74451b74e9.webp" alt="3x3" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/5a247896-3c75-448b-9432-8d74451b74e9">Card List</a> · <a href="https://www.pinterest.com/pin/669417932157994836/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/4ed21d00-6a69-4699-a82e-60b7af84cff7">
+        <img src="https://r2.binderpage.com/template-covers/4ed21d00-6a69-4699-a82e-60b7af84cff7.webp" alt="3x33" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/4ed21d00-6a69-4699-a82e-60b7af84cff7">Card List</a> · <a href="https://www.pinterest.com/pin/1090152653571502263/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/7995d5d8-d088-4504-9cdb-ab5dbe06a89f">
+        <img src="https://r2.binderpage.com/template-covers/7995d5d8-d088-4504-9cdb-ab5dbe06a89f.webp" alt="332" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/7995d5d8-d088-4504-9cdb-ab5dbe06a89f">Card List</a> · <a href="https://www.pinterest.com/pin/699254279682835452/">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/5a5f0089-71ec-4ece-944f-544fbad01efe">
@@ -889,6 +1050,31 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+
+<a id="grid-3x4"></a>
+
+### 3×4 Binder Pages (2)
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/3c8cba55-4c62-4325-8b3a-68dbc306ff60">
+        <img src="https://r2.binderpage.com/template-covers/3c8cba55-4c62-4325-8b3a-68dbc306ff60.webp" alt="13" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/3c8cba55-4c62-4325-8b3a-68dbc306ff60">Card List</a> · <a href="https://www.pinterest.com/pin/945544884280819007/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/fc8484eb-d5e0-469a-ba5a-d727b3492a81">
+        <img src="https://r2.binderpage.com/template-covers/fc8484eb-d5e0-469a-ba5a-d727b3492a81.webp" alt="3x4" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/fc8484eb-d5e0-469a-ba5a-d727b3492a81">Card List</a> · <a href="https://www.pinterest.com/pin/929571179355321465/">Source</a>
     </td>
     <td width="33%"></td>
   </tr>
