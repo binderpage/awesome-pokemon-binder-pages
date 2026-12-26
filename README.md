@@ -49,7 +49,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 | Total Templates | 124 |
 | Grid Sizes Covered | 4 |
 | Featured Layouts | 6 |
-| Last Updated | Friday, December 25, 2026 at 11:25:34 AM UTC |
+| Last Updated | Saturday, December 26, 2026 at 10:53:12 AM UTC |
 
 ## Featured Binder Pages
 
@@ -57,6 +57,13 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <table>
   <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">
+        <img src="https://r2.binderpage.com/template-covers/7e906312-2073-4dbf-a3d5-66537e8975bc.webp" alt="1" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1i9dnfz/its_been_a_while_heres_some_more_binder_page/#lightbox">Source</a>
+    </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">
         <img src="https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Binder page inspo themed &quot;astronomy&quot;. 🌠" width="100%" />
@@ -70,13 +77,6 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/64646d68-78fc-4685-a9aa-7fe273ed060b">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1g2nw3r/another_round_of_binder_page_designs_please_share/#lightbox">Source</a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">
-        <img src="https://r2.binderpage.com/template-covers/7e906312-2073-4dbf-a3d5-66537e8975bc.webp" alt="1" width="100%" />
-      </a>
-      <br />
-      <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1i9dnfz/its_been_a_while_heres_some_more_binder_page/#lightbox">Source</a>
     </td>
   </tr>
   <tr>
