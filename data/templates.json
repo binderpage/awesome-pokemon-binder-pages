@@ -1,11 +1,1427 @@
 {
-  "generatedAt": "2026-12-26T10:53:12.486Z",
-  "total": 124,
+  "generatedAt": "2026-12-27T11:01:56.554Z",
+  "total": 136,
   "galleryUrl": "https://binderpage.com/binder-templates",
   "templates": [
     {
-      "id": "57338543-f337-4207-96f0-f5aa32b207d3",
+      "id": "cb46e735-1a91-4a6a-8eff-c83de28a0721",
+      "title": "1",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/cb46e735-1a91-4a6a-8eff-c83de28a0721",
+      "cover": "https://r2.binderpage.com/template-covers/cb46e735-1a91-4a6a-8eff-c83de28a0721.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1105070827356513680/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:09.774Z",
+      "updatedAt": "2026-12-27T04:29:09.774Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Clamperl",
+          "setName": "Destined Rivals",
+          "number": "195",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wiglett",
+          "setName": "Scarlet & Violet",
+          "number": "206",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Clauncher",
+          "setName": "Scarlet & Violet",
+          "number": "205",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tirtouga",
+          "setName": "Black Bolt",
+          "number": "106",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wugtrio",
+          "setName": "Paldean Fates",
+          "number": "224",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Bruxish",
+          "setName": "Surging Sparks",
+          "number": "200",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Horsea",
+          "setName": "Shrouded Fable",
+          "number": "067",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Eelektrik",
+          "setName": "Black Bolt",
+          "number": "114",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Omanyte",
+          "setName": "151",
+          "number": "180",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "4b67dc46-c3cd-452d-8cd9-b68e9fa53045",
+      "title": "33",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/4b67dc46-c3cd-452d-8cd9-b68e9fa53045",
+      "cover": "https://r2.binderpage.com/template-covers/4b67dc46-c3cd-452d-8cd9-b68e9fa53045.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1125688869400912867/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:09.446Z",
+      "updatedAt": "2026-12-27T04:29:09.446Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Umbreon ex",
+          "setName": "MEP Black Star Promos",
+          "number": "110",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Espeon V",
+          "setName": "Evolving Skies",
+          "number": "180",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vaporeon V",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH181",
+          "rarity": "Promo",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Flareon V",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH179",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Glaceon V",
+          "setName": "Evolving Skies",
+          "number": "175",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Leafeon VSTAR",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG35",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Jolteon VMAX",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH184",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Eevee",
+          "setName": "Twilight Masquerade",
+          "number": "188",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sylveon EX",
+          "setName": "Generations",
+          "number": "RC32",
+          "rarity": "Ultra Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "97db004f-0f30-42bc-b28c-3a603ac11bad",
       "title": "2",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/97db004f-0f30-42bc-b28c-3a603ac11bad",
+      "cover": "https://r2.binderpage.com/template-covers/97db004f-0f30-42bc-b28c-3a603ac11bad.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1105070827355184453/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:08.490Z",
+      "updatedAt": "2026-12-27T04:29:08.490Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Bastiodon",
+          "setName": "Pitch Black",
+          "number": "093",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Boss's Orders",
+          "setName": "Paldea Evolved",
+          "number": "265",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Rowlet",
+          "setName": "Perfect Order",
+          "number": "090",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ninetales",
+          "setName": "Obsidian Flames",
+          "number": "199",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wo-Chien ex",
+          "setName": "Paldea Evolved",
+          "number": "257",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wattrel",
+          "setName": "Twilight Masquerade",
+          "number": "178",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Clamperl",
+          "setName": "Destined Rivals",
+          "number": "195",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Kyurem ex",
+          "setName": "Black Bolt",
+          "number": "165",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hop's Trevenant",
+          "setName": "Ascended Heroes",
+          "number": "237",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "39665aee-29e9-44d1-8fab-5fde7a9cfb79",
+      "title": "34",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/39665aee-29e9-44d1-8fab-5fde7a9cfb79",
+      "cover": "https://r2.binderpage.com/template-covers/39665aee-29e9-44d1-8fab-5fde7a9cfb79.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/886927720386755930/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:08.444Z",
+      "updatedAt": "2026-12-27T04:29:08.444Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "仙子伊布",
+          "setName": "宝石包 VOL.2",
+          "number": "0915",
+          "rarity": "Secret Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "月亮伊布",
+          "setName": "宝石包 VOL.2",
+          "number": "0615",
+          "rarity": "Secret Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "伊布",
+          "setName": "宝石包 VOL.2",
+          "number": "0115",
+          "rarity": "Secret Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tinkatink",
+          "setName": "Paldea Evolved",
+          "number": "216",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tinkatuff",
+          "setName": "Paldea Evolved",
+          "number": "217",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tinkaton ex",
+          "setName": "Paldea Evolved",
+          "number": "262",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Ralts",
+          "setName": "Scarlet & Violet",
+          "number": "211",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "奇鲁莉安",
+          "setName": "奇迹启程",
+          "number": "133",
+          "rarity": "Art Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "沙奈朵ex",
+          "setName": "奇迹启程",
+          "number": "155",
+          "rarity": "Special Art Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "bc37878e-bc41-4396-a0ef-3b78bca52eff",
+      "title": "5",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/bc37878e-bc41-4396-a0ef-3b78bca52eff",
+      "cover": "https://r2.binderpage.com/template-covers/bc37878e-bc41-4396-a0ef-3b78bca52eff.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/371124825567807880/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:07.020Z",
+      "updatedAt": "2026-12-27T04:29:07.020Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Mesprit",
+          "setName": "Surging Sparks",
+          "number": "204",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latios",
+          "setName": "Surging Sparks",
+          "number": "203",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latias ex",
+          "setName": "Surging Sparks",
+          "number": "239",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Aurorus",
+          "setName": "Perfect Order",
+          "number": "092",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Samurott",
+          "setName": "White Flare",
+          "number": "107",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tyranitar",
+          "setName": "Paldea Evolved",
+          "number": "222",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Cleffa",
+          "setName": "Obsidian Flames",
+          "number": "202",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Clefairy",
+          "setName": "Perfect Order",
+          "number": "094",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Iron Valiant ex",
+          "setName": "Paradox Rift",
+          "number": "249",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86",
+      "title": "8",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86",
+      "cover": "https://r2.binderpage.com/template-covers/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1125688869400355015/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:06.958Z",
+      "updatedAt": "2026-12-27T04:29:06.958Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Flareon V",
+          "setName": "SWSH Black Star Promos",
+          "number": "SWSH179",
+          "rarity": "Promo",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Greavard",
+          "setName": "Scarlet & Violet",
+          "number": "214",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vulpix",
+          "setName": "Mega Evolution",
+          "number": "138",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sylveon V",
+          "setName": "Evolving Skies",
+          "number": "184",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vanilluxe",
+          "setName": "White Flare",
+          "number": "113",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Charjabug",
+          "setName": "Temporal Forces",
+          "number": "169",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Fidough",
+          "setName": "Scarlet & Violet",
+          "number": "213",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Cinccino",
+          "setName": "Temporal Forces",
+          "number": "183",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Bianca's Devotion",
+          "setName": "Temporal Forces",
+          "number": "209",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "28189921-5ae3-4a48-9259-214c2193d42e",
+      "title": "7",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/28189921-5ae3-4a48-9259-214c2193d42e",
+      "cover": "https://r2.binderpage.com/template-covers/28189921-5ae3-4a48-9259-214c2193d42e.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1125688869400623423/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:06.840Z",
+      "updatedAt": "2026-12-27T04:29:06.840Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Ralts",
+          "setName": "Scarlet & Violet",
+          "number": "211",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Eevee",
+          "setName": "SVP Black Star Promos",
+          "number": "173",
+          "rarity": "Promo",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Raichu",
+          "setName": "Paldea Evolved",
+          "number": "211",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Altaria",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG19",
+          "rarity": "Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Oshawott",
+          "setName": "White Flare",
+          "number": "105",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Machoke",
+          "setName": "151",
+          "number": "177",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Joltik",
+          "setName": "White Flare",
+          "number": "116",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Vileplume GX",
+          "setName": "Cosmic Eclipse",
+          "number": "211",
+          "rarity": "Ultra Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Miltank",
+          "setName": "Crown Zenith Galarian Gallery",
+          "number": "GG24",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ca36006d-cb66-4ab3-8885-8f369a51c3b1",
+      "title": "6",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/ca36006d-cb66-4ab3-8885-8f369a51c3b1",
+      "cover": "https://r2.binderpage.com/template-covers/ca36006d-cb66-4ab3-8885-8f369a51c3b1.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1105070827349461476/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-27T04:29:06.341Z",
+      "updatedAt": "2026-12-27T04:29:06.341Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Vullaby",
+          "setName": "White Flare",
+          "number": "144",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Mienfoo",
+          "setName": "White Flare",
+          "number": "133",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Latios",
+          "setName": "Surging Sparks",
+          "number": "203",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Tyranitar",
+          "setName": "Paldea Evolved",
+          "number": "222",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Mesprit",
+          "setName": "Surging Sparks",
+          "number": "204",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Cleffa",
+          "setName": "Obsidian Flames",
+          "number": "202",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hisuian Sneasler V",
+          "setName": "Astral Radiance",
+          "number": "175",
+          "rarity": "Ultra Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Aurorus",
+          "setName": "Perfect Order",
+          "number": "092",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Charizard ex",
+          "setName": "151",
+          "number": "199",
+          "rarity": "Special Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "caa83dea-f3b6-49de-b85c-4228fb71bfe5",
+      "title": "Cosmic Neon & Starlight Korean Pokémon Binder Page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/caa83dea-f3b6-49de-b85c-4228fb71bfe5",
+      "cover": "https://r2.binderpage.com/template-covers/caa83dea-f3b6-49de-b85c-4228fb71bfe5.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/803822233537987439/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-26T12:47:15.015Z",
+      "updatedAt": "2026-12-26T16:19:40.326Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "메테노",
+          "setName": "레이징서프",
+          "number": "070",
+          "rarity": "Art Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "크로뱃",
+          "setName": "닌자스피너",
+          "number": "091",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "M엘레이드 EX",
+          "setName": "에메랄드 브레이크",
+          "number": "031",
+          "rarity": null,
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "솔록",
+          "setName": "VSTAR 유니버스",
+          "number": "189",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "케르디오",
+          "setName": "VSTAR 유니버스",
+          "number": "179",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "루나톤",
+          "setName": "VSTAR 유니버스",
+          "number": "184",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "네오라이트 V",
+          "setName": "VSTAR 유니버스",
+          "number": "216",
+          "rarity": "Special Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "가비루사",
+          "setName": "고대의 포효",
+          "number": "070",
+          "rarity": "Art Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "음뱃",
+          "setName": "배틀파트너즈",
+          "number": "111",
+          "rarity": null,
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "63d3b0e3-d428-4f1c-a0b1-c7a41ce8a724",
+      "title": "Dark Night & Neon Illustration Rare Pokémon Binder Layout",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/63d3b0e3-d428-4f1c-a0b1-c7a41ce8a724",
+      "cover": "https://r2.binderpage.com/template-covers/63d3b0e3-d428-4f1c-a0b1-c7a41ce8a724.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1144195849121694220/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-26T12:47:15.013Z",
+      "updatedAt": "2026-12-26T16:19:40.851Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Duskull",
+          "setName": "Shrouded Fable",
+          "number": "068",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Hisuian Zorua",
+          "setName": "30th Celebration",
+          "number": "145",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Minior",
+          "setName": "Paradox Rift",
+          "number": "201",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dusclops",
+          "setName": "Shrouded Fable",
+          "number": "069",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Iron Crown ex",
+          "setName": "Prismatic Evolutions",
+          "number": "158",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Claydol",
+          "setName": "Chaos Rising",
+          "number": "092",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Absol",
+          "setName": "Shrouded Fable",
+          "number": "030",
+          "rarity": "Common",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Watchog",
+          "setName": "Chaos Rising",
+          "number": "097",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Crobat",
+          "setName": "Chaos Rising",
+          "number": "093",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "d7f90461-7113-4e2b-96c2-fa371212acbb",
+      "title": "Green Grass & Vintage Mix 9-Pocket Pokémon Binder Page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/d7f90461-7113-4e2b-96c2-fa371212acbb",
+      "cover": "https://r2.binderpage.com/template-covers/d7f90461-7113-4e2b-96c2-fa371212acbb.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1139129299546844591/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-26T12:47:14.578Z",
+      "updatedAt": "2026-12-26T16:19:41.300Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Stunky",
+          "setName": "Stormfront",
+          "number": "76",
+          "rarity": "Common",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Chespin",
+          "setName": "Chaos Rising",
+          "number": "087",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Umbreon",
+          "setName": "Skyridge",
+          "number": "32",
+          "rarity": "Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Emolga",
+          "setName": "Black Bolt",
+          "number": "112",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Sprigatito",
+          "setName": "Paldea Evolved",
+          "number": "196",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Snubbull",
+          "setName": "Wisdom of Sea and Sky",
+          "number": "088",
+          "rarity": "One Diamond",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Dhelmise",
+          "setName": "Mythical Island",
+          "number": "009",
+          "rarity": "Two Diamond",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Virizion",
+          "setName": "White Flare",
+          "number": "095",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Axew",
+          "setName": "BREAKthrough",
+          "number": "108",
+          "rarity": "Common",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "aefb240d-d2be-49eb-8db6-3447e6df712e",
+      "title": "Blastoise ex Deep Ocean Blue Pokémon Binder Page",
+      "grid": "3x3",
+      "cols": 3,
+      "rows": 3,
+      "url": "https://binderpage.com/binder-template/aefb240d-d2be-49eb-8db6-3447e6df712e",
+      "cover": "https://r2.binderpage.com/template-covers/aefb240d-d2be-49eb-8db6-3447e6df712e.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1567,
+      "sourceUrl": "https://www.pinterest.com/pin/1144195849121607836/",
+      "useCount": 0,
+      "favoriteCount": 0,
+      "publishedAt": "2026-12-26T12:47:13.236Z",
+      "updatedAt": "2026-12-26T16:19:41.783Z",
+      "cardCount": 9,
+      "cards": [
+        {
+          "name": "Carracosta",
+          "setName": "Black Bolt",
+          "number": "107",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wartortle",
+          "setName": "151",
+          "number": "171",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Goldeen",
+          "setName": "Pitch Black",
+          "number": "087",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Phione",
+          "setName": "Twilight Masquerade",
+          "number": "175",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Blastoise ex",
+          "setName": "151",
+          "number": "200",
+          "rarity": "Special Illustration Rare",
+          "x": 1,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Wattrel",
+          "setName": "Twilight Masquerade",
+          "number": "178",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Mantyke",
+          "setName": "Paradox Rift",
+          "number": "189",
+          "rarity": "Illustration Rare",
+          "x": 0,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Frillish",
+          "setName": "White Flare",
+          "number": "126",
+          "rarity": "Illustration Rare",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        },
+        {
+          "name": "Horsea",
+          "setName": "Shrouded Fable",
+          "number": "067",
+          "rarity": "Illustration Rare",
+          "x": 2,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "57338543-f337-4207-96f0-f5aa32b207d3",
+      "title": "Blue Ocean & Beach Illustration Rare Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -17,7 +1433,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:35.220Z",
-      "updatedAt": "2026-12-25T05:01:35.220Z",
+      "updatedAt": "2026-12-26T16:19:42.243Z",
       "cardCount": 9,
       "cards": [
         {
@@ -123,7 +1539,7 @@
     },
     {
       "id": "f1a27449-5ba4-4d3e-ad3f-d22c32eed6be",
-      "title": "1",
+      "title": "Cute Woodland & Pastel Illustration Rare Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -135,7 +1551,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:35.000Z",
-      "updatedAt": "2026-12-25T05:01:35.000Z",
+      "updatedAt": "2026-12-26T16:19:42.762Z",
       "cardCount": 9,
       "cards": [
         {
@@ -241,7 +1657,7 @@
     },
     {
       "id": "58a23efe-ee89-4681-9a22-daa2e756a62d",
-      "title": "5",
+      "title": "All-Water Squirtle & Ocean 9-Pocket Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -253,7 +1669,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:34.601Z",
-      "updatedAt": "2026-12-25T05:01:34.601Z",
+      "updatedAt": "2026-12-26T16:19:43.253Z",
       "cardCount": 9,
       "cards": [
         {
@@ -359,7 +1775,7 @@
     },
     {
       "id": "eea877c5-3ea4-4eb8-9b2a-f05231ae7660",
-      "title": "4",
+      "title": "Green Pond & Stream Illustration Rare Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -371,7 +1787,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:34.023Z",
-      "updatedAt": "2026-12-25T05:01:34.023Z",
+      "updatedAt": "2026-12-26T16:19:43.725Z",
       "cardCount": 9,
       "cards": [
         {
@@ -477,7 +1893,7 @@
     },
     {
       "id": "87929327-06a3-4f15-bad4-c6462ba4f4a7",
-      "title": "8",
+      "title": "Paldea Starters Evolution IR & SIR Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -489,7 +1905,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:32.575Z",
-      "updatedAt": "2026-12-25T05:01:32.575Z",
+      "updatedAt": "2026-12-26T16:19:44.164Z",
       "cardCount": 9,
       "cards": [
         {
@@ -595,7 +2011,7 @@
     },
     {
       "id": "09f53770-f0d0-4095-a5cd-9cae8077465b",
-      "title": "9",
+      "title": "Pikachu & Pokémon Town Street Life 9-Pocket Binder Idea",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -607,7 +2023,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:32.407Z",
-      "updatedAt": "2026-12-25T05:01:32.407Z",
+      "updatedAt": "2026-12-26T16:19:44.673Z",
       "cardCount": 9,
       "cards": [
         {
@@ -713,7 +2129,7 @@
     },
     {
       "id": "29fdfdeb-84ba-4d62-b642-2d428abaa554",
-      "title": "6",
+      "title": "Lapras & Sea Creatures Blue Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -725,7 +2141,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:32.223Z",
-      "updatedAt": "2026-12-25T05:01:32.223Z",
+      "updatedAt": "2026-12-26T16:19:45.413Z",
       "cardCount": 9,
       "cards": [
         {
@@ -831,7 +2247,7 @@
     },
     {
       "id": "294f955c-9de1-4ce3-957b-4d8fce17fe8c",
-      "title": "7",
+      "title": "Vaporeon VMAX & Ocean Waves Blue Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -843,7 +2259,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T05:01:32.019Z",
-      "updatedAt": "2026-12-25T05:01:32.019Z",
+      "updatedAt": "2026-12-26T16:19:45.907Z",
       "cardCount": 9,
       "cards": [
         {
@@ -949,7 +2365,7 @@
     },
     {
       "id": "d9257a44-b3e1-430c-97d7-7e71c890fafd",
-      "title": "3",
+      "title": "Gengar VMAX & Eeveelutions Purple Night Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -961,7 +2377,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:33.686Z",
-      "updatedAt": "2026-12-25T02:21:33.686Z",
+      "updatedAt": "2026-12-26T16:19:46.346Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1067,7 +2483,7 @@
     },
     {
       "id": "946f5154-40a3-4379-998f-b2582c8f26c1",
-      "title": "4",
+      "title": "Cyberpunk Neon & Purple Illustration Rare Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1079,7 +2495,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:32.729Z",
-      "updatedAt": "2026-12-25T02:21:32.729Z",
+      "updatedAt": "2026-12-26T16:19:46.832Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1185,7 +2601,7 @@
     },
     {
       "id": "10cfed62-4748-4587-8073-7e99dcd7860e",
-      "title": "5",
+      "title": "Victini Crimson Red Fire-Type Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1197,7 +2613,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:32.211Z",
-      "updatedAt": "2026-12-25T02:21:32.211Z",
+      "updatedAt": "2026-12-26T16:19:47.293Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1303,7 +2719,7 @@
     },
     {
       "id": "2f97d337-2dfc-4eaf-a98c-12420373389b",
-      "title": "6",
+      "title": "Grass-Type Evolution Lines IR & SIR Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1315,7 +2731,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:31.779Z",
-      "updatedAt": "2026-12-25T02:21:31.779Z",
+      "updatedAt": "2026-12-26T16:19:47.775Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1421,7 +2837,7 @@
     },
     {
       "id": "7ed6c6ed-939f-4a32-8196-898ac9e856b5",
-      "title": "8",
+      "title": "Milotic ex & Emerald Forest Pond Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1433,7 +2849,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:31.410Z",
-      "updatedAt": "2026-12-25T02:21:31.410Z",
+      "updatedAt": "2026-12-26T16:19:48.252Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1539,7 +2955,7 @@
     },
     {
       "id": "f42b74fa-770b-4483-a9b0-6d9ae196fa24",
-      "title": "7",
+      "title": "Wild Jungle & Ancient Legendaries Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1551,7 +2967,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:31.031Z",
-      "updatedAt": "2026-12-25T02:21:31.031Z",
+      "updatedAt": "2026-12-26T16:19:48.728Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1657,7 +3073,7 @@
     },
     {
       "id": "bb7ef496-af20-4592-b0ad-b62689f831f8",
-      "title": "9",
+      "title": "Unova Deep Woodland Illustration Rare Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1669,7 +3085,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:30.525Z",
-      "updatedAt": "2026-12-25T02:21:30.525Z",
+      "updatedAt": "2026-12-26T16:19:49.224Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1775,7 +3191,7 @@
     },
     {
       "id": "85f7fccb-b89b-4b85-9a38-d6bf2caaa496",
-      "title": "10",
+      "title": "Cleffa Starry Night & Winter Sky Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1787,7 +3203,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:29.941Z",
-      "updatedAt": "2026-12-25T02:21:29.941Z",
+      "updatedAt": "2026-12-26T16:19:49.723Z",
       "cardCount": 9,
       "cards": [
         {
@@ -1893,7 +3309,7 @@
     },
     {
       "id": "1673f4a9-1bcf-43bc-b56c-4a3ba92da7da",
-      "title": "11",
+      "title": "Clefairy & Moonlight Starry Night Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -1905,7 +3321,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:29.087Z",
-      "updatedAt": "2026-12-25T02:21:29.087Z",
+      "updatedAt": "2026-12-26T16:52:27.976Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2011,7 +3427,7 @@
     },
     {
       "id": "b53c1252-e79a-48df-85d5-269b7a1f6941",
-      "title": "12",
+      "title": "Lillie's Clefairy & Sunny Meadow Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2023,7 +3439,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:28.757Z",
-      "updatedAt": "2026-12-25T02:21:28.757Z",
+      "updatedAt": "2026-12-26T16:52:28.454Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2129,7 +3545,7 @@
     },
     {
       "id": "3c8cba55-4c62-4325-8b3a-68dbc306ff60",
-      "title": "13",
+      "title": "Green Forest & Garden 12-Pocket Pokémon Binder Page",
       "grid": "3x4",
       "cols": 3,
       "rows": 4,
@@ -2141,7 +3557,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-25T02:21:28.712Z",
-      "updatedAt": "2026-12-25T02:21:28.712Z",
+      "updatedAt": "2026-12-26T16:52:28.897Z",
       "cardCount": 12,
       "cards": [
         {
@@ -2280,7 +3696,7 @@
     },
     {
       "id": "5a247896-3c75-448b-9432-8d74451b74e9",
-      "title": "3x3",
+      "title": "Iono & Bellibolt Showcase 9-Pocket Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2292,7 +3708,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-24T14:33:34.907Z",
-      "updatedAt": "2026-12-24T14:33:34.907Z",
+      "updatedAt": "2026-12-26T16:52:29.396Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2398,7 +3814,7 @@
     },
     {
       "id": "fc8484eb-d5e0-469a-ba5a-d727b3492a81",
-      "title": "3x4",
+      "title": "Full Art Supporters 12-Pocket Pokémon Binder Layout",
       "grid": "3x4",
       "cols": 3,
       "rows": 4,
@@ -2410,7 +3826,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-24T14:33:23.428Z",
-      "updatedAt": "2026-12-24T14:33:23.428Z",
+      "updatedAt": "2026-12-26T16:52:29.845Z",
       "cardCount": 12,
       "cards": [
         {
@@ -2549,7 +3965,7 @@
     },
     {
       "id": "4ed21d00-6a69-4699-a82e-60b7af84cff7",
-      "title": "3x33",
+      "title": "Gardevoir Evolution & Mega Showcase Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2561,7 +3977,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-24T14:33:11.970Z",
-      "updatedAt": "2026-12-24T14:33:11.970Z",
+      "updatedAt": "2026-12-26T16:52:30.321Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2667,7 +4083,7 @@
     },
     {
       "id": "7995d5d8-d088-4504-9cdb-ab5dbe06a89f",
-      "title": "332",
+      "title": "Steam Siege & Modern Gardevoir Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2679,7 +4095,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-24T14:32:53.331Z",
-      "updatedAt": "2026-12-24T14:32:53.331Z",
+      "updatedAt": "2026-12-26T16:52:30.860Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2785,7 +4201,7 @@
     },
     {
       "id": "5a5f0089-71ec-4ece-944f-544fbad01efe",
-      "title": "3x3",
+      "title": "Purple & Pink Psychic Illustration Rare Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2797,7 +4213,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-23T09:15:37.703Z",
-      "updatedAt": "2026-12-23T09:15:37.703Z",
+      "updatedAt": "2026-12-26T16:52:31.302Z",
       "cardCount": 9,
       "cards": [
         {
@@ -2903,7 +4319,7 @@
     },
     {
       "id": "2436334a-9171-47d8-b301-938a4ece8d4e",
-      "title": "23",
+      "title": "1999 Base Set Classic Holos Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -2915,7 +4331,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-23T08:57:27.356Z",
-      "updatedAt": "2026-12-23T08:57:27.356Z",
+      "updatedAt": "2026-12-26T16:52:31.762Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3021,7 +4437,7 @@
     },
     {
       "id": "1d068f83-86d0-4660-becb-b1f3283def24",
-      "title": "3x3",
+      "title": "Carmine & Kieran Kitakami Festival Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3033,7 +4449,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T12:52:02.662Z",
-      "updatedAt": "2026-12-21T13:17:46.306Z",
+      "updatedAt": "2026-12-26T16:52:32.226Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3139,7 +4555,7 @@
     },
     {
       "id": "1526a24f-1f3b-4957-8db1-9edb7a393c96",
-      "title": "33",
+      "title": "Japanese Winter Snow & Ice Legends Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3151,7 +4567,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T12:51:47.088Z",
-      "updatedAt": "2026-12-21T12:51:47.088Z",
+      "updatedAt": "2026-12-26T16:52:32.693Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3257,7 +4673,7 @@
     },
     {
       "id": "783fd703-9620-46b4-8e6f-1c88370cd214",
-      "title": "33",
+      "title": "Wartortle & Ocean Reef Blue Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3269,7 +4685,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T11:31:22.839Z",
-      "updatedAt": "2026-12-21T11:31:22.839Z",
+      "updatedAt": "2026-12-26T16:52:33.142Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3375,7 +4791,7 @@
     },
     {
       "id": "e8ee9172-0f9d-433d-a453-e0b6b6f43957",
-      "title": "332",
+      "title": "Latios & Latias Sunset Sky Korean Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3387,7 +4803,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T11:31:13.204Z",
-      "updatedAt": "2026-12-21T11:31:13.204Z",
+      "updatedAt": "2026-12-26T16:52:33.605Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3493,7 +4909,7 @@
     },
     {
       "id": "64646d68-78fc-4685-a9aa-7fe273ed060b",
-      "title": "3x3",
+      "title": "Deep Sea Bioluminescent Water Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3505,7 +4921,7 @@
       "useCount": 1,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T11:31:06.532Z",
-      "updatedAt": "2026-12-21T11:31:06.532Z",
+      "updatedAt": "2026-12-26T16:52:34.076Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3611,7 +5027,7 @@
     },
     {
       "id": "ab194c07-a3f2-435f-8a3c-da2ee9c4e7d9",
-      "title": "331",
+      "title": "Milotic ex & Mystic Waterfalls Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3623,7 +5039,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T11:31:00.591Z",
-      "updatedAt": "2026-12-21T11:31:00.591Z",
+      "updatedAt": "2026-12-26T16:52:34.608Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3729,7 +5145,7 @@
     },
     {
       "id": "65b6fac0-2d9a-48ab-941a-5ba43ee4306d",
-      "title": "333",
+      "title": "Mythical Stars & Cosmic Legends Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3741,7 +5157,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-21T11:30:54.607Z",
-      "updatedAt": "2026-12-21T11:30:54.607Z",
+      "updatedAt": "2026-12-26T16:52:35.069Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3847,7 +5263,7 @@
     },
     {
       "id": "7e906312-2073-4dbf-a3d5-66537e8975bc",
-      "title": "1",
+      "title": "Bloodmoon Ursaluna & Dark Woods Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3859,7 +5275,7 @@
       "useCount": 2,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:53.930Z",
-      "updatedAt": "2026-12-20T12:11:53.930Z",
+      "updatedAt": "2026-12-26T16:52:35.520Z",
       "cardCount": 9,
       "cards": [
         {
@@ -3965,7 +5381,7 @@
     },
     {
       "id": "93f70233-2b25-4809-a01f-1c62247b0add",
-      "title": "4",
+      "title": "Venusaur ex & Blooming Flower Garden Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -3977,7 +5393,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:46.387Z",
-      "updatedAt": "2026-12-20T12:11:46.387Z",
+      "updatedAt": "2026-12-26T16:52:36.025Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4083,7 +5499,7 @@
     },
     {
       "id": "dcf40253-1a65-4bf7-b1f2-b86f387d6cef",
-      "title": "5",
+      "title": "Perrin Photography & Wildlife Pokémon Binder Idea",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4095,7 +5511,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:39.943Z",
-      "updatedAt": "2026-12-20T12:11:39.943Z",
+      "updatedAt": "2026-12-26T16:52:36.512Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4201,7 +5617,7 @@
     },
     {
       "id": "3b1ae253-99cc-4e1d-b2b9-d890fdd86be1",
-      "title": "6",
+      "title": "Working Pokémon Jobs & Construction Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4213,7 +5629,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:32.292Z",
-      "updatedAt": "2026-12-20T12:11:32.292Z",
+      "updatedAt": "2026-12-26T16:52:36.991Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4319,7 +5735,7 @@
     },
     {
       "id": "b4c4ad92-d304-4111-bb5b-e1224f97bfe2",
-      "title": "7",
+      "title": "Cozy Home & Living Room Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4331,7 +5747,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:23.757Z",
-      "updatedAt": "2026-12-20T12:11:23.757Z",
+      "updatedAt": "2026-12-26T16:52:37.458Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4437,7 +5853,7 @@
     },
     {
       "id": "7bfc95fe-7ef6-4fa3-adea-b6db9df7ab4f",
-      "title": "222",
+      "title": "Manaphy & Wailord Deep Ocean Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4449,7 +5865,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:17.394Z",
-      "updatedAt": "2026-12-20T12:11:17.394Z",
+      "updatedAt": "2026-12-26T16:52:37.916Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4555,7 +5971,7 @@
     },
     {
       "id": "22b8d5a3-97da-4b20-bb17-61b207fea7e5",
-      "title": "8",
+      "title": "Sleepy Indoor & Cozy Naps Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4567,7 +5983,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:11:05.226Z",
-      "updatedAt": "2026-12-20T12:11:05.226Z",
+      "updatedAt": "2026-12-26T16:52:38.351Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4673,7 +6089,7 @@
     },
     {
       "id": "5dc26bfe-8df7-41a9-815e-e3c4ba5d5dff",
-      "title": "9",
+      "title": "Pastel Indoor Rooms & Cozy Vibes Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4685,7 +6101,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:10:56.234Z",
-      "updatedAt": "2026-12-20T12:10:56.234Z",
+      "updatedAt": "2026-12-26T16:52:38.800Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4791,7 +6207,7 @@
     },
     {
       "id": "01856d72-5d81-42ef-9c25-4f601ebafa0d",
-      "title": "10",
+      "title": "Japanese Town Streets & City Life Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4803,7 +6219,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:10:45.212Z",
-      "updatedAt": "2026-12-20T12:10:45.212Z",
+      "updatedAt": "2026-12-26T16:52:39.260Z",
       "cardCount": 9,
       "cards": [
         {
@@ -4909,7 +6325,7 @@
     },
     {
       "id": "89b14c54-4997-4f34-a7b5-7a543a5ca19c",
-      "title": "11",
+      "title": "Volcanic Fire & Charizard Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -4921,7 +6337,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T12:10:30.089Z",
-      "updatedAt": "2026-12-20T12:10:30.089Z",
+      "updatedAt": "2026-12-26T16:52:39.703Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5027,7 +6443,7 @@
     },
     {
       "id": "6fd2b674-9624-4958-8d1e-9d549c1b5f58",
-      "title": "66",
+      "title": "Iono Bakery & Sweet Treats Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5039,7 +6455,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T11:40:13.002Z",
-      "updatedAt": "2026-12-20T11:40:13.002Z",
+      "updatedAt": "2026-12-26T16:52:40.178Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5145,7 +6561,7 @@
     },
     {
       "id": "3b826afe-bd6d-4f0c-b24b-eb94aa9cede3",
-      "title": "777",
+      "title": "Sleepy Eevee & Snorlax Nap Time Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5157,7 +6573,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T11:40:06.388Z",
-      "updatedAt": "2026-12-20T11:40:06.388Z",
+      "updatedAt": "2026-12-26T16:52:40.645Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5263,7 +6679,7 @@
     },
     {
       "id": "52daaa35-93cd-404e-8d92-285644ca9a91",
-      "title": "111",
+      "title": "Sunset Sky & Dusk Glow Illustration Rare Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5275,7 +6691,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T11:39:58.667Z",
-      "updatedAt": "2026-12-20T11:39:58.667Z",
+      "updatedAt": "2026-12-26T16:52:41.179Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5381,7 +6797,7 @@
     },
     {
       "id": "40c9b057-e5dc-4ce9-b611-ad9786ce71d6",
-      "title": "22",
+      "title": "Construction & Industrial Work Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5393,7 +6809,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T11:39:47.222Z",
-      "updatedAt": "2026-12-20T11:39:47.222Z",
+      "updatedAt": "2026-12-26T16:52:41.639Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5499,7 +6915,7 @@
     },
     {
       "id": "e72b4bb3-741f-4d37-b14c-a6debd2cbe59",
-      "title": "333",
+      "title": "Mew & Lush Forest Galarian Gallery Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5511,7 +6927,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-20T11:39:20.565Z",
-      "updatedAt": "2026-12-20T11:39:20.565Z",
+      "updatedAt": "2026-12-26T17:11:41.841Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5617,7 +7033,7 @@
     },
     {
       "id": "ebdb112c-4766-420e-b1bb-f45cd09f5619",
-      "title": "335",
+      "title": "Greninja V-UNION & Silver Legends Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5629,7 +7045,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T11:12:50.182Z",
-      "updatedAt": "2026-12-19T11:12:50.182Z",
+      "updatedAt": "2026-12-26T17:11:42.316Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5735,7 +7151,7 @@
     },
     {
       "id": "98193f1b-6970-401f-b25c-ed71e5cb592b",
-      "title": "333",
+      "title": "Iono & Electric Partners Full Art Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5747,7 +7163,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T10:57:06.674Z",
-      "updatedAt": "2026-12-19T10:57:06.674Z",
+      "updatedAt": "2026-12-26T17:11:42.774Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5853,7 +7269,7 @@
     },
     {
       "id": "9a7ebcbf-132f-45b4-970a-c86e588daae5",
-      "title": "334",
+      "title": "Morpeko V-UNION & Marnie Showcase Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5865,7 +7281,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T10:56:53.747Z",
-      "updatedAt": "2026-12-19T10:56:53.747Z",
+      "updatedAt": "2026-12-26T17:11:43.224Z",
       "cardCount": 9,
       "cards": [
         {
@@ -5971,7 +7387,7 @@
     },
     {
       "id": "83f2100b-4930-40e1-b45a-71c8e953234b",
-      "title": "332",
+      "title": "Saguaro & Pokémon Food Lovers Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -5983,7 +7399,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T10:48:09.024Z",
-      "updatedAt": "2026-12-19T10:48:09.024Z",
+      "updatedAt": "2026-12-26T17:11:43.666Z",
       "cardCount": 9,
       "cards": [
         {
@@ -6089,7 +7505,7 @@
     },
     {
       "id": "afdb0894-2c27-4280-ba52-b550539b1f8d",
-      "title": "michi 3x3",
+      "title": "Kyogre, Groudon & Mega Rayquaza Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6101,7 +7517,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T07:42:42.395Z",
-      "updatedAt": "2026-12-19T07:42:42.395Z",
+      "updatedAt": "2026-12-26T17:11:44.154Z",
       "cardCount": 9,
       "cards": [
         {
@@ -6207,7 +7623,7 @@
     },
     {
       "id": "ede32c30-0c68-44f5-ac77-324b07380e98",
-      "title": "3x3",
+      "title": "Prismatic Evolutions Eeveelutions SIR Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6219,7 +7635,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T07:42:10.218Z",
-      "updatedAt": "2026-12-19T07:42:10.218Z",
+      "updatedAt": "2026-12-26T17:11:44.644Z",
       "cardCount": 9,
       "cards": [
         {
@@ -6325,7 +7741,7 @@
     },
     {
       "id": "82cc669e-b1e2-4332-a8ef-da13ddfc7eab",
-      "title": "3x3-1",
+      "title": "Trainer & Partner Pokémon Gallery Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6337,7 +7753,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-19T07:39:07.994Z",
-      "updatedAt": "2026-12-19T07:39:07.994Z",
+      "updatedAt": "2026-12-26T17:11:45.134Z",
       "cardCount": 9,
       "cards": [
         {
@@ -6443,7 +7859,7 @@
     },
     {
       "id": "f3227a6d-87d5-4946-9a10-6fa0fc08ff0a",
-      "title": "michi binder 2",
+      "title": "Michi Method Mudbray & Mudsdale Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6455,7 +7871,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-18T14:30:04.448Z",
-      "updatedAt": "2026-12-18T14:30:04.448Z",
+      "updatedAt": "2026-12-26T17:11:45.591Z",
       "cardCount": 7,
       "cards": [
         {
@@ -6539,7 +7955,7 @@
     },
     {
       "id": "e2fbf6b0-53d7-4830-a0ff-ed4cc0187b1d",
-      "title": "michi3",
+      "title": "Michi Method Blitzle & Zebstrika Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6551,7 +7967,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-18T14:29:57.027Z",
-      "updatedAt": "2026-12-18T14:29:57.027Z",
+      "updatedAt": "2026-12-26T17:11:46.058Z",
       "cardCount": 7,
       "cards": [
         {
@@ -6635,7 +8051,7 @@
     },
     {
       "id": "23c111af-a276-4a2f-89aa-f3a5c67a8734",
-      "title": "michi binder",
+      "title": "Michi Method Iono & Bellibolt Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6647,7 +8063,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-18T14:24:18.826Z",
-      "updatedAt": "2026-12-18T14:24:18.826Z",
+      "updatedAt": "2026-12-26T17:11:46.548Z",
       "cardCount": 7,
       "cards": [
         {
@@ -6731,7 +8147,7 @@
     },
     {
       "id": "3ece259c-40b1-4b70-ad80-c6a280d0f868",
-      "title": "michi method binder page",
+      "title": "Michi Method Lillie & Clefairy Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6743,7 +8159,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-18T09:15:23.531Z",
-      "updatedAt": "2026-12-18T09:15:23.531Z",
+      "updatedAt": "2026-12-26T17:11:47.059Z",
       "cardCount": 7,
       "cards": [
         {
@@ -6827,7 +8243,7 @@
     },
     {
       "id": "54f2acf1-57b6-4c7a-aa11-bc95caaf0288",
-      "title": "2026121618",
+      "title": "Lillie & Clefairy Trainer Collection Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6839,7 +8255,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-17T10:35:13.520Z",
-      "updatedAt": "2026-12-17T10:35:13.520Z",
+      "updatedAt": "2026-12-26T17:11:47.753Z",
       "cardCount": 9,
       "cards": [
         {
@@ -6945,7 +8361,7 @@
     },
     {
       "id": "d86239d6-d4e9-4f3c-ae3e-5c60ffcd7d49",
-      "title": "202612171",
+      "title": "Japanese Autumn Red & Crimson Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -6957,7 +8373,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-17T10:35:07.336Z",
-      "updatedAt": "2026-12-17T10:35:07.336Z",
+      "updatedAt": "2026-12-26T17:11:48.461Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7063,7 +8479,7 @@
     },
     {
       "id": "1c4d2b34-7765-4b9a-8699-c46994097a68",
-      "title": "202612173",
+      "title": "Starter Pokémon Trio Grass Fire Water Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7075,7 +8491,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-17T10:34:59.769Z",
-      "updatedAt": "2026-12-17T10:34:59.769Z",
+      "updatedAt": "2026-12-26T17:11:48.962Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7181,7 +8597,7 @@
     },
     {
       "id": "1809ca52-d3f3-4a92-93ad-e077b811063b",
-      "title": "202612172",
+      "title": "Perfect Order 12-Pocket Illustration Rare Binder Page",
       "grid": "4x3",
       "cols": 4,
       "rows": 3,
@@ -7193,7 +8609,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-17T10:34:50.179Z",
-      "updatedAt": "2026-12-17T10:34:50.179Z",
+      "updatedAt": "2026-12-26T17:11:49.419Z",
       "cardCount": 12,
       "cards": [
         {
@@ -7332,7 +8748,7 @@
     },
     {
       "id": "3a6ed847-35e4-42c6-8a44-2e859dc89ca4",
-      "title": "20261217",
+      "title": "Cozy Indoors & Eevee Warm Home Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7344,7 +8760,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-17T09:21:48.280Z",
-      "updatedAt": "2026-12-17T09:21:48.280Z",
+      "updatedAt": "2026-12-26T17:11:49.948Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7450,7 +8866,7 @@
     },
     {
       "id": "3c4194a9-c94b-49cd-9075-37519133562f",
-      "title": "green",
+      "title": "Wally & Green Forest Illustration Rare Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7462,7 +8878,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:09:50.026Z",
-      "updatedAt": "2026-12-16T05:09:50.026Z",
+      "updatedAt": "2026-12-26T17:11:50.427Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7568,7 +8984,7 @@
     },
     {
       "id": "c429046c-ee05-45d3-8ee2-a72da4324af0",
-      "title": "202612164",
+      "title": "Wartortle & Jellicent ex Blue Ocean Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7580,7 +8996,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:09:43.826Z",
-      "updatedAt": "2026-12-16T05:09:43.826Z",
+      "updatedAt": "2026-12-26T17:11:50.924Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7686,7 +9102,7 @@
     },
     {
       "id": "0946b067-c8f1-4dda-b55c-015658f36787",
-      "title": "red",
+      "title": "Warm Red & Fire Sunset Illustration Rare Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7698,7 +9114,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:09:36.654Z",
-      "updatedAt": "2026-12-16T05:09:36.654Z",
+      "updatedAt": "2026-12-26T17:11:51.389Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7804,7 +9220,7 @@
     },
     {
       "id": "176b7f15-2f6d-4a79-9e71-3bee3ca77a2d",
-      "title": "blue",
+      "title": "Psyduck & Golduck Evolution Showcase Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7816,7 +9232,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:09:30.256Z",
-      "updatedAt": "2026-12-16T05:09:30.256Z",
+      "updatedAt": "2026-12-26T17:11:51.853Z",
       "cardCount": 9,
       "cards": [
         {
@@ -7922,7 +9338,7 @@
     },
     {
       "id": "40674c56-6756-42ec-a940-9d54c2336974",
-      "title": "202612163",
+      "title": "Perrin & Forest Wildlife Green Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -7934,7 +9350,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:02:42.159Z",
-      "updatedAt": "2026-12-16T05:02:42.159Z",
+      "updatedAt": "2026-12-26T17:11:52.306Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8040,7 +9456,7 @@
     },
     {
       "id": "a45e9d6e-dafc-4be4-bd2f-ae215d3694b5",
-      "title": "202612162",
+      "title": "Michi Method Underwater Ocean Blue Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8052,7 +9468,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T05:00:04.629Z",
-      "updatedAt": "2026-12-16T05:00:04.629Z",
+      "updatedAt": "2026-12-26T17:11:52.754Z",
       "cardCount": 7,
       "cards": [
         {
@@ -8136,7 +9552,7 @@
     },
     {
       "id": "1a0c790e-3d02-45d6-bdf5-c5c8152ee3fa",
-      "title": "202612161",
+      "title": "Michi Method Pikachu & Woodland Green Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8148,7 +9564,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T04:57:06.671Z",
-      "updatedAt": "2026-12-16T04:57:06.671Z",
+      "updatedAt": "2026-12-26T17:11:53.220Z",
       "cardCount": 8,
       "cards": [
         {
@@ -8243,7 +9659,7 @@
     },
     {
       "id": "c85f8487-8785-461f-90a6-57bdf0c84a12",
-      "title": "202612162",
+      "title": "Japanese Cozy Pets & Bianca's Devotion Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8255,7 +9671,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T04:52:09.853Z",
-      "updatedAt": "2026-12-16T04:52:09.853Z",
+      "updatedAt": "2026-12-26T17:11:53.721Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8361,7 +9777,7 @@
     },
     {
       "id": "89fc4fb3-dcfb-4f9f-8138-ad4b12bebaf3",
-      "title": "202612163",
+      "title": "Japanese Sleepy Indoor & Jacq Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8373,7 +9789,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T04:52:02.834Z",
-      "updatedAt": "2026-12-16T04:52:02.834Z",
+      "updatedAt": "2026-12-26T17:11:54.223Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8479,7 +9895,7 @@
     },
     {
       "id": "6dc815c2-ecf6-4e96-8dde-a554e912c72b",
-      "title": "20261216",
+      "title": "Alcremie VMAX Bakery & Desserts Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8491,7 +9907,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T04:43:54.799Z",
-      "updatedAt": "2026-12-16T04:43:54.799Z",
+      "updatedAt": "2026-12-26T17:11:54.740Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8597,7 +10013,7 @@
     },
     {
       "id": "38c4fb46-1b5a-4e63-a424-6407c64054ef",
-      "title": "20261216",
+      "title": "Mew ex Pastel Pink Aesthetic Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8609,7 +10025,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T03:35:04.891Z",
-      "updatedAt": "2026-12-16T03:35:04.891Z",
+      "updatedAt": "2026-12-26T17:11:55.244Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8715,7 +10131,7 @@
     },
     {
       "id": "23e8429e-c2c3-4087-a46b-3f1ce14c9489",
-      "title": "202612157",
+      "title": "Fighting Gym Leaders & Martial Arts Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8727,7 +10143,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-16T03:30:05.784Z",
-      "updatedAt": "2026-12-16T03:30:05.784Z",
+      "updatedAt": "2026-12-26T17:11:55.813Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8833,7 +10249,7 @@
     },
     {
       "id": "056972f0-33be-43aa-8843-b1f2654b591d",
-      "title": "202612158",
+      "title": "Gardenia & Spring Blossom Garden Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8845,7 +10261,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T11:07:40.650Z",
-      "updatedAt": "2026-12-15T11:07:40.650Z",
+      "updatedAt": "2026-12-26T17:11:56.273Z",
       "cardCount": 9,
       "cards": [
         {
@@ -8951,7 +10367,7 @@
     },
     {
       "id": "532ee86d-223d-42ee-941c-a0b2b83016d8",
-      "title": "20261517",
+      "title": "Zen Waterfalls & Mountain Training Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -8963,7 +10379,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:45:50.588Z",
-      "updatedAt": "2026-12-15T10:45:50.588Z",
+      "updatedAt": "2026-12-26T17:11:56.753Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9069,7 +10485,7 @@
     },
     {
       "id": "bd6a29f0-7ccf-4b38-864f-7aa2b1269760",
-      "title": "202612156",
+      "title": "Pokémon Trainers Cooking & Dining SIR Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9081,7 +10497,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:44:30.225Z",
-      "updatedAt": "2026-12-15T10:44:30.225Z",
+      "updatedAt": "2026-12-26T17:11:57.287Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9187,7 +10603,7 @@
     },
     {
       "id": "dde15b4e-0a13-4681-9c97-3d228d4f64ec",
-      "title": "202612157",
+      "title": "Frosty Aurora & Ice Legends Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9199,7 +10615,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:31:24.551Z",
-      "updatedAt": "2026-12-15T10:31:24.551Z",
+      "updatedAt": "2026-12-26T17:11:57.895Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9305,7 +10721,7 @@
     },
     {
       "id": "c0a73704-6639-47a5-8c97-46fa3d6c7ccc",
-      "title": "202612156",
+      "title": "Summer Beach & Water Pokémon Illustration Rare Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9317,7 +10733,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:30:02.713Z",
-      "updatedAt": "2026-12-15T10:30:02.713Z",
+      "updatedAt": "2026-12-26T17:11:58.369Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9423,7 +10839,7 @@
     },
     {
       "id": "be14b8c4-78b8-45ba-af29-0ca44716361d",
-      "title": "202612155",
+      "title": "Rika & Busy City Streets Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9435,7 +10851,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:20:52.465Z",
-      "updatedAt": "2026-12-15T10:20:52.465Z",
+      "updatedAt": "2026-12-26T17:11:58.833Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9541,7 +10957,7 @@
     },
     {
       "id": "f80c4fc8-6db1-48a6-ab9f-418d25f24de8",
-      "title": "202612154",
+      "title": "Glaceon V & Snowy Winter Wonderland Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9553,7 +10969,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:16:43.866Z",
-      "updatedAt": "2026-12-15T10:16:43.866Z",
+      "updatedAt": "2026-12-26T17:11:59.321Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9659,7 +11075,7 @@
     },
     {
       "id": "44ad05da-2158-45d5-9e95-42367a41f5d2",
-      "title": "202612153",
+      "title": "Wartortle & Lapras Underwater Blue Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9671,7 +11087,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T10:13:06.699Z",
-      "updatedAt": "2026-12-15T10:13:06.699Z",
+      "updatedAt": "2026-12-26T17:11:59.821Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9777,7 +11193,7 @@
     },
     {
       "id": "a18a5cd0-3cf0-414d-a58c-04c17a479c05",
-      "title": "20261215",
+      "title": "Cassiopeia & Cyberpunk Neon City Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9789,7 +11205,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T06:08:36.606Z",
-      "updatedAt": "2026-12-15T06:08:36.606Z",
+      "updatedAt": "2026-12-26T17:12:00.290Z",
       "cardCount": 9,
       "cards": [
         {
@@ -9895,7 +11311,7 @@
     },
     {
       "id": "f3fe6479-9d19-494c-b180-d279eb776b6a",
-      "title": "20261215",
+      "title": "Vintage Kanto Bug & Bird Evolutions Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -9907,7 +11323,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T05:55:57.611Z",
-      "updatedAt": "2026-12-15T05:55:57.611Z",
+      "updatedAt": "2026-12-26T17:12:00.759Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10013,7 +11429,7 @@
     },
     {
       "id": "e3345396-a23d-4114-9538-fd7748e849ca",
-      "title": "20261215",
+      "title": "Crown Zenith 9-Card Pikachu Connecting Art Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10025,7 +11441,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-15T03:03:21.907Z",
-      "updatedAt": "2026-12-15T03:03:21.907Z",
+      "updatedAt": "2026-12-26T17:12:01.209Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10131,7 +11547,7 @@
     },
     {
       "id": "a987e9e6-c3f1-481b-b2f2-e281274f4277",
-      "title": "20261214",
+      "title": "Mega Gardevoir ex & Classic Collection Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10143,7 +11559,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-14T11:03:07.086Z",
-      "updatedAt": "2026-12-14T11:03:07.086Z",
+      "updatedAt": "2026-12-26T17:18:33.485Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10249,7 +11665,7 @@
     },
     {
       "id": "c064419e-ad22-4cfc-bb1d-ecbdf2b0b443",
-      "title": "202612142",
+      "title": "Sylveon ex & VMAX Pastel Pink Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10261,7 +11677,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-14T11:02:50.205Z",
-      "updatedAt": "2026-12-14T11:02:50.205Z",
+      "updatedAt": "2026-12-26T17:18:33.968Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10367,7 +11783,7 @@
     },
     {
       "id": "09648a02-6d81-421c-8511-77b77af7ab2f",
-      "title": "20261214",
+      "title": "Connected Art Stories & Greninja Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10379,7 +11795,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-14T07:19:38.193Z",
-      "updatedAt": "2026-12-14T07:19:38.193Z",
+      "updatedAt": "2026-12-26T17:18:34.490Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10485,7 +11901,7 @@
     },
     {
       "id": "b1ab2a55-c304-45ff-87fc-bb3c02e25b22",
-      "title": "20261213",
+      "title": "Umbreon & N's Zoroark Dark 12-Pocket Binder Page",
       "grid": "4x3",
       "cols": 4,
       "rows": 3,
@@ -10497,7 +11913,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-13T13:09:23.222Z",
-      "updatedAt": "2026-12-13T13:09:23.222Z",
+      "updatedAt": "2026-12-26T17:18:34.959Z",
       "cardCount": 12,
       "cards": [
         {
@@ -10636,7 +12052,7 @@
     },
     {
       "id": "d04dfe27-be49-4c1e-9ae0-d969f097bea7",
-      "title": "20261213",
+      "title": "Giovanni & Team Rocket Villain Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10648,7 +12064,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-13T07:49:06.675Z",
-      "updatedAt": "2026-12-13T07:49:06.675Z",
+      "updatedAt": "2026-12-26T17:18:35.399Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10754,7 +12170,7 @@
     },
     {
       "id": "bd04726f-3062-4b66-a397-7fb5aea92477",
-      "title": "20261212",
+      "title": "Bloodmoon Red & Dark Horror Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -10766,7 +12182,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-13T07:41:04.210Z",
-      "updatedAt": "2026-12-13T07:41:04.210Z",
+      "updatedAt": "2026-12-26T17:18:35.829Z",
       "cardCount": 9,
       "cards": [
         {
@@ -10872,7 +12288,7 @@
     },
     {
       "id": "3564f525-85e4-4994-88c2-7d3509d2041c",
-      "title": "Twenty cards, twenty-five years of English Blastoise.",
+      "title": "Blastoise 25-Year History 20-Pocket Pokémon Binder Page",
       "grid": "4x5",
       "cols": 4,
       "rows": 5,
@@ -10884,7 +12300,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T12:09:23.090Z",
-      "updatedAt": "2026-12-12T12:09:23.090Z",
+      "updatedAt": "2026-12-26T17:18:36.284Z",
       "cardCount": 20,
       "cards": [
         {
@@ -11111,7 +12527,7 @@
     },
     {
       "id": "a2c26569-539a-4a1c-bfa6-c6bdfb88238e",
-      "title": "A water themed Pokémon TCG Pocket binder page 🌊",
+      "title": "Water-Type Pokémon TCG Pocket Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11123,7 +12539,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T12:05:25.386Z",
-      "updatedAt": "2026-12-12T12:05:25.386Z",
+      "updatedAt": "2026-12-26T17:18:36.717Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11229,7 +12645,7 @@
     },
     {
       "id": "0ecd77e4-8d42-4b35-99da-db915aaa4428",
-      "title": "no name2",
+      "title": "Glowing Night & Mystic Forest Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11241,7 +12657,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T04:20:08.652Z",
-      "updatedAt": "2026-12-12T04:20:08.652Z",
+      "updatedAt": "2026-12-26T17:18:37.173Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11347,7 +12763,7 @@
     },
     {
       "id": "18f2aea2-b268-42cd-9f89-c6f2d0b00182",
-      "title": "noname3",
+      "title": "Mythical & Legendary Psychic Power Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11359,7 +12775,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T04:19:52.671Z",
-      "updatedAt": "2026-12-12T04:19:52.671Z",
+      "updatedAt": "2026-12-26T17:18:37.604Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11465,7 +12881,7 @@
     },
     {
       "id": "726928b4-29c5-412e-8d43-209ddf76e31d",
-      "title": "no name",
+      "title": "Soaring Skies & Flying Legends Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11477,7 +12893,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T04:16:47.237Z",
-      "updatedAt": "2026-12-12T04:16:47.237Z",
+      "updatedAt": "2026-12-26T17:18:38.032Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11583,7 +12999,7 @@
     },
     {
       "id": "4a25da94-47d9-43a1-8d63-fb226d891a6b",
-      "title": "",
+      "title": "Ancient Paradox Jungle Legends Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11595,7 +13011,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-12T02:03:18.807Z",
-      "updatedAt": "2026-12-12T02:03:18.807Z",
+      "updatedAt": "2026-12-26T17:18:38.469Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11701,7 +13117,7 @@
     },
     {
       "id": "63c6e280-6dcd-48ea-a5a2-2e354de94062",
-      "title": "Sidekicks & Scenes Binder Page",
+      "title": "Scenic Outdoors & Sidekick Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11713,7 +13129,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-11T13:49:49.733Z",
-      "updatedAt": "2026-12-11T13:49:49.733Z",
+      "updatedAt": "2026-12-26T17:18:38.932Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11819,7 +13235,7 @@
     },
     {
       "id": "171796af-a58e-44f6-a68c-2b1b7b1a3fdf",
-      "title": "Blooms & Buddies binder page",
+      "title": "Blooming Flowers & Cute Buddies Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -11831,7 +13247,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-11T13:46:49.505Z",
-      "updatedAt": "2026-12-11T13:46:49.505Z",
+      "updatedAt": "2026-12-26T17:18:39.376Z",
       "cardCount": 9,
       "cards": [
         {
@@ -11937,7 +13353,7 @@
     },
     {
       "id": "00d6cbf5-e9b8-4ace-83cf-d6d189b13464",
-      "title": "XY Legendary binder page",
+      "title": "XY Black Star Promo Legendaries 12-Pocket Binder Page",
       "grid": "4x3",
       "cols": 4,
       "rows": 3,
@@ -11949,7 +13365,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-10T11:07:51.902Z",
-      "updatedAt": "2026-12-11T09:30:31.434Z",
+      "updatedAt": "2026-12-26T17:18:39.804Z",
       "cardCount": 12,
       "cards": [
         {
@@ -12088,7 +13504,7 @@
     },
     {
       "id": "84526e38-58f2-463c-b82f-d8a751f17118",
-      "title": "Winter is Coming Pokemon Binder Page",
+      "title": "Winter Frost & Ice-Type Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12100,7 +13516,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T13:24:38.982Z",
-      "updatedAt": "2026-12-11T09:30:34.074Z",
+      "updatedAt": "2026-12-26T17:18:40.239Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12206,7 +13622,7 @@
     },
     {
       "id": "a80c484e-56e0-4a86-9f1d-ede97c581383",
-      "title": "Daily Pokémon Bites binder page",
+      "title": "Hungry Pokémon Snacks & Daily Bites Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12218,7 +13634,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T11:04:41.314Z",
-      "updatedAt": "2026-12-11T09:30:36.617Z",
+      "updatedAt": "2026-12-26T17:18:40.673Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12324,7 +13740,7 @@
     },
     {
       "id": "1211e866-e5bd-410d-a0db-5ea1bf99fa0c",
-      "title": "Twin Sparks binder page",
+      "title": "Plusle & Minun Twin Sparks 12-Pocket Binder Page",
       "grid": "4x3",
       "cols": 4,
       "rows": 3,
@@ -12336,7 +13752,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T06:16:17.601Z",
-      "updatedAt": "2026-12-11T09:30:38.056Z",
+      "updatedAt": "2026-12-26T17:18:41.111Z",
       "cardCount": 12,
       "cards": [
         {
@@ -12475,7 +13891,7 @@
     },
     {
       "id": "b1ad1966-194d-49bb-a4ce-7f448c35c7da",
-      "title": "Lazy fall themed binder page",
+      "title": "Cozy Autumn Orchard & Applin Evolution Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12487,7 +13903,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-09T01:50:42.195Z",
-      "updatedAt": "2026-12-11T09:30:39.743Z",
+      "updatedAt": "2026-12-26T17:18:41.570Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12593,7 +14009,7 @@
     },
     {
       "id": "802f5161-cf06-4659-9085-36c7751d6384",
-      "title": "sleepy Pokemon 😴binder page",
+      "title": "Sleepy Pikachu & Espeon VMAX Nap Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12605,7 +14021,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T14:04:31.452Z",
-      "updatedAt": "2026-12-11T09:30:59.557Z",
+      "updatedAt": "2026-12-26T17:18:42.011Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12711,7 +14127,7 @@
     },
     {
       "id": "0346b8e6-9898-4dd4-8b74-fdc46f76fc62",
-      "title": "Page de binder sur le thème: Pokémon gourmands 🍰",
+      "title": "Snorlax & Sweet Bakery Gourmand Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12723,7 +14139,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T11:29:52.372Z",
-      "updatedAt": "2026-12-11T09:31:02.408Z",
+      "updatedAt": "2026-12-26T17:18:42.474Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12829,7 +14245,7 @@
     },
     {
       "id": "d0811905-fa99-4762-b327-a1984d65beda",
-      "title": "Pokemon binder page inspo 💫     hidden pond edition",
+      "title": "Hidden Forest Pond & Water Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12841,7 +14257,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T08:41:13.459Z",
-      "updatedAt": "2026-12-11T09:31:04.935Z",
+      "updatedAt": "2026-12-26T17:18:42.936Z",
       "cardCount": 9,
       "cards": [
         {
@@ -12947,7 +14363,7 @@
     },
     {
       "id": "de3bd7fb-c6bb-431c-92dc-6aae5d49be0d",
-      "title": "Nature Theme Pokemon binder page",
+      "title": "Shaymin & Spring Nature Illustration Rare Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -12959,7 +14375,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:55:42.511Z",
-      "updatedAt": "2026-12-11T09:31:07.794Z",
+      "updatedAt": "2026-12-26T17:18:43.402Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13065,7 +14481,7 @@
     },
     {
       "id": "1bd457c1-ea82-403e-ace9-9eaf2122f792",
-      "title": "pink binder page pokemon",
+      "title": "Pink Aesthetic Fairy & Psychic Pokémon Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13077,7 +14493,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-08T06:38:52.303Z",
-      "updatedAt": "2026-12-11T09:31:09.918Z",
+      "updatedAt": "2026-12-26T17:18:43.860Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13183,7 +14599,7 @@
     },
     {
       "id": "1397e126-73d1-4200-b313-e9aa7a4e5199",
-      "title": "Dee Reynolds Pokemon binder page",
+      "title": "Michi Method Dee Reynolds Custom Theme Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13195,7 +14611,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-07T14:16:17.396Z",
-      "updatedAt": "2026-12-11T09:31:12.035Z",
+      "updatedAt": "2026-12-26T17:18:44.303Z",
       "cardCount": 8,
       "cards": [
         {
@@ -13290,7 +14706,7 @@
     },
     {
       "id": "ee4f7355-db00-45e0-b64e-364b402210b0",
-      "title": "Legacy of the Burned Tower binder page",
+      "title": "Burned Tower Legendary Beasts & Eeveelutions Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13302,7 +14718,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T07:11:59.726Z",
-      "updatedAt": "2026-12-11T09:31:15.816Z",
+      "updatedAt": "2026-12-26T17:18:44.808Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13408,7 +14824,7 @@
     },
     {
       "id": "c2345339-9ce4-449d-84d2-9f4434893a98",
-      "title": "A Pokémon binder page for a day indoors.",
+      "title": "Cozy Day Indoors Illustration Rare Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13420,7 +14836,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T06:31:01.709Z",
-      "updatedAt": "2026-12-11T09:31:25.256Z",
+      "updatedAt": "2026-12-26T17:18:45.263Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13526,7 +14942,7 @@
     },
     {
       "id": "947b3adb-830e-49bf-9d9c-bb42f748dc2d",
-      "title": "binder page SLICE OF HOME v1 🏡",
+      "title": "Slice of Home Cozy Indoor Pokémon Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13538,7 +14954,7 @@
       "useCount": 1,
       "favoriteCount": 0,
       "publishedAt": "2026-12-06T02:42:12.870Z",
-      "updatedAt": "2026-12-11T09:31:28.388Z",
+      "updatedAt": "2026-12-26T17:18:45.699Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13644,7 +15060,7 @@
     },
     {
       "id": "c121a9bf-6db4-4720-8e1a-d0669d4faea3",
-      "title": "Page de binder sur le thème: Travaux 🚧",
+      "title": "Construction Site & Hard Work Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13656,7 +15072,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-05T08:31:45.718Z",
-      "updatedAt": "2026-12-11T09:30:17.637Z",
+      "updatedAt": "2026-12-26T17:18:46.166Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13762,7 +15178,7 @@
     },
     {
       "id": "1e36c80b-56fe-4ce3-adc9-5f45cd16d4fc",
-      "title": "Green 🌱Binder page",
+      "title": "Emerald Green Grass-Type Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13774,7 +15190,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T13:00:31.072Z",
-      "updatedAt": "2026-12-11T09:31:30.391Z",
+      "updatedAt": "2026-12-26T17:18:46.622Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13880,7 +15296,7 @@
     },
     {
       "id": "d6d890f3-7a9a-4bdf-9bba-cb1424bb1a35",
-      "title": "Dailey Binder Page",
+      "title": "Gold Secret Rares & Full Art Trainers Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -13892,7 +15308,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T11:20:11.544Z",
-      "updatedAt": "2026-12-11T09:31:33.829Z",
+      "updatedAt": "2026-12-26T17:18:47.110Z",
       "cardCount": 9,
       "cards": [
         {
@@ -13998,7 +15414,7 @@
     },
     {
       "id": "aa2f3f84-78a1-41f2-860b-840ad88a86f7",
-      "title": "Page de binder sur le thème: Dunes & déserts 🏜️",
+      "title": "Desert Dunes & Canyon Illustration Rare Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14010,7 +15426,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T10:59:50.339Z",
-      "updatedAt": "2026-12-11T09:31:21.698Z",
+      "updatedAt": "2026-12-26T17:18:47.556Z",
       "cardCount": 9,
       "cards": [
         {
@@ -14116,7 +15532,7 @@
     },
     {
       "id": "491ca4fe-f48c-4415-b8a1-47203736f888",
-      "title": "Page de binder sur le thème: Coucher de soleil 🌅",
+      "title": "Golden Sunset & Horizon Illustration Rare Binder Spread",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14128,7 +15544,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-04T08:35:16.848Z",
-      "updatedAt": "2026-12-11T09:31:18.826Z",
+      "updatedAt": "2026-12-26T17:18:48.057Z",
       "cardCount": 9,
       "cards": [
         {
@@ -14234,7 +15650,7 @@
     },
     {
       "id": "64c73d17-ba98-4eee-9521-5e4897078195",
-      "title": "tgcp binder page",
+      "title": "Pastel Rainbow Pokémon TCG Pocket Binder Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14246,7 +15662,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-03T15:05:49.334Z",
-      "updatedAt": "2026-12-11T09:30:54.494Z",
+      "updatedAt": "2026-12-26T17:18:48.521Z",
       "cardCount": 9,
       "cards": [
         {
@@ -14352,7 +15768,7 @@
     },
     {
       "id": "c3a3e12b-552b-42c6-9689-a5e9d23c9f2f",
-      "title": "Pokemon binder page inspo 💫   cozy Sunday theme",
+      "title": "Cozy Sunday Indoors & Eevee Pokémon Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14364,7 +15780,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-03T10:59:08.743Z",
-      "updatedAt": "2026-12-03T10:59:08.743Z",
+      "updatedAt": "2026-12-26T17:18:48.959Z",
       "cardCount": 9,
       "cards": [
         {
@@ -14470,7 +15886,7 @@
     },
     {
       "id": "80fa7858-e144-44dc-970f-498084fc3125",
-      "title": "Binder page inspo themed \"astronomy\". 🌠",
+      "title": "Michi Method Astronomy & Stargazing 12-Pocket Binder Page",
       "grid": "4x3",
       "cols": 4,
       "rows": 3,
@@ -14482,7 +15898,7 @@
       "useCount": 2,
       "favoriteCount": 0,
       "publishedAt": "2026-12-03T09:51:44.252Z",
-      "updatedAt": "2026-12-03T09:51:44.252Z",
+      "updatedAt": "2026-12-26T17:18:49.388Z",
       "cardCount": 11,
       "cards": [
         {
@@ -14610,7 +16026,7 @@
     },
     {
       "id": "0cf03b6a-49da-4bc4-b897-c0461abfcbf0",
-      "title": "Page d'inspiration binder, Pokémon sur une branche",
+      "title": "Pokémon Perched on Tree Branches Illustration Rare Page",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14622,7 +16038,7 @@
       "useCount": 1,
       "favoriteCount": 0,
       "publishedAt": "2026-12-02T10:54:55.230Z",
-      "updatedAt": "2026-12-02T12:57:34.042Z",
+      "updatedAt": "2026-12-26T17:18:49.874Z",
       "cardCount": 9,
       "cards": [
         {
@@ -14728,7 +16144,7 @@
     },
     {
       "id": "9ece9037-3a12-4b83-b6b9-ef56d695d603",
-      "title": "Pokemon binder page inspo 💫   forest theme",
+      "title": "Lush Deep Forest Green Illustration Rare Binder Layout",
       "grid": "3x3",
       "cols": 3,
       "rows": 3,
@@ -14740,7 +16156,7 @@
       "useCount": 0,
       "favoriteCount": 0,
       "publishedAt": "2026-12-01T10:56:27.621Z",
-      "updatedAt": "2026-12-01T10:56:27.621Z",
+      "updatedAt": "2026-12-26T17:18:50.324Z",
       "cardCount": 9,
       "cards": [
         {
