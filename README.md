@@ -20,7 +20,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ## Browse by Grid Size
 
-[`3×3 (128)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`3×4 (2)`](#grid-3x4) · [`4×5 (1)`](#grid-4x5)
+[`3×3 (131)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`3×4 (2)`](#grid-3x4) · [`4×5 (1)`](#grid-4x5)
 
 ## Table of Contents
 
@@ -46,10 +46,10 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 | Metric | Count |
 | :--- | :--- |
-| Total Templates | 136 |
+| Total Templates | 139 |
 | Grid Sizes Covered | 4 |
 | Featured Layouts | 6 |
-| Last Updated | Sunday, December 27, 2026 at 11:01:56 AM UTC |
+| Last Updated | Monday, December 28, 2026 at 12:55:25 PM UTC |
 
 ## Featured Binder Pages
 
@@ -95,11 +95,11 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">Card List</a> · <a href="https://x.com/Sakihako_/status/2070812411875975440">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/cb46e735-1a91-4a6a-8eff-c83de28a0721">
-        <img src="https://r2.binderpage.com/template-covers/cb46e735-1a91-4a6a-8eff-c83de28a0721.webp" alt="1" width="100%" />
+      <a href="https://binderpage.com/binder-template/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5">
+        <img src="https://r2.binderpage.com/template-covers/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5.webp" alt="Michi Method Underwater Ocean Blue Pokémon Binder Page" width="100%" />
       </a>
       <br />
-      <a href="https://binderpage.com/binder-template/cb46e735-1a91-4a6a-8eff-c83de28a0721">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827356513680/">Source</a>
+      <a href="https://binderpage.com/binder-template/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5">Card List</a> · <a href="https://uk.pinterest.com/pin/473722454584042399/">Source</a>
     </td>
   </tr>
 </table>
@@ -111,27 +111,50 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-3x3"></a>
 
-### 3×3 Binder Pages (128)
+### 3×3 Binder Pages (131)
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/9d53c9ae-5d61-4413-a6fa-33aaa6d47fb8">
+        <img src="https://r2.binderpage.com/template-covers/9d53c9ae-5d61-4413-a6fa-33aaa6d47fb8.webp" alt="Lush Green Forest &amp; Cozy Meadow Pokémon Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/9d53c9ae-5d61-4413-a6fa-33aaa6d47fb8">Card List</a> · <a href="https://www.pinterest.com/pin/116812184080109389/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/c305089e-cd55-40cb-9719-c2d5da825ca3">
+        <img src="https://r2.binderpage.com/template-covers/c305089e-cd55-40cb-9719-c2d5da825ca3.webp" alt="Apple Orchard &amp; Cozy Bakery Food Pokémon Binder Layout" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/c305089e-cd55-40cb-9719-c2d5da825ca3">Card List</a> · <a href="https://www.pinterest.com/pin/737112664049353329/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/f71fc017-1b2f-4bdb-b8ae-b8c307bcf7c8">
+        <img src="https://r2.binderpage.com/template-covers/f71fc017-1b2f-4bdb-b8ae-b8c307bcf7c8.webp" alt="Applin Evolution Line &amp; Apple Orchard Pokémon Binder Spread" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/f71fc017-1b2f-4bdb-b8ae-b8c307bcf7c8">Card List</a> · <a href="https://www.pinterest.com/pin/205617539242726641/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/cb46e735-1a91-4a6a-8eff-c83de28a0721">
-        <img src="https://r2.binderpage.com/template-covers/cb46e735-1a91-4a6a-8eff-c83de28a0721.webp" alt="1" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/cb46e735-1a91-4a6a-8eff-c83de28a0721.webp" alt="Underwater Ocean Illustration Rare 9-Pocket Binder Idea" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/cb46e735-1a91-4a6a-8eff-c83de28a0721">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827356513680/">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/4b67dc46-c3cd-452d-8cd9-b68e9fa53045">
-        <img src="https://r2.binderpage.com/template-covers/4b67dc46-c3cd-452d-8cd9-b68e9fa53045.webp" alt="33" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/4b67dc46-c3cd-452d-8cd9-b68e9fa53045.webp" alt="Complete Eeveelutions Alt Art &amp; Promo Pokémon Binder Page" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/4b67dc46-c3cd-452d-8cd9-b68e9fa53045">Card List</a> · <a href="https://www.pinterest.com/pin/1125688869400912867/">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/97db004f-0f30-42bc-b28c-3a603ac11bad">
-        <img src="https://r2.binderpage.com/template-covers/97db004f-0f30-42bc-b28c-3a603ac11bad.webp" alt="2" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/97db004f-0f30-42bc-b28c-3a603ac11bad.webp" alt="Dark Moody Nature &amp; Legendary IR &amp; SIR Pokémon Binder Layout" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/97db004f-0f30-42bc-b28c-3a603ac11bad">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827355184453/">Source</a>
@@ -140,21 +163,21 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/39665aee-29e9-44d1-8fab-5fde7a9cfb79">
-        <img src="https://r2.binderpage.com/template-covers/39665aee-29e9-44d1-8fab-5fde7a9cfb79.webp" alt="34" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/39665aee-29e9-44d1-8fab-5fde7a9cfb79.webp" alt="Gardevoir, Tinkaton &amp; Eeveelutions Pokémon Binder Spread" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/39665aee-29e9-44d1-8fab-5fde7a9cfb79">Card List</a> · <a href="https://www.pinterest.com/pin/886927720386755930/">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/bc37878e-bc41-4396-a0ef-3b78bca52eff">
-        <img src="https://r2.binderpage.com/template-covers/bc37878e-bc41-4396-a0ef-3b78bca52eff.webp" alt="5" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/bc37878e-bc41-4396-a0ef-3b78bca52eff.webp" alt="Sunset Sky &amp; Starry Twilight IR &amp; SIR 9-Pocket Binder Idea" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/bc37878e-bc41-4396-a0ef-3b78bca52eff">Card List</a> · <a href="https://www.pinterest.com/pin/371124825567807880/">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86">
-        <img src="https://r2.binderpage.com/template-covers/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86.webp" alt="8" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86.webp" alt="Warm Cozy Home &amp; Bakery Illustration Rare Pokémon Binder Page" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/3b1c3c3b-49ba-4dc2-83fa-2a3eee71ee86">Card List</a> · <a href="https://www.pinterest.com/pin/1125688869400355015/">Source</a>
@@ -163,14 +186,14 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/28189921-5ae3-4a48-9259-214c2193d42e">
-        <img src="https://r2.binderpage.com/template-covers/28189921-5ae3-4a48-9259-214c2193d42e.webp" alt="7" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/28189921-5ae3-4a48-9259-214c2193d42e.webp" alt="Cozy Home &amp; Sleepy Slice of Life Pokémon Binder Layout" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/28189921-5ae3-4a48-9259-214c2193d42e">Card List</a> · <a href="https://www.pinterest.com/pin/1125688869400623423/">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/ca36006d-cb66-4ab3-8885-8f369a51c3b1">
-        <img src="https://r2.binderpage.com/template-covers/ca36006d-cb66-4ab3-8885-8f369a51c3b1.webp" alt="6" width="100%" />
+        <img src="https://r2.binderpage.com/template-covers/ca36006d-cb66-4ab3-8885-8f369a51c3b1.webp" alt="Sunset Mountains &amp; Sky Illustration Rare Pokémon Binder Spread" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/ca36006d-cb66-4ab3-8885-8f369a51c3b1">Card List</a> · <a href="https://www.pinterest.com/pin/1105070827349461476/">Source</a>
