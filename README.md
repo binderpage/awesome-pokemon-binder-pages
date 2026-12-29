@@ -20,7 +20,7 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 ## Browse by Grid Size
 
-[`3×3 (131)`](#grid-3x3) · [`4×3 (5)`](#grid-4x3) · [`3×4 (2)`](#grid-3x4) · [`4×5 (1)`](#grid-4x5)
+[`3×3 (137)`](#grid-3x3) · [`4×3 (8)`](#grid-4x3) · [`3×4 (2)`](#grid-3x4) · [`4×5 (1)`](#grid-4x5)
 
 ## Table of Contents
 
@@ -46,10 +46,10 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 | Metric | Count |
 | :--- | :--- |
-| Total Templates | 139 |
+| Total Templates | 148 |
 | Grid Sizes Covered | 4 |
 | Featured Layouts | 6 |
-| Last Updated | Monday, December 28, 2026 at 12:55:25 PM UTC |
+| Last Updated | Tuesday, December 29, 2026 at 12:13:21 PM UTC |
 
 ## Featured Binder Pages
 
@@ -65,21 +65,28 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <a href="https://binderpage.com/binder-template/7e906312-2073-4dbf-a3d5-66537e8975bc">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1i9dnfz/its_been_a_while_heres_some_more_binder_page/#lightbox">Source</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">
-        <img src="https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Michi Method Astronomy &amp; Stargazing 12-Pocket Binder Page" width="100%" />
-      </a>
-      <br />
-      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
-    </td>
-    <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/64646d68-78fc-4685-a9aa-7fe273ed060b">
         <img src="https://r2.binderpage.com/template-covers/64646d68-78fc-4685-a9aa-7fe273ed060b.webp" alt="Deep Sea Bioluminescent Water Pokémon Binder Layout" width="100%" />
       </a>
       <br />
       <a href="https://binderpage.com/binder-template/64646d68-78fc-4685-a9aa-7fe273ed060b">Card List</a> · <a href="https://www.reddit.com/r/PokemonTCG/comments/1g2nw3r/another_round_of_binder_page_designs_please_share/#lightbox">Source</a>
     </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">
+        <img src="https://r2.binderpage.com/template-covers/80fa7858-e144-44dc-970f-498084fc3125.png" alt="Michi Method Astronomy &amp; Stargazing 12-Pocket Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/80fa7858-e144-44dc-970f-498084fc3125">Card List</a> · <a href="https://x.com/0xLevi/status/2096637048341811385/photo/1">Source</a>
+    </td>
   </tr>
   <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/294f955c-9de1-4ce3-957b-4d8fce17fe8c">
+        <img src="https://r2.binderpage.com/template-covers/294f955c-9de1-4ce3-957b-4d8fce17fe8c.webp" alt="Vaporeon VMAX &amp; Ocean Waves Blue Pokémon Binder Layout" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/294f955c-9de1-4ce3-957b-4d8fce17fe8c">Card List</a> · <a href="https://www.pinterest.com/pin/901282944189988892/">Source</a>
+    </td>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/947b3adb-830e-49bf-9d9c-bb42f748dc2d">
         <img src="https://r2.binderpage.com/template-covers/947b3adb-830e-49bf-9d9c-bb42f748dc2d.png" alt="Slice of Home Cozy Indoor Pokémon Binder Page" width="100%" />
@@ -94,13 +101,6 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
       <br />
       <a href="https://binderpage.com/binder-template/0cf03b6a-49da-4bc4-b897-c0461abfcbf0">Card List</a> · <a href="https://x.com/Sakihako_/status/2070812411875975440">Source</a>
     </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://binderpage.com/binder-template/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5">
-        <img src="https://r2.binderpage.com/template-covers/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5.webp" alt="Michi Method Underwater Ocean Blue Pokémon Binder Page" width="100%" />
-      </a>
-      <br />
-      <a href="https://binderpage.com/binder-template/a45e9d6e-dafc-4be4-bd2f-ae215d3694b5">Card List</a> · <a href="https://uk.pinterest.com/pin/473722454584042399/">Source</a>
-    </td>
   </tr>
 </table>
 
@@ -111,9 +111,55 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-3x3"></a>
 
-### 3×3 Binder Pages (131)
+### 3×3 Binder Pages (137)
 
 <table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/d687334f-859a-42a9-9ea7-398b6e5c91d7">
+        <img src="https://r2.binderpage.com/template-covers/d687334f-859a-42a9-9ea7-398b6e5c91d7.webp" alt="Green Garden &amp; Forest Michi Method Pokémon Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/d687334f-859a-42a9-9ea7-398b6e5c91d7">Card List</a> · <a href="https://www.pinterest.com/pin/1087830485032672479/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/9d6c5315-f2db-445c-9171-1ea6330aa31e">
+        <img src="https://r2.binderpage.com/template-covers/9d6c5315-f2db-445c-9171-1ea6330aa31e.webp" alt="Purple &amp; Pink Psychic French Pokémon Binder Spread" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/9d6c5315-f2db-445c-9171-1ea6330aa31e">Card List</a> · <a href="https://www.pinterest.com/pin/220043131792457504/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/16a68428-d53c-4c01-b55b-ab432ac253ee">
+        <img src="https://r2.binderpage.com/template-covers/16a68428-d53c-4c01-b55b-ab432ac253ee.webp" alt="Sleepy &amp; Napping Pokémon Alt Art 9-Pocket Binder Idea" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/16a68428-d53c-4c01-b55b-ab432ac253ee">Card List</a> · <a href="https://www.pinterest.com/pin/359091770311827422/">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/57cbf8ce-8905-444d-9aef-4840793980a3">
+        <img src="https://r2.binderpage.com/template-covers/57cbf8ce-8905-444d-9aef-4840793980a3.webp" alt="Green Grass Illustration Rare Michi Method Binder Layout" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/57cbf8ce-8905-444d-9aef-4840793980a3">Card List</a> · <a href="https://www.pinterest.com/pin/705165254198524603/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/7fb8c869-ab41-4e61-b718-6b380f6a3c74">
+        <img src="https://r2.binderpage.com/template-covers/7fb8c869-ab41-4e61-b718-6b380f6a3c74.webp" alt="Blooming Garden &amp; Green Illustration Rare Pokémon Binder Spread" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/7fb8c869-ab41-4e61-b718-6b380f6a3c74">Card List</a> · <a href="https://www.pinterest.com/pin/768215648979245408/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/5ed39437-5871-48b1-95de-c5e6503256b3">
+        <img src="https://r2.binderpage.com/template-covers/5ed39437-5871-48b1-95de-c5e6503256b3.webp" alt="Pink Dessert &amp; Iono Sweets Michi Method 9-Pocket Binder Idea" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/5ed39437-5871-48b1-95de-c5e6503256b3">Card List</a> · <a href="https://www.pinterest.com/pin/740771838757605501/">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/9d53c9ae-5d61-4413-a6fa-33aaa6d47fb8">
@@ -1125,9 +1171,32 @@ A curated collection of Pokémon TCG binder page ideas, layouts, and ready-to-us
 
 <a id="grid-4x3"></a>
 
-### 4×3 Binder Pages (5)
+### 4×3 Binder Pages (8)
 
 <table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/a583877f-f52d-4206-bf77-0d67cd289a59">
+        <img src="https://r2.binderpage.com/template-covers/a583877f-f52d-4206-bf77-0d67cd289a59.webp" alt="Mixed Pokémon ex &amp; Legendary 12-Pocket Binder Layout" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/a583877f-f52d-4206-bf77-0d67cd289a59">Card List</a> · <a href="https://www.pinterest.com/pin/4593319877332241728/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/a6e5b0cb-e691-4bb5-8cb3-85e3aa7caba7">
+        <img src="https://r2.binderpage.com/template-covers/a6e5b0cb-e691-4bb5-8cb3-85e3aa7caba7.webp" alt="Pink Fairy &amp; Pastel 12-Pocket Michi Method Binder Layout" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/a6e5b0cb-e691-4bb5-8cb3-85e3aa7caba7">Card List</a> · <a href="https://www.pinterest.com/pin/359091770311827422/">Source</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://binderpage.com/binder-template/422d4f86-abec-4327-9ce3-6c7af3fe3a94">
+        <img src="https://r2.binderpage.com/template-covers/422d4f86-abec-4327-9ce3-6c7af3fe3a94.webp" alt="Blue Ocean &amp; Water 12-Pocket Michi Method Binder Page" width="100%" />
+      </a>
+      <br />
+      <a href="https://binderpage.com/binder-template/422d4f86-abec-4327-9ce3-6c7af3fe3a94">Card List</a> · <a href="https://www.pinterest.com/pin/341710690507023045/">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://binderpage.com/binder-template/1809ca52-d3f3-4a92-93ad-e077b811063b">
